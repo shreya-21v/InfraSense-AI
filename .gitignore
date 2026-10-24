@@ -1,0 +1,46 @@
+# Secrets and local env
+.env
+.env.local
+*.pem
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+
+# Local databases and generated data
+data/*.db
+data/*.db-journal
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/external/.gitkeep
+!data/sample/.gitkeep
+reports/*
+!reports/.gitkeep
+documents/raw/*
+documents/processed/*
+!documents/raw/.gitkeep
+!documents/processed/.gitkeep
+models/*.joblib
+models/*.pkl
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+*.log
