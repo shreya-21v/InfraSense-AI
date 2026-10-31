@@ -1,3 +1,4 @@
+import logging
 from datetime import datetime, timezone
 from typing import Any
 
@@ -6,46 +7,132 @@ import httpx
 from app.config import get_settings
 from app.services.geo import geodesic_distance_m, parse_osm_voltage_kv
 
+logger = logging.getLogger(__name__)
+
 OSM_ATTRIBUTION = "© OpenStreetMap contributors (ODbL). Features are mapped geography, not proof of electrical connectivity."
 
 
 class OverpassClient:
-    def __init__(self, client: httpx.Client | None = None) -> None:
+    def __init__(
+        self,
+        client: httpx.Client | None = None,
+        endpoints: list[str] | None = None,
+    ) -> None:
         self._settings = get_settings()
         self._client = client
+        self._endpoints = endpoints or self._settings.overpass_endpoints
 
     def nearby_power_features(self, latitude: float, longitude: float, radius_m: int) -> dict[str, Any]:
         retrieved_at = datetime.now(timezone.utc).isoformat()
-        query = _build_query(latitude, longitude, radius_m, int(self._settings.overpass_timeout_seconds))
+        timeout_s = int(self._settings.overpass_timeout_seconds)
+        query = _build_query(latitude, longitude, radius_m, timeout_s)
         own_client = self._client is None
         client = self._client or httpx.Client(
             timeout=self._settings.overpass_timeout_seconds + 5,
             headers={"User-Agent": self._settings.http_user_agent},
         )
+
+        attempts_diagnostics: list[dict[str, Any]] = []
+        payload: dict[str, Any] | None = None
+        successful_endpoint: str | None = None
+
         try:
-            response = client.post(
-                self._settings.overpass_url,
-                content=query.encode("utf-8"),
-                headers={"Content-Type": "text/plain; charset=utf-8"},
-            )
-            response.raise_for_status()
-            payload = response.json()
-        except httpx.HTTPError as exc:
-            return _unavailable(
-                retrieved_at,
-                radius_m,
-                f"Overpass request failed: {exc.__class__.__name__}. No substitute infrastructure was invented.",
-            )
-        except ValueError:
-            return _unavailable(retrieved_at, radius_m, "Overpass returned a non-JSON body.")
+            for endpoint in self._endpoints:
+                try:
+                    logger.info("Querying Overpass endpoint %s for (%.6f, %.6f)", endpoint, latitude, longitude)
+                    response = client.post(
+                        endpoint,
+                        data={"data": query},
+                        headers={"Accept": "application/json"},
+                    )
+                    response.raise_for_status()
+                    data = response.json()
+                    if isinstance(data, dict) and "elements" in data:
+                        payload = data
+                        successful_endpoint = endpoint
+                        break
+                    else:
+                        attempts_diagnostics.append({
+                            "endpoint": endpoint,
+                            "status_code": response.status_code,
+                            "error_type": "invalid_payload",
+                            "message": "Overpass response did not contain an elements list.",
+                        })
+                except httpx.HTTPStatusError as exc:
+                    status = exc.response.status_code
+                    if status == 429:
+                        diag_msg = "Rate limit reached (HTTP 429)"
+                    elif status in (502, 503, 504):
+                        diag_msg = f"Server temporarily unavailable / worker capacity reached (HTTP {status})"
+                    else:
+                        diag_msg = f"HTTP status error {status}"
+                    logger.warning("Overpass endpoint %s failed: %s", endpoint, diag_msg)
+                    attempts_diagnostics.append({
+                        "endpoint": endpoint,
+                        "status_code": status,
+                        "error_type": "http_status_error",
+                        "timed_out": False,
+                        "message": diag_msg,
+                    })
+                except httpx.TimeoutException:
+                    logger.warning("Overpass endpoint %s timed out after %ss", endpoint, self._settings.overpass_timeout_seconds)
+                    attempts_diagnostics.append({
+                        "endpoint": endpoint,
+                        "status_code": None,
+                        "error_type": "timeout",
+                        "timed_out": True,
+                        "message": f"Request timed out after {self._settings.overpass_timeout_seconds}s.",
+                    })
+                except httpx.HTTPError as exc:
+                    logger.warning("Overpass endpoint %s network error: %s", endpoint, exc.__class__.__name__)
+                    attempts_diagnostics.append({
+                        "endpoint": endpoint,
+                        "status_code": None,
+                        "error_type": exc.__class__.__name__,
+                        "timed_out": False,
+                        "message": f"Connection error: {exc.__class__.__name__}.",
+                    })
+                except ValueError:
+                    logger.warning("Overpass endpoint %s returned non-JSON payload", endpoint)
+                    attempts_diagnostics.append({
+                        "endpoint": endpoint,
+                        "status_code": getattr(response, "status_code", None),
+                        "error_type": "non_json_response",
+                        "timed_out": False,
+                        "message": "Non-JSON response body received.",
+                    })
+
+                # If only 1 endpoint is configured or caller provided a custom single client in unit tests without multiple endpoints, stop
+                if len(self._endpoints) <= 1:
+                    break
         finally:
             if own_client:
                 client.close()
 
-        elements = payload.get("elements") if isinstance(payload, dict) else None
-        if not isinstance(elements, list):
-            return _unavailable(retrieved_at, radius_m, "Overpass JSON did not contain an elements list.")
+        if payload is None:
+            summary_parts = []
+            for a in attempts_diagnostics:
+                code_str = f"HTTP {a['status_code']}" if a.get("status_code") else a["error_type"]
+                summary_parts.append(f"{a['endpoint']} ({code_str}: {a['message']})")
+            error_msg = (
+                f"Overpass request failed across attempted endpoints: {'; '.join(summary_parts) if summary_parts else 'No response'}. "
+                "No substitute infrastructure was invented."
+            )
+            last = attempts_diagnostics[-1] if attempts_diagnostics else {}
+            return _unavailable(
+                retrieved_at,
+                radius_m,
+                error_msg,
+                source_url=last.get("endpoint"),
+                diagnostics={
+                    "attempts": attempts_diagnostics,
+                    "last_status_code": last.get("status_code"),
+                    "last_endpoint": last.get("endpoint"),
+                    "last_error_type": last.get("error_type"),
+                },
+            )
 
+        elements = payload.get("elements", [])
         features: list[dict[str, Any]] = []
         seen: set[tuple[str, int]] = set()
         for element in elements:
@@ -70,7 +157,7 @@ class OverpassClient:
         return {
             "available": True,
             "source_name": "OpenStreetMap via Overpass API",
-            "source_url": self._settings.overpass_url,
+            "source_url": successful_endpoint,
             "data_classification": "derived",
             "license_attribution": OSM_ATTRIBUTION,
             "retrieved_at": retrieved_at,
@@ -80,14 +167,25 @@ class OverpassClient:
             "features": features,
             "error": None,
             "quality_summary": {"flags": flags, "feature_count": len(features)},
+            "diagnostics": {
+                "attempts": attempts_diagnostics,
+                "successful_endpoint": successful_endpoint,
+                "used_fallback": len(attempts_diagnostics) > 0,
+            } if attempts_diagnostics else None,
         }
 
 
-def _unavailable(retrieved_at: str, radius_m: int, message: str) -> dict[str, Any]:
+def _unavailable(
+    retrieved_at: str,
+    radius_m: int,
+    message: str,
+    source_url: str | None = None,
+    diagnostics: dict[str, Any] | None = None,
+) -> dict[str, Any]:
     return {
         "available": False,
         "source_name": "OpenStreetMap via Overpass API",
-        "source_url": get_settings().overpass_url,
+        "source_url": source_url or get_settings().overpass_url,
         "data_classification": "unavailable",
         "license_attribution": OSM_ATTRIBUTION,
         "retrieved_at": retrieved_at,
@@ -96,6 +194,7 @@ def _unavailable(retrieved_at: str, radius_m: int, message: str) -> dict[str, An
         "error": message,
         "quality_summary": {"flags": ["service_unavailable"], "feature_count": 0},
         "distance_type": "straight_line_geodesic",
+        "diagnostics": diagnostics,
     }
 
 

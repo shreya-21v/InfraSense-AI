@@ -48,3 +48,12 @@ body {
   background: #0b1220;
   font-family: inherit;
 }
+
+.leaflet-control-attribution {
+  background: rgba(15, 23, 42, 0.85) !important;
+  color: #94a3b8 !important;
+}
+
+.leaflet-control-attribution a {
+  color: #2dd4bf !important;
+}

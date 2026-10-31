@@ -1,7 +1,9 @@
+import type { ReactNode } from 'react'
+
 type Props = {
   tone?: 'info' | 'warn' | 'error' | 'ok'
   title: string
-  children?: string
+  children?: ReactNode
 }
 
 const styles = {

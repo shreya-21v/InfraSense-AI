@@ -13,7 +13,8 @@ import pytest
 from fastapi.testclient import TestClient
 from sqlalchemy.orm import Session
 
-from app.db import Base, SessionLocal, engine, init_db
+from app import models  # noqa: F401
+from app.db import Base, SessionLocal, engine, get_db, init_db
 from app.main import app
 
 
@@ -30,5 +31,16 @@ def db() -> Generator[Session, None, None]:
 
 @pytest.fixture
 def client(db: Session) -> Generator[TestClient, None, None]:
-    with TestClient(app) as test_client:
-        yield test_client
+    def _override_get_db() -> Generator[Session, None, None]:
+        session = SessionLocal()
+        try:
+            yield session
+        finally:
+            session.close()
+
+    app.dependency_overrides[get_db] = _override_get_db
+    try:
+        with TestClient(app) as test_client:
+            yield test_client
+    finally:
+        app.dependency_overrides.pop(get_db, None)

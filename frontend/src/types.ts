@@ -49,6 +49,7 @@ export type InfraFeature = {
   osm_id: number
   power_tag?: string | null
   name?: string | null
+  operator?: string | null
   voltage_raw?: string | null
   voltage_kv?: number[] | null
   geometry_type?: string
