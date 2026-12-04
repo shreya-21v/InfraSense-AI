@@ -27,6 +27,28 @@ def test_annual_divided_by_twelve() -> None:
     assert any("12" in a for a in result["assumptions"])
 
 
+def test_zero_monthly_energy_is_preserved_but_explicit() -> None:
+    result = estimate_energy(
+        {"known_monthly_energy": 0, "known_monthly_energy_unit": "MWh"}
+    )
+
+    assert result["available"] is True
+    assert result["monthly_energy_mwh"] == 0
+    assert result["requirement_interpretation"] == "zero_recorded_not_evaluated"
+    assert "zero monthly energy" in result["explanation"].lower()
+
+
+def test_zero_annual_energy_is_preserved_but_explicit() -> None:
+    result = estimate_energy(
+        {"known_annual_energy": 0, "known_annual_energy_unit": "MWh"}
+    )
+
+    assert result["available"] is True
+    assert result["monthly_energy_mwh"] == 0
+    assert result["requirement_interpretation"] == "zero_recorded_not_evaluated"
+    assert "zero annual energy" in result["explanation"].lower()
+
+
 def test_sec_per_1000_units() -> None:
     result = estimate_energy(
         {

@@ -1,0 +1,85 @@
+{
+  "dry_run": true,
+  "report_type": "commissioned_monthly",
+  "report_title": "Sub-Stations (220 kV and above) Commissioned/Ready for commissioning During -MAR 2026",
+  "source_url": "https://npp.gov.in/public-reports/cea/monthly/transmission/tc/2026/MAR/trans6-2026-03.xls",
+  "reporting_date": "2026-03-31",
+  "retrieved_at": "2026-11-04T13:37:38.179574+00:00",
+  "rows_read": 5,
+  "created": 5,
+  "duplicates_skipped": 0,
+  "conflicting_observations": 0,
+  "actions": [
+    {
+      "row_number": 2,
+      "action": "asset_and_observation_created",
+      "asset_id": "f3d57ae8-bfcd-4533-b144-d0c253a324dc",
+      "name": "1x500 MVA 400/220 kV (3rd) ICT at Kotputli PG under Project: TS for evacuation of Power from Rajasthan Phase-IV Part -I Bikaner Complex Part E",
+      "reported_capacity_value": "500",
+      "reported_capacity_unit": "MW/MVA",
+      "source_status": "commissioned_or_ready_for_commissioning",
+      "notes": [
+        "NPP transmission-capacity reports do not provide asset coordinates; coordinates were not inferred.",
+        "Executing Agency is retained in the original source row and is not assumed to be the asset owner.",
+        "Reported project/period capacity is preserved as reported and is not mapped to transformer nameplate MVA."
+      ]
+    },
+    {
+      "row_number": 3,
+      "action": "asset_and_observation_created",
+      "asset_id": "1f8cb39a-cca1-4389-b0e5-c53fa991cb38",
+      "name": "1x500 MVA, 400/220 kV ICT (3rd) at Navsari (New) under Project: Transmission Network Expansion in Gujarat to increase its ATC from ISTS Part B",
+      "reported_capacity_value": "500",
+      "reported_capacity_unit": "MW/MVA",
+      "source_status": "commissioned_or_ready_for_commissioning",
+      "notes": [
+        "NPP transmission-capacity reports do not provide asset coordinates; coordinates were not inferred.",
+        "Executing Agency is retained in the original source row and is not assumed to be the asset owner.",
+        "Reported project/period capacity is preserved as reported and is not mapped to transformer nameplate MVA."
+      ]
+    },
+    {
+      "row_number": 4,
+      "action": "asset_and_observation_created",
+      "asset_id": "4b740cb4-2896-47d7-9e02-2272d8b16187",
+      "name": "2x500MVA, 400/220 kV (1st & 2nd) ICT at Fatehgarh-III under Project: Transmission System for Evacuation of Power from REZ in Rajasthan (20GW) under Phase III- Part E2",
+      "reported_capacity_value": "1000",
+      "reported_capacity_unit": "MW/MVA",
+      "source_status": "commissioned_or_ready_for_commissioning",
+      "notes": [
+        "NPP transmission-capacity reports do not provide asset coordinates; coordinates were not inferred.",
+        "Executing Agency is retained in the original source row and is not assumed to be the asset owner.",
+        "Reported project/period capacity is preserved as reported and is not mapped to transformer nameplate MVA."
+      ]
+    },
+    {
+      "row_number": 5,
+      "action": "asset_and_observation_created",
+      "asset_id": "71113d79-a00c-4cf8-b898-ca1efad8bee7",
+      "name": "3x500 MVA, 400/220 kV ICT 1 , 2 & 3 at Bhadla-III under Project:Transmission system for evacuation of power from REZ in Rajasthan (20 GW) under Phase-III part B1(SPV: POWERGRID Bhadla-III Transmission Ltd.)",
+      "reported_capacity_value": "1500",
+      "reported_capacity_unit": "MW/MVA",
+      "source_status": "commissioned_or_ready_for_commissioning",
+      "notes": [
+        "NPP transmission-capacity reports do not provide asset coordinates; coordinates were not inferred.",
+        "Executing Agency is retained in the original source row and is not assumed to be the asset owner.",
+        "Reported project/period capacity is preserved as reported and is not mapped to transformer nameplate MVA."
+      ]
+    },
+    {
+      "row_number": 6,
+      "action": "asset_and_observation_created",
+      "asset_id": "dddaea21-9c57-4cfb-815c-00fbd95daf49",
+      "name": "3x500 MVA, 400/220 kV ICT (2nd, 3rd & 4th) at Ananthpuram under Project: Transmission scheme for Solar Energy Zone in Ananthpuram (Ananthapur) (2500 MW) and Kurnool (1000 MW), Andhra Pradesh (SPV: POWERGRID Ananthpuram Kurnool Transmission Ltd.)",
+      "reported_capacity_value": "1500",
+      "reported_capacity_unit": "MW/MVA",
+      "source_status": "commissioned_or_ready_for_commissioning",
+      "notes": [
+        "NPP transmission-capacity reports do not provide asset coordinates; coordinates were not inferred.",
+        "Executing Agency is retained in the original source row and is not assumed to be the asset owner.",
+        "Reported project/period capacity is preserved as reported and is not mapped to transformer nameplate MVA."
+      ]
+    }
+  ],
+  "issues": []
+}

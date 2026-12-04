@@ -1,0 +1,541 @@
+{
+  "candidate_for_active_clause_retrieval": false,
+  "document_id": "cerc-ie-grid-code-2024-1",
+  "language": "en",
+  "language_extraction_status": "clean_text_verified",
+  "limitations": [
+    "English page extraction only; no legal translation or bilingual equivalence is claimed."
+  ],
+  "page_ranges": [
+    {
+      "evidence": "Audited bilingual Gazette page range; legacy Hindi font mapping is unreliable.",
+      "extraction_status": "legacy_font_unreliable",
+      "language": "hi",
+      "page_end": 5,
+      "page_start": 1
+    },
+    {
+      "evidence": "Audited English page range; text extraction was inspected as clean.",
+      "extraction_status": "clean_text_verified",
+      "language": "en",
+      "page_end": 8,
+      "page_start": 6
+    }
+  ],
+  "retrieval_eligibility": {
+    "excluded_from_active_clause_retrieval": true,
+    "reasons": [
+      "One or more pages are empty or have extraction quality warnings."
+    ],
+    "state": "extraction_incomplete"
+  },
+  "schema_version": "phase9.1.1-v1",
+  "source_page_numbers_preserved": true,
+  "source_pdf_sha256": "ebbf26fe055cea99ef10a13f7926b77d657a619d3ebd2ee6d496ac15a08cf6e6",
+  "units": [
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:unstructured_page_text:6-6:7b593cb9ee8a1ecb",
+      "clause_number": null,
+      "confidence": "low",
+      "content_sha256": "7b593cb9ee8a1ecb5854ce571ac7d552da63149b586393e5b841c45f4f3e4906",
+      "extraction_status": "unstructured",
+      "heading": null,
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "No confident legal structure marker was found for this text block."
+      ],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "6  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART III—SEC.4] \n",
+      "unit_type": "unstructured_page_text"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:proviso:6-6:43d4af7246269d26",
+      "clause_number": "Provided further that",
+      "confidence": "high",
+      "content_sha256": "43d4af7246269d26707245ff08ecaaa167a2fcc47a85beb89fe26b9584e12584",
+      "extraction_status": "identified",
+      "heading": "if such a generating station is not able to demonstrate the design capabilities when",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "Provided further that if such a generating station is not able to demonstrate the design capabilities when \nsufficient water is available, the generating company shall have the option to either go for a repeat trial run or \nde-rate the capacity. If the generating company decides to de -rate the unit capacity in terms of sub -clause (b) \nof Clause (2) of Regulation 22 of these Regulations, such de-rating shall be effective from the COD.” \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:numbered_clause:6-6:cf3cb1b7a027f605",
+      "clause_number": "4",
+      "confidence": "medium",
+      "content_sha256": "cf3cb1b7a027f60515e50b4dcd4076491ae1faa179459c7bdfc1640b1cd3487c",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulation 27 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "4. Amendment to Regulation 27 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:subclause:6-6:d1146215b042882b",
+      "clause_number": "(1)",
+      "confidence": "medium",
+      "content_sha256": "d1146215b042882b4d4400703f5cd66a29e2b6ac26adba6762c68d9a62124e33",
+      "extraction_status": "identified",
+      "heading": "The Clause (2) of the of Regulation 27 of the Principal Regulations shall be substituted as under:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": "cerc-ie-grid-code-2024-1:numbered_clause:6-6:cf3cb1b7a027f605",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "(1) The Clause (2) of the of Regulation 27 of the Principal Regulations shall be substituted as under:  \n“On declaration of commercial operation date, scheduling of the generating station or unit thereof, shall \nstart from 0000 hours of D+2 (where D is the date  when a generating station intimates the commercial \noperation of the generating station or unit thereof) or the commercial operation date declared by the \ngenerating station or unit thereof, whichever is later.” \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:numbered_clause:6-6:3e5d37497c6eb62b",
+      "clause_number": "5",
+      "confidence": "medium",
+      "content_sha256": "3e5d37497c6eb62bf416c1d198db3c1818ffc50e94c6a4d4c841e25e2913db9c",
+      "extraction_status": "identified",
+      "heading": "Amendment of Regulation 45 of the Principal Regulations",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "5. Amendment of Regulation 45 of the Principal Regulations \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:subclause:6-6:645e183d06637d5d",
+      "clause_number": "(1)",
+      "confidence": "medium",
+      "content_sha256": "645e183d06637d5d33bfc97e865e06c54e8230cdeaf64933573401f69bd606b9",
+      "extraction_status": "identified",
+      "heading": "The Third and Fourth Proviso to Clause 12 of Regulation 45 of the Principal Regulations shall be substituted",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": "cerc-ie-grid-code-2024-1:numbered_clause:6-6:3e5d37497c6eb62b",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "(1) The Third and Fourth Proviso to Clause 12 of Regulation 45 of the Principal Regulations shall be substituted \nas follows: \n“Provided further  that the regional entity thermal generating stations whose tariffs are adopted under Section \n63 of the Act shall be compensated for part load operation, that is, for generation below the normative level \nof operation, in terms of the provisions of the contract entered into by such generating stations with the \nbeneficiaries or buyers, or in the absence of such provision in the contract, as per the mechanism already in \nforce under the Central Electricity Regulatory Commission (Indian Electricity Grid Code) Regulations, 2010 : \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:proviso:6-6:961ae221b87e6132",
+      "clause_number": "Provided further that",
+      "confidence": "high",
+      "content_sha256": "961ae221b87e6132bfd172c09b17fcc3c2e6de1278ae6910660a8c4db331a634",
+      "extraction_status": "identified",
+      "heading": "the thermal generating stations whose tariffs are determined under Section 62 of the Act",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": "cerc-ie-grid-code-2024-1:subclause:6-6:645e183d06637d5d",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "Provided further that the thermal generating stations whose tariffs are determined under Section 62 of the Act \nby the Commission, shall be compensated for part load operation as per the provisions of applicable Tariff \nRegulations.” \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:numbered_clause:6-6:5f9ff83dec20e796",
+      "clause_number": "6",
+      "confidence": "medium",
+      "content_sha256": "5f9ff83dec20e796f8993692fad966e26e2a021466aacee81daddbad6dfcda6b",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulation 49 of the Principal Regulations",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "6. Amendment to Regulation 49 of the Principal Regulations \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:subclause:6-6:fa46209fc4d3fad7",
+      "clause_number": "(1)",
+      "confidence": "medium",
+      "content_sha256": "fa46209fc4d3fad7f069f3971f81ae18bbf69e17950bbaf83a39f103cf091171",
+      "extraction_status": "identified",
+      "heading": "The words “unless the consent is withheld by the beneficiary or buyer in writing” under sub -clause (l)",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": "cerc-ie-grid-code-2024-1:numbered_clause:6-6:5f9ff83dec20e796",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "(1) The words “unless the consent is withheld by the beneficiary or buyer in writing” under sub -clause (l) \nof Clause (1) of Regulation 49 of the Principal Regulations shall be substituted with the words \n“without the consent of beneficiary(ies).”  \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:subclause:6-6:2dedc237910336f7",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "2dedc237910336f72bdd65a600b9d5098caafb5279d683bccef53bafc987ee75",
+      "extraction_status": "identified",
+      "heading": "A new sub -clause (v-a) shall be added after sub -clause (v) of Clause (2)(a) of Regulation 49  of the",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": "cerc-ie-grid-code-2024-1:numbered_clause:6-6:5f9ff83dec20e796",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "(2) A new sub -clause (v-a) shall be added after sub -clause (v) of Clause (2)(a) of Regulation 49  of the \nPrincipal Regulations as follows: \n“(v-a) In case a regional entity generating station, whose tariff is determined under Section 62 of the Act, gets \na schedule below minimum turndown level for Off -Peak hours of the day, however, gets a schedule above \nminimum turndown level for Peak hours of the day, where Peak hours and Off -Peak hours shall be as \ndeclared by the concerned RLDC under the Tariff Regulations, the schedule below the minimum turndown \nlevel may, on the request by such generating station to NLDC shall be adjusted as follows:  \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:item:6-6:76b98c3ff0062377",
+      "clause_number": "(a)",
+      "confidence": "medium",
+      "content_sha256": "76b98c3ff0062377251e9876f9653dd2219ede4b2b9bb2527958a5432e3da27c",
+      "extraction_status": "identified",
+      "heading": "the schedule below the minimum turndown level shall be adjusted under SCED such that the schedule",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": "cerc-ie-grid-code-2024-1:subclause:6-6:2dedc237910336f7",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "(a) the schedule below the minimum turndown level shall be adjusted under SCED such that the schedule \nin all time blocks of the day is at least at the minimum turndown level. The schedule of the marginal \ngenerating station (s) (‘A’), that is, the generating station with the highest energy charge in the stack \nprepared under and after completion of step at sub -clause (iv) of this clause, shall be reduced, subject \nto ramp up or ramp down rate, response time, transmission congestion and such other parameters as \nstipulated in the Detailed Procedure.   \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:item:6-6:c3ee88b39f5880ab",
+      "clause_number": "(b)",
+      "confidence": "medium",
+      "content_sha256": "c3ee88b39f5880abd9d298109721655c4ace95f8216622c12d8d9deb68a34b03",
+      "extraction_status": "identified",
+      "heading": "In case the SCED energy charge or SCED Compensation Charge, as applicable, of such generating",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": "cerc-ie-grid-code-2024-1:subclause:6-6:2dedc237910336f7",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "(b) In case the SCED energy charge or SCED Compensation Charge, as applicable, of such generating \nstation (‘A’), which was required to be issued SCED down, is lower than the energy charge of the \ngenerating station (‘B’) whose schedule was increased up to the minimum turndown level, the \ndifference between the SCED energy charge or the SCED Compensation Charge (for ‘A’) and the \nenergy charge (for ‘B’) shall be payable by the entity which has caused the schedule of the generating \nstation or unit thereof below minimum turndown level.  \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:item:6-6:224e034145b1ca1f",
+      "clause_number": "(c)",
+      "confidence": "medium",
+      "content_sha256": "224e034145b1ca1f9e48c84cc8c1337464c0269ae4a6cc1c42eefa5bca71f7fb",
+      "extraction_status": "identified",
+      "heading": "In case the SCED energy charge or SCED Compensation Charge, as applicable, of such generating",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": "cerc-ie-grid-code-2024-1:subclause:6-6:2dedc237910336f7",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "(c) In case the SCED energy charge or SCED Compensation Charge, as applicable, of such generating \nstation (‘A’) which was required to be issued SCED down, is higher than the energy charge of the \ngenerating station (‘B) whose schedule was increased up to the minimum turndown level, the \ndifference between the SCED energy charge or SCED Compensation Charge (for ‘A’) and the energy \ncharge (for ‘B’) shall be adjusted in accordance with sub-clauses (viii) to (x) of this clause.  \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:item:6-7:627ce4509ac29cd4",
+      "clause_number": "(d)",
+      "confidence": "medium",
+      "content_sha256": "627ce4509ac29cd4ab0570a26f30a3cc994137cdde923aac03703171676d1808",
+      "extraction_status": "identified",
+      "heading": "The above steps shall be carried out only after the generating station furnishes to the RLDC the efforts",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 7,
+      "page_start": 6,
+      "parent_clause_id": "cerc-ie-grid-code-2024-1:subclause:6-6:2dedc237910336f7",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6,
+        7
+      ],
+      "text": "(d) The above steps shall be carried out only after the generating station furnishes to the RLDC the efforts \nmade by such generating station to achieve a schedule of Minimum turndown level through the sale of \npower in the Power market (under bilateral or collective transactions).  [भाग III—खण् ड 4] भारत का रािपत्र : असाधारण   7 \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:item:7-7:24cf6bda272e0f0b",
+      "clause_number": "(e)",
+      "confidence": "medium",
+      "content_sha256": "24cf6bda272e0f0b46c1cc46d97789f4af1331bc6335cb16d1abe074a9a465a5",
+      "extraction_status": "identified",
+      "heading": "NLDC shall submit a detailed Procedure including the modalities of payment of charges as per sub -",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 7,
+      "page_start": 7,
+      "parent_clause_id": "cerc-ie-grid-code-2024-1:subclause:6-6:2dedc237910336f7",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7
+      ],
+      "text": "(e) NLDC shall submit a detailed Procedure including the modalities of payment of charges as per sub -\nclause (b) of Regulation 49(2)(a)(v-a), within a month of notification of these regulations, for approval \nof the Commission.” \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:subclause:7-7:1a998c2e9be3246b",
+      "clause_number": "(3)",
+      "confidence": "medium",
+      "content_sha256": "1a998c2e9be3246b406e2f3b3725250aa13e6f4cf5c03b3aca27483caa9881ab",
+      "extraction_status": "identified",
+      "heading": "The words “, and also subject to the condition the entire drawal schedule against such generating station can",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 7,
+      "page_start": 7,
+      "parent_clause_id": "cerc-ie-grid-code-2024-1:numbered_clause:6-6:5f9ff83dec20e796",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7
+      ],
+      "text": "(3) The words “, and also subject to the condition the entire drawal schedule against such generating station can \nbe accommodated under SCED” under sub -clause (a)(vi)(b) of Clause (2) of Regulation 49 of the Principal \nRegulations shall be deleted. \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:subclause:7-7:853dd595fa4359ab",
+      "clause_number": "(4)",
+      "confidence": "medium",
+      "content_sha256": "853dd595fa4359ab1fa19fb66e71e753bbefeb6c4c3b6aba86085f9fefa4aca9",
+      "extraction_status": "identified",
+      "heading": "The words “or partial outage as per clause (7 -a) of this Regulation” shall be added at the end of the  first",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 7,
+      "page_start": 7,
+      "parent_clause_id": "cerc-ie-grid-code-2024-1:numbered_clause:6-6:5f9ff83dec20e796",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7
+      ],
+      "text": "(4) The words “or partial outage as per clause (7 -a) of this Regulation” shall be added at the end of the  first \nproviso to sub-clause (a) to Clause (4) of Regulation 49 of the Principal Regulations. \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:subclause:7-7:6821384fc90b6609",
+      "clause_number": "(5)",
+      "confidence": "medium",
+      "content_sha256": "6821384fc90b6609341ca41ad5a0c846a3cb74e5820c504c898bf9f39d3c4ec1",
+      "extraction_status": "identified",
+      "heading": "The following proviso shall be inserted under sub -clause b(ii) of Clause (4) of Regulation 49 of the",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 7,
+      "page_start": 7,
+      "parent_clause_id": "cerc-ie-grid-code-2024-1:numbered_clause:6-6:5f9ff83dec20e796",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7
+      ],
+      "text": "(5) The following proviso shall be inserted under sub -clause b(ii) of Clause (4) of Regulation 49 of the  \nPrincipal Regulations: \n“Provided that downward revision of schedules by the buyers for ‘D’ day, after 1430 hrs on ‘D -1’ day \nin the generating station is permissible only for beneficiaries which have scheduled above their \nrespective share of minimum turndown level in the generating station: \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:proviso:7-7:97b19d24cd09c861",
+      "clause_number": "Provided also",
+      "confidence": "high",
+      "content_sha256": "97b19d24cd09c8613bc02ef99a152d0cb2511068551b4878c6d75e52e5405bbb",
+      "extraction_status": "identified",
+      "heading": "that downward revision by such beneficiaries, which have scheduled above their",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 7,
+      "page_start": 7,
+      "parent_clause_id": "cerc-ie-grid-code-2024-1:subclause:7-7:6821384fc90b6609",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7
+      ],
+      "text": "Provided also that downward revision by such beneficiaries, which have scheduled above their \nrespective share of minimum turndown level in the generating station, shall be permissible limited to a \nquantum such that overall schedule of the generating station is at least at Minimum turndown level. \nThe downward revision of schedules by such beneficiaries for ‘D’ day, after 1430 hrs on ‘D -1’ day \nshall be permissible on a pro -rata basis of the power scheduled above the minimum turndown level of \ntheir share at 1430 hrs of ‘D-1’ day. \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:explanation:7-7:76b46d0e0dca90c9",
+      "clause_number": "Illustration",
+      "confidence": "high",
+      "content_sha256": "76b46d0e0dca90c97ca8ab690749ecd54e0da77bea5b08837f97ee24041f1e16",
+      "extraction_status": "identified",
+      "heading": "for a sample generating station for a sample time block:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 7,
+      "page_start": 7,
+      "parent_clause_id": "cerc-ie-grid-code-2024-1:subclause:7-7:6821384fc90b6609",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7
+      ],
+      "text": "     Illustration for a sample generating station for a sample time block: \nState  Schedules \ngiven prior \nto 2.30 pm \non 'D-1' (in \nMW) \n Schedule for 'D' \nday after \ndownward \nrevision for a \nsample day (in \nMW) \nAllocation \nafter       \ndeducting \nauxiliary \nconsumption \n(in MW)   \n55% \nallocation \n(considering \nMTL as \n55%) (in \nMW) \n Share \ntaken \nabove \nMTL (in \nMW) \nRatio (in \n%) \nMaximum down \npermitted after \n",
+      "unit_type": "explanation"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:hierarchical_clause:7-7:228633250d9aad29",
+      "clause_number": "2.30",
+      "confidence": "medium",
+      "content_sha256": "228633250d9aad298889da0d66566c21e759dda834274f11d4af8a3e5154f5e8",
+      "extraction_status": "identified",
+      "heading": "PM on",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 7,
+      "page_start": 7,
+      "parent_clause_id": "cerc-ie-grid-code-2024-1:numbered_clause:6-6:5f9ff83dec20e796",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7
+      ],
+      "text": "2.30 PM on      \n‘D-1’/’D’ day \n(in MW) \n \nA B C D = C x 55% E = A-D F = \n(E/sigma \nE) X 100 \nG=F X (total \nschedule at 2.30 \nPM on ‘D-1’ - \nMTL) \nState A 213 117 210 115 98 30.62% 37 \nState B 682 706 1245 685 0 \n \n0 \nState C 110 61 106 58 52 16.16% 19 \nState D 354 195 335 184 170 53.12% 63 \nState E 0 0 258 142 0 \n \n0 \nState F 0 0 30 17 0 \n \n0 \n  1359 1079 2184 \n \n320 \n \n119 \n  \n      \n \nMTL 1240 MW \nSchedule at 2.30 PM on ‘D-1’ - MTL 119 MW \n” \n",
+      "unit_type": "hierarchical_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:subclause:7-8:eee1b69a83493c8b",
+      "clause_number": "(6)",
+      "confidence": "medium",
+      "content_sha256": "eee1b69a83493c8b035ab51605e76337abd40584f575fe3b1f984708216b8af6",
+      "extraction_status": "identified",
+      "heading": "The following Clause (7-a) shall be inserted after Clause (7) of Regulation 49 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 8,
+      "page_start": 7,
+      "parent_clause_id": "cerc-ie-grid-code-2024-1:numbered_clause:6-6:5f9ff83dec20e796",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7,
+        8
+      ],
+      "text": "(6) The following Clause (7-a) shall be inserted after Clause (7) of Regulation 49 of the Principal Regulations: \n “(7-a) Revision of Declared Capacity and schedule of a generating station or ESS (as an injecting \nentity) shall be allowed only in case of bilateral transactions and not in case of collective transaction as \nper following details: \n (a)The generating station (other than lignite, gas based thermal generating station, and hydro \ngenerating station) or ESS (as an injecting entity) shall be allowed a maximum of 4 (four) revisions of \nDeclared Capacity and schedule in a day subject to a maximum of 60 (sixty) revisions during a month, \ndue to reasons such as a partial outage of the unit or variation of fuel quality or any other technical \nreason to be recorded in writing: \n 8  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART III—SEC.4] \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:proviso:8-8:aa64275ecee4bc4b",
+      "clause_number": "Provided that",
+      "confidence": "high",
+      "content_sha256": "aa64275ecee4bc4b515b4a729c3ae38e299d25f8761ede7b8c8dcc9b07fd6d58",
+      "extraction_status": "identified",
+      "heading": "RLDC may allow upward revision of DC beyond the above limit keeping in view grid",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": "cerc-ie-grid-code-2024-1:subclause:7-8:eee1b69a83493c8b",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "Provided that RLDC may allow upward revision of DC beyond the above limit keeping in view grid \nrequirements. \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:item:8-8:b5b865f11ce00928",
+      "clause_number": "(b)",
+      "confidence": "medium",
+      "content_sha256": "b5b865f11ce00928ccfe685a55afa6f67999ae1e87e268508d60a51dcd1aad84",
+      "extraction_status": "identified",
+      "heading": "The generating station based on lignite, gas, or hydro generating station shall be allowed 6(six)",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": "cerc-ie-grid-code-2024-1:subclause:7-8:eee1b69a83493c8b",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "(b) The generating station based on lignite, gas, or hydro generating station shall be allowed 6(six) \nrevisions of Declared Capacity and schedule in a day subject to a maximum of 120 (One hundred \ntwenty) revisions during a month, due to reasons such as a  partial outage of the unit or water \navailability for hydro generating stations or fuel quality or variations in the  supply of gas for gas \ngenerating stations or any other technical reason to be recorded in writing:  \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-ie-grid-code-2024-1:proviso:8-8:9452e8cc6e55087d",
+      "clause_number": "Provided that",
+      "confidence": "high",
+      "content_sha256": "9452e8cc6e55087d9327d28b89d949561b72dd238d4066c51c536ca3fb3d775c",
+      "extraction_status": "identified",
+      "heading": "RLDC may allow upward revision of DC beyond the above limit keeping in view grid",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": "cerc-ie-grid-code-2024-1:item:8-8:b5b865f11ce00928",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "Provided that RLDC may allow upward revision of DC beyond the above limit keeping in view grid \nrequirements.” \nHARPREET SINGH PRUTHI, Secy. \n[ADVT.-III/4/Exty./650/2024-25] \nNote: \nThe Central Electricity Regulatory Commission (Indian Electricity Grid Code) Regulations, 2023, were \npublished on 11.07.2023 in Part III, Section 4 of the Gazette of India (Extraordinary) No 488.  \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nUploaded by Dte. of Printing at Government of India Press, Ring Road, Mayapuri, New Delhi-110064 \nand Published by the Controller of Publications, Delhi-110054. ",
+      "unit_type": "proviso"
+    }
+  ]
+}

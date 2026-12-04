@@ -1,0 +1,282 @@
+{
+  "candidate_for_english_clause_search": false,
+  "document_id": "mop-green-energy-open-access-amendment-2023-2",
+  "excluded_from_active_clause_retrieval": true,
+  "language": "und",
+  "language_specific": false,
+  "retrieval_eligibility": {
+    "excluded_from_active_clause_retrieval": true,
+    "reasons": [
+      "Source status is unverified; do not treat as an active requirement."
+    ],
+    "state": "source_status_unverified"
+  },
+  "schema_version": "phase9.1.1-v1",
+  "source_pdf_sha256": "93b2088d0d7e400a0aef2562eacd15646d61020597755d9f3bcd4bfd91863b7f",
+  "units": [
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-amendment-2023-2:unstructured_page_text:1-1:7d68538615592ec8",
+      "clause_number": null,
+      "confidence": "low",
+      "content_sha256": "7d68538615592ec80a7772adec0cddb1233d4d98c235659d95184dfa5b0c3d63",
+      "extraction_status": "unstructured",
+      "heading": null,
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 1,
+      "page_start": 1,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "No confident legal structure marker was found for this text block."
+      ],
+      "source_page_numbers": [
+        1
+      ],
+      "text": "3248 GI/2023 (1) \n \n \nरजिस्ट्री सं . डी.एल.- 33004/99 REGD. No. D. L.-33004/99 \n  \n \n \nxxxGIDHxxx \nxxxGIDExxx \nअसाधारण  \nEXTRAORDINARY \nभाग II—खण् ड 3—उप-खण् ड (i)   \nPART II—Section 3—Sub-section (i) \nप्राजधकार  से  प्रकाजित \nPUBLISHED BY AUTHORITY \nजिद्युत मंत्रालय \nअजधसूचना  \n  नई दिल् ली, 23 मई, 2023 \nसा.का.जन.  381(अ).—क ें द्रीय सरकार, जिद्युत अजधजनयम, 2003 (2003 का 36) की धारा 176 की उप -धारा \n",
+      "unit_type": "unstructured_page_text"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-amendment-2023-2:subclause:1-1:80855ce9ee57010c",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "80855ce9ee57010ce5cf96a474223d2a6824ada01dbb657028167f748a512269",
+      "extraction_status": "identified",
+      "heading": "क े  खंड (य) क े  साथ पठित उप-धारा (1) द्वारा प्रित्त िजियों का प्रयोग करते हुए, जिद्युत (हठरत ऊिाा खुली पहुंच क े",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 1,
+      "page_start": 1,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        1
+      ],
+      "text": "(2) क े  खंड (य) क े  साथ पठित उप-धारा (1) द्वारा प्रित्त िजियों का प्रयोग करते हुए, जिद्युत (हठरत ऊिाा खुली पहुंच क े  \nमाध्यम से निीकरणीय ऊिाा का संिधान) जनयम , 2022 का , और संिोधन करने क े  जलए जनम्नजलजखत जनयम बनाती है, \nअथाात् : \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-amendment-2023-2:numbered_clause:1-1:87e55ac15cbf122d",
+      "clause_number": "1",
+      "confidence": "medium",
+      "content_sha256": "87e55ac15cbf122d39ed929db4a5e1bf0abb45cefc4b6666197c024eaa50d2e5",
+      "extraction_status": "identified",
+      "heading": "(1) इन जनयमों का  संजिप्त नाम जिद्युत (हठरत ऊिाा  खुली पहुंच क े  माध्यम से निीकरणीय ऊिाा का संिधान)  (िूसरा",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 1,
+      "page_start": 1,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        1
+      ],
+      "text": "1. (1) इन जनयमों का  संजिप्त नाम जिद्युत (हठरत ऊिाा  खुली पहुंच क े  माध्यम से निीकरणीय ऊिाा का संिधान)  (िूसरा  \nसंिोधन ) जनयम, 2023 है। \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-amendment-2023-2:subclause:1-1:c5f8854410910d73",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "c5f8854410910d73c51fea0c1569115b0cb360d85ec0b73f8eac9e6be3b3f381",
+      "extraction_status": "identified",
+      "heading": "ये रािपत्र में उनक े  प्रकािन की तारीख से प्रिृत् त होंगे।",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 1,
+      "page_start": 1,
+      "parent_clause_id": "mop-green-energy-open-access-amendment-2023-2:numbered_clause:1-1:87e55ac15cbf122d",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        1
+      ],
+      "text": "(2) ये रािपत्र में उनक े  प्रकािन की तारीख से प्रिृत् त होंगे। \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-amendment-2023-2:numbered_clause:1-2:c5c4dd3f5d736979",
+      "clause_number": "2",
+      "confidence": "medium",
+      "content_sha256": "c5c4dd3f5d736979c4b81daf84c30d1f835ee969f9e1bf7e78179ec4bee89cfa",
+      "extraction_status": "identified",
+      "heading": "जिद्युत (हठरत ऊिाा खुली पहुंच क े  माध्यम से निीकरणीय ऊिाा का संिधान) जनयम , 2022 (जिसे इसमें इसक े  पश्चात",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 2,
+      "page_start": 1,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        1,
+        2
+      ],
+      "text": "2. जिद्युत (हठरत ऊिाा खुली पहुंच क े  माध्यम से निीकरणीय ऊिाा का संिधान) जनयम , 2022 (जिसे इसमें इसक े  पश्चात \nउि जनयम क हा गया है) के, जनयम 2के, उप-जनयम ( 1) में, खंड ( ख) क े  स्ट्थान पर,जनम्नजलजखत खंड रखा िाएगा ,     \nअथाात् : — \n(ख) \"इकाई \" से ,क ै जटिि उपभोिाओं क े जसिाय , कोई ऐसा उपभोिा अजभप्रेत है जिसकी अनुबंजधत मांग या  स्ट् िीक ृ त भार \nदकसी  जितरण अनुज्ञजप्तधारी क े एक ही जिद्युत खंड में जस्ट्थत ससंगल कनेक्िन क े माध्यम से  सौ  दकलोिाि या  उससे अजधक \nहै या  बहुजिध कनेक्िनों क े  माध्यम से सौ  दकलोिाि या  उससे अजधक हैैः \nसं .   309] नई दिल्ली, मंगलिार, मई 23, 2023/ज् येष् ि 2, 1945  \nNo. 309] NEW DELHI,  TUESDAY, MAY 23, 2023/JYAISHTHA 2, 1945  \nसी.जी.-डी.एल.-अ.-24052023-246016\nCG-DL-E-24052023-246016\nसी.जी.-डी.एल.-अ.-24052023-246016\nCG-DL-E-24052023-2460162  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART II—SEC. 3(i)] \nपरंतु क ै जटिि उपभोिाओं क े मामले में कोई भार सीमा नहीं होगी ; \n3.उि जनयम के, जनयम 5के, उप जनयम (2) में, पहले परंतुक क े  स्ट्थान पर, जनम्नजलजखत परंतुक रखा िाएगा , अथाातैः- \n\"परंतु क े िल िही उपभोिा जिनकीअनुबंजधत मांग या  स्ट्िीक ृ त भार दकसी जितरण अनुज्ञजप्तधारी क े  एक हीजिद्युतखंड में \nजस्ट्थत ससंगल कनेक्िन क े  माध्यम से सौ  दकलोिाि या  उससे अजधक है या बहुजिधकनेक्िनों क े  माध्यम सेसौ दकलोिा ि या  \nउससे अजधक है , िे हठरत ऊिाा खुली पहुुँच क े  माध्यम से जिद्युत लेने क े  पात्र होंगे तथा हठरत ऊिाा  खुली पहुुँचक े  अधीन \nजिद्युत लेने िाले क ै जटिि उपभोिाओं क े जलए जिद्युत आपूर्ता की कोई सीमा नहीं होगी:\"  \n4.उि जनयम के, जनयम 9 के, उप जनयम (2) में, चौथे परंतुक क े  स्ट्थान पर, जनम्नजलजखत परंतुक रखा िाएगा , अथाातैः \n“परंतु यह भी दक दिसंबर, 2032तक आरंभ की िा चुकी अपतिीय पिन पठरयोिनाओं से उत्पादित और खुली पहुुँच \nउपभोिा को आपूर्ता की गई जिद्युत क े  मामले में अजतठरि अजधभार लागू नहीं होगा। ” \n[फा. सं. 23/09/2021 -आरएंडआर] \nपीयूष ससंह , सं युि सजचि, \nठिटपणैः मूल जनयम भारत क े  रािपत्र की संख्यासा.का.जन.  418 (अ), तारीख  6 िून, 2022 द्वारा प्रकाजित दकए गए थेऔर \nअंजतम संिोधन  अजधसूचना संख्या सा.का.जन. 59 (अ) , तारीख  27 िनिरी, 2023 द्वारा दकया गया था । \nMINISTRY OF POWER \nNOTIFICATION \nNew Delhi, the 23rd May, 2023 \nG.S.R. 381(E).—In exercise of the powers conferred by sub -section (1) read with clause (z) of sub-section \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-amendment-2023-2:subclause:2-2:5e9aea0d9c178172",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "5e9aea0d9c178172b24c8692882a0015af80d1f1f7782b0222b62f0cee73e26a",
+      "extraction_status": "identified",
+      "heading": "of section 176 of the Electricity Act, 2003 (36 of 2003), the Central Government hereby makes the following rules",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 2,
+      "page_start": 2,
+      "parent_clause_id": "mop-green-energy-open-access-amendment-2023-2:numbered_clause:1-2:c5c4dd3f5d736979",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        2
+      ],
+      "text": "(2) of section 176 of the Electricity Act, 2003 (36 of 2003), the Central Government hereby makes the following rules \nfurther to amend the Electricity (Promoting Renewable Energy Through Green Energy Open Access) Rules, 2022, \nnamely: — \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-amendment-2023-2:numbered_clause:2-2:3a799d76808f964a",
+      "clause_number": "1",
+      "confidence": "medium",
+      "content_sha256": "3a799d76808f964a3cf639d482b34cefe6fe08826490ec871282ed295adceb60",
+      "extraction_status": "identified",
+      "heading": "(1) These rules may be called the Electricity (Promoting Renewable Energy  Through Green Energy Open Access)",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 2,
+      "page_start": 2,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        2
+      ],
+      "text": " 1. (1) These rules may be called the Electricity (Promoting Renewable Energy  Through Green Energy Open Access) \n(Second Amendment) Rules, 2023.   \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-amendment-2023-2:subclause:2-2:48ce5b3dac221e32",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "48ce5b3dac221e32c03f47bd028453ddb1dfcf6f26cf103246dd96d2697c74e5",
+      "extraction_status": "identified",
+      "heading": "They shall come into force on the date of their publication in the Official Gazette.",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 2,
+      "page_start": 2,
+      "parent_clause_id": "mop-green-energy-open-access-amendment-2023-2:numbered_clause:2-2:3a799d76808f964a",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        2
+      ],
+      "text": "(2)  They shall come into force on the date of their publication in the Official Gazette. \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-amendment-2023-2:numbered_clause:2-2:ea08912495e2497e",
+      "clause_number": "2",
+      "confidence": "medium",
+      "content_sha256": "ea08912495e2497ec491e8ce5566bcfd4cecc9d9ae7c02c90ca0089582cf100d",
+      "extraction_status": "identified",
+      "heading": "In the Electricity (Promoting Renewable Energy Through Green Energy Open Access) Rules, 2022 (hereinafter",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 2,
+      "page_start": 2,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        2
+      ],
+      "text": "2.     In the Electricity (Promoting Renewable Energy Through Green Energy Open Access) Rules, 2022 (hereinafter \nreferred to as the said Rules), in rule  2, in sub-rule (1), for the clause (b),  the following clause shall be substituted, \nnamely: — \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-amendment-2023-2:item:2-2:4e437b4fc56e4ad2",
+      "clause_number": "(b)",
+      "confidence": "medium",
+      "content_sha256": "4e437b4fc56e4ad252d97a3161b4d66ceaca91f7189d0d07bfbf455eb5d2ff68",
+      "extraction_status": "identified",
+      "heading": "“ entity” means any consumer who has contracted demand or sanctioned load of Hundred kW or more either",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 2,
+      "page_start": 2,
+      "parent_clause_id": "mop-green-energy-open-access-amendment-2023-2:numbered_clause:2-2:ea08912495e2497e",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        2
+      ],
+      "text": "(b) “ entity” means any consumer who has contracted demand or sanctioned load of Hundred kW or more either \nthrough single connection or through multiple connections aggregating  Hundred k W or more located in same \nelectricity division of a distribution licensee, except for captive consumers: \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-amendment-2023-2:proviso:2-2:0cc23cff34c173f5",
+      "clause_number": "Provided that",
+      "confidence": "high",
+      "content_sha256": "0cc23cff34c173f53dd5b0bc17fc54c755e6b66ae7c3f265353ece5ded47bff4",
+      "extraction_status": "identified",
+      "heading": "in case of captive consumers, there shall not be any load limitation;",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 2,
+      "page_start": 2,
+      "parent_clause_id": "mop-green-energy-open-access-amendment-2023-2:item:2-2:4e437b4fc56e4ad2",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        2
+      ],
+      "text": "Provided that in case of captive consumers, there shall not be any load limitation;  \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-amendment-2023-2:numbered_clause:2-3:67f2022c965ac257",
+      "clause_number": "3",
+      "confidence": "medium",
+      "content_sha256": "67f2022c965ac2571825b1b8235dd2768d5517627a57681f27bd6e6a9f8532c8",
+      "extraction_status": "identified",
+      "heading": "In the said Rules, in rule 5, in sub -rule (2), for  the first  proviso, the following proviso shall be substituted,",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 3,
+      "page_start": 2,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        2,
+        3
+      ],
+      "text": "3.     In the said Rules, in rule 5, in sub -rule (2), for  the first  proviso, the following proviso shall be substituted, \nnamely:— \n“Provided that only consumers who have c ontracted demand or sanctioned load of Hundred kW or more, either \nthrough single connection or through multiple connections aggregating HundredkW or more located in same \nelectricity division of a distribution licensee, shall be eligible to take power throu gh Green Energy Open Access and \nthere shall be no limit of supply of power for the captive consumers taking power under Green Energy Open Acces s:” [भाग  II—खण् ड 3(i)] भारत का रािपत्र : असाधारण   3 \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-amendment-2023-2:numbered_clause:3-3:9dfb0075317749d9",
+      "clause_number": "4",
+      "confidence": "medium",
+      "content_sha256": "9dfb0075317749d9984f46d4772bd8fc6ddecdd058e9b304dd3dfad9e8120532",
+      "extraction_status": "identified",
+      "heading": "In the said Rules, in rule  9, in sub -rule (2), for fourth  proviso, the following proviso shall be subst ituted,",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 3,
+      "page_start": 3,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        3
+      ],
+      "text": "4.    In the said Rules, in rule  9, in sub -rule (2), for fourth  proviso, the following proviso shall be subst ituted,     \nnamely: — \n“Provided also that additional surcharge shall not be applicable in case electricity produced from offshore wind \nprojects, which are commissioned upto December, 2032 and supplied to the Open Access Consumers.”  \n[F. No. 23/09/2021-R&R] \nPIYUSH SINGH, Jt. Secy.  \n  \nNote: The Principal Rules were published in the Gazette of India, vide number G.S.R. 418 (E), dated   6th June, 2022 \nand was last amended vide notification number G.S.R. 59 (E), dated 27 th January, 2023. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nUploaded by Dte. of Printing at Government of India Press, Ring Road, Mayapuri, New Delhi-110064 \nand Published by the Controller of Publications, Delhi-110054. \n \n ",
+      "unit_type": "numbered_clause"
+    }
+  ]
+}

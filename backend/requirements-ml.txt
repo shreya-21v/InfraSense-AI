@@ -1,0 +1,3 @@
+# Optional training and model-comparison dependency. Serving the JSON artifact
+# does not import scikit-learn.
+scikit-learn==1.6.1

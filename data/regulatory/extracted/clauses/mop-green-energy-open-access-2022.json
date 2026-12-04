@@ -1,0 +1,2112 @@
+{
+  "candidate_for_english_clause_search": false,
+  "document_id": "mop-green-energy-open-access-2022",
+  "excluded_from_active_clause_retrieval": true,
+  "language": "und",
+  "language_specific": false,
+  "retrieval_eligibility": {
+    "excluded_from_active_clause_retrieval": true,
+    "reasons": [
+      "Source status is unverified; do not treat as an active requirement."
+    ],
+    "state": "source_status_unverified"
+  },
+  "schema_version": "phase9.1.1-v1",
+  "source_pdf_sha256": "62f6137b46c8a9154411595ebb1db8a776a07466383ac27338765844998f71fb",
+  "units": [
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:unstructured_page_text:1-1:ce913049b366db68",
+      "clause_number": null,
+      "confidence": "low",
+      "content_sha256": "ce913049b366db687a90d44a09374f9225fc9d562f02daeb098471693c4dadbf",
+      "extraction_status": "unstructured",
+      "heading": null,
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 1,
+      "page_start": 1,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "No confident legal structure marker was found for this text block."
+      ],
+      "source_page_numbers": [
+        1
+      ],
+      "text": "3790 GI/2022 (1) \nरजजस्ट्री सं . डी.एल.- 33004/99 REGD. No. D. L.-33004/99 \n  \n \n \nxxxGIDHxxx \nxxxGIDExxx \nअसाधारण  \nEXTRAORDINARY \nभाग II—खण् ड 3—उप-खण् ड (i)  \nPART II—Section 3—Sub-section (i) \nप्राजधकार  से  प्रकाजित \nPUBLISHED BY AUTHORITY \nजिद्युत मंत्रालय \nअजधसूचना  \nनई ददल्ली, 6 जून , 2022 \n सा.का.जन.  418(अ).—क ें द्रीय सरकार, जिद्युत अजधजनयम , 2003 (2003 का 36) की धारा 176 की  \nउप-धारा ( 2) क े  खंड (य) क े साथ पठि त उप-धारा ( 1) द्वारा प्रदत्त िजियों का प्रयोग करते हुए, जनम्नजलजखत जनयम बनाती \nहै, अथाात्: - \n",
+      "unit_type": "unstructured_page_text"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:1-1:71459142fda3cb64",
+      "clause_number": "1",
+      "confidence": "medium",
+      "content_sha256": "71459142fda3cb64f38e2d48f3f6ef90892c850c5ca13078554f5ad6eb4d1746",
+      "extraction_status": "identified",
+      "heading": "संजिप्त नाम  और प्रारंभ- (1) इन जनयमों का संजिप्त नाम  जिद्युत (हठरत ऊजाा खुली पहुंच क े  माध्यम से निीकरणीय",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 1,
+      "page_start": 1,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        1
+      ],
+      "text": "1.  संजिप्त नाम  और प्रारंभ- (1) इन जनयमों का संजिप्त नाम  जिद्युत (हठरत ऊजाा खुली पहुंच क े  माध्यम से निीकरणीय \nऊजाा का संिधान ) जनयम , 2022 है। \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:1-1:dc384dfb2d170dce",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "dc384dfb2d170dce090d8e4abc7badcc7472260a9a3a64007224a6dfb7fd5821",
+      "extraction_status": "identified",
+      "heading": "ये राजपत्र  में उनक े  प्रकािन की तारीख  से प्रिृत् त होंगे।",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 1,
+      "page_start": 1,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:1-1:71459142fda3cb64",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        1
+      ],
+      "text": "(2) ये राजपत्र  में उनक े  प्रकािन की तारीख  से प्रिृत् त होंगे। \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:1-2:9b2cee0032f0afa5",
+      "clause_number": "2",
+      "confidence": "medium",
+      "content_sha256": "9b2cee0032f0afa577807410b23962646259a8207bd614ada6dd38f440c21ace",
+      "extraction_status": "identified",
+      "heading": "पठरभाषाएं  – (1) इन जनयमों में , जब तक दक संदभा से अन्यथा अपेजित न हो: -",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 2,
+      "page_start": 1,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        1,
+        2
+      ],
+      "text": "2. पठरभाषाएं  – (1) इन जनयमों में , जब तक दक संदभा से अन्यथा अपेजित न हो: - \n(क ) \"अजधजनयम\" से जिद्युत अजधजनयम , 2003 (2003 का 36) अजभप्रेत है; \n(ख) \"इकाई \" से क ै जटिि उपभोिाओं क े  जसिाय  कोई ऐसा उपभोिा अजभप्रेत है जजसकी अ नुबंजधत मांग  अथिा स्ट् िीक ृ त \nभार 100 दकलोिाि या उससे अजधक हैैः  \nपरंतु क ै जटिि उपभोिाओं क े मामले में कोई भार सीमा नहीं होगी ; \n(ग) \"जिजनयामकों का मंच\" से  अजधजनयम की धारा 166 की उप -धारा ( 2) में यथाजनर्ददष् ि मंच अजभप्रेत है। \n(घ) \"हठरत ऊजाा\" से ऊजाा जजसमें हाइड्रो और भंडारण (यदद भंडारण निीकरणीय ऊजाा का प्रयोग करता है) या समय -\nसमय पर  भारत सरकार द्वारा यथा -अजधसूजचत दकसी अन्य प्रौद्योजगकी सजहत , ऊजाा क े निीकरणीय स्रोतों से \nसं .   397] नई ददल्ली, सोम िार, जून 6, 2022/ज् येष् ि 16, 1944  \nNo. 397] NEW DELHI, MONDAY, JUNE 6, 2022/JYAISHTHA 16, 1944  \nसी.जी.-डी.एल.-अ.-06062022-236345\nCG-DL-E-06062022-2363452  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART II—SEC. 3(i)] \nिैद्युत ऊजाा अजभप्रेत है  और जनयम ( 4) क े  उप-जनयम ( 2) क े  खंड (छ) क े  उपबंध क े  अनुसार हठरत हाइड्रोजन या \nहठरत अमोजनया क े उत्पादन सजहत जीिाश्म ईंधनों  को प्रजतस्ट् थाजपत करने क े जलए हठरत ऊजाा का उपयोग करने \nिाला कोई तंत्र भी सजममजलत  होगा ; \n(ङ) \"बाध्य इकाई \" से निीकरणीय क्रय बाध्यता  की पूर्तत क े  जलए अजधजनयम की धारा 86 की उप -धारा (1) क े  खंड \n(ङ) क े  अधीन अजधदेजित इकाईयां  अजभप्रेत हैं, जजनमें जितरण अनुज्ञजप्तधारी, क ै जटिि उपयोगकताा और खुली पहुंच \nउपभोिा सजममजलत  हैं।  \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:2-2:fd5dd8350ccbf4ab",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "fd5dd8350ccbf4ab8deeaf966270174098715d299881e59c32e12849aa92722e",
+      "extraction_status": "identified",
+      "heading": "यहां प्रयोग दकए गए और पठरभाजषत नहीं दकए गए लेदकन अजधजनयम में पठरभाजषत िब्दों और अजभव्यजियों का",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 2,
+      "page_start": 2,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:1-2:9b2cee0032f0afa5",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        2
+      ],
+      "text": "(2) यहां प्रयोग दकए गए और पठरभाजषत नहीं दकए गए लेदकन अजधजनयम में पठरभाजषत िब्दों और अजभव्यजियों का \nअथा िही होगा जो अजधजनयम में क्रमिैः उनका  है। \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:2-2:e65092c431fffee5",
+      "clause_number": "3",
+      "confidence": "medium",
+      "content_sha256": "e65092c431fffee5e9e558bdeef58c7f9d9f06a3700a8dc26d58597b8a1ea383",
+      "extraction_status": "identified",
+      "heading": "लागू होना  - यह जनयम अपजिष्ट-से -ऊजाा संयंत्र से ऊजाा सजहत , जनयम 2 क े  खंड (ग) क े  अधीन यथा -पठरभाजषत हठरत",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 2,
+      "page_start": 2,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        2
+      ],
+      "text": "3. लागू होना  - यह जनयम अपजिष्ट-से -ऊजाा संयंत्र से ऊजाा सजहत , जनयम 2 क े  खंड (ग) क े  अधीन यथा -पठरभाजषत हठरत \nऊजाा क े  उत्पादन , खरीद और उपभोग क े  जलए प्रयोग होगा।  \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:2-2:a32faf5728e017ad",
+      "clause_number": "4",
+      "confidence": "medium",
+      "content_sha256": "a32faf5728e017ade011778ac698c8fb19396dc751b9ed87c0137b3b9cd8c779",
+      "extraction_status": "identified",
+      "heading": "निीकरणीय क्रय बाध् यता – (1) इन जनयमों क े लागू होने की तारीख से ही, जितरण अनुज्ञजप्तधारी क े  िेत्र में सभी",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 2,
+      "page_start": 2,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        2
+      ],
+      "text": "4. निीकरणीय क्रय बाध् यता – (1) इन जनयमों क े लागू होने की तारीख से ही, जितरण अनुज्ञजप्तधारी क े  िेत्र में सभी \nबाध्य इकाईयों  क े  संबंध में , एकसमान निीकरणीय क्रय बाध् यता होगी।  \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:2-2:56a412a2edcbc697",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "56a412a2edcbc6978cd3e29bb9964f4a7d2a0d3e17a0bd3eb1e8349f5fa8d80e",
+      "extraction_status": "identified",
+      "heading": "कोई इकाई, चाहे िह बाध्य हो या नहीं , जनम्नजलजखत में से दकसी एक या अजधक पद्धजत से अपनी अपेिा नुसार",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 2,
+      "page_start": 2,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:2-2:a32faf5728e017ad",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        2
+      ],
+      "text": "(2)   कोई इकाई, चाहे िह बाध्य हो या नहीं , जनम्नजलजखत में से दकसी एक या अजधक पद्धजत से अपनी अपेिा नुसार \nनिीकरणीय ऊजाा क े  उत्पादन , खरीद और उपभोग का चयन कर सक े गीैः \n(क ) निीकरणीय ऊजाा स्रोतों से स्ट्ियं का उत्पा दन: - अपने स्ट्ियं क े  उपभोग क े  जलए, इकाईयों  द्वारा, निीकरणीय \nऊजाा स्रोतों से जिद्युत संयंत्रों की संस्ट्थापना क े  जलए कोई िमता सीमा नहीं होगी  और ऐसे  संयंत्र भारत में \nदकसी भी स्ट्थान पर स्ट्थाजपत दकए जा सक ें गे  और खुली पहुंच का प्रयोग कर जिद्युत का पारेषण दकया \nजा एगाैः \nपरंतु उत् पादन संयंत्र की स्ट्थापना स्ट् ि यं इकाई  द्वारा अथिा दकसी ऐसे जिकासकताा द्वारा की जा  सक े गी \nजजसक े  साथ क ं पनी ने जिद्युत क्रय करार दकया हो।  \n(ख) दकसी जिकासकताा से खुली पहुंच क े माध्यम से निीकरणीय ऊजाा की या तो सीधे या व् या पार अनुज्ञजप्तधारी \nक े  माध्यम  से या जिद्युत बाजारों क े  माध्यम से खरीद  द्वारा। \nस्ट्पष्टीकरण: (1) जिकासकताा से िह  उत्पादन क ं पनी अजभप्रेत है जो ऊजाा क े निीकरणीय स्रोतों से जिद्युत \nऊजाा उत्पाददत  करती है।  \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:2-3:a5ad612f51a1514a",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "a5ad612f51a1514a23bb565194f09fe369d94e02cdf92b19b4177b8748e4b1d1",
+      "extraction_status": "identified",
+      "heading": "जितरण अनुज्ञजप्त से िह व्यजि अजभप्रेत है जजसे समुजचत आयोग  द्वारा जिद्युत के  पुनर्तिक्रय क े  जलए",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 3,
+      "page_start": 2,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:2-2:a32faf5728e017ad",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        2,
+        3
+      ],
+      "text": "(2) जितरण अनुज्ञजप्त से िह व्यजि अजभप्रेत है जजसे समुजचत आयोग  द्वारा जिद्युत के  पुनर्तिक्रय क े  जलए \nखरीद हेतु अनुज्ञजप्त ददया गया है।  \n(ग) जितरण अनुज्ञजप्तधारी से अध्यपेिा द्वारा – (क) कोई इकाई  या तो उपभोग क े एक जनजित प्रजतित या अपने \nसंपूणा उपभोग तक हठरत ऊजाा खरीदने का जिकल् प  चुन  सक े गी और िे इसक े  जलए अपने जितरण \nअनुज्ञजप्तधारी से अध्यपेिा कर सक ें गे , जो हठरत ऊजाा की  ऐसी मात्रा उपाप्त  करेगा और इसकी आपूर्तत करेगा  \nऔर इसजलए उपभोिा क े  पास सौर एिं गैर-सौर क े  जलए अलग-अलग अध्यपेिा देने का लचीलापन होगा।  \n(ख) उपभोिा  स्ट्िैजछछक आधार पर  अपनी बाध् यता से अजधक  निीकरणीय ऊजाा की खरीद कर  सक े गा और  \nकायाा न्ियन में सुजिधा क े  जलए , यह पच्चीस प्रजतित क े  चरणों में हो सक े गी  और ित-प्रजतित तक जा \nसक े गी;  \n(ग) हठरत ऊजाा क े  जलए िैठरफ समुजचत आयोग द्वारा पृथक रूप से अिधाठरत  दकया जाएगा , जजसमें \nनिीकरणीय ऊजाा की औसत पूल बद्ध जिद्युत क्रय लागत, क्रॉस -सजब्सडी प्रभार , यदद कोई हो, और \nहठरत ऊजाा प्रदान करने क े  जलए जितरण अनुज्ञजप्तधारी की जििेकपूणा लागत को किर करने िाले सेिा \nप्रभार सजममजलत  होंगे। \n(घ) जितरण अनुज्ञजप्तधारी से हठरत ऊजाा क े जलए कोई अध्यपेिा न्यूनतम एक िषा की अिजध क े  जलए \nहोगी।  \n(ङ) हठरत ऊजाा की मात्रा कम से कम एक िषा  क े जलए पूिा-जनर्ददष्ट की जाएगी।  \n [भाग  II—खण् ड 3(i)] भारत का राजपत्र : असाधारण   3 \n(च) जितरण अनुज्ञजप्तधारी अथिा जितरण अनुज्ञजप्तधारी क े  अजतठरक् त निीकरणीय ऊजाा स्रोतों  से बाध् य  \nइकाई  क े  निीकरणीय क्रय दाजयत्ि से अजधक खरीदी गई हठरत ऊजाा की गणना  जितरण अनुज्ञजप्तधारी \nक े  निीकरणीय क्रय दाजयत्ि क े  अनुसार  की जाए गी। \n(छ ) जितरण अनुज्ञजप्तधारी स्ट्तर पर आपूर्तत की गई निीकरणीय ऊजाा का लेखांकन माजसक आधार पर \nहोगा।  \n(घ)  क ै जटिि जिद्युत संयंत्र से हठरत ऊजाा क े  उपभोग द्वारा। \n(ङ) लागू जिजनयमों क े  अनुसार  निीकरणीय ऊजाा प्रमाणपत्रों की खरीद द्वारा। \n(च) हठरत हाइड्रोजन या हठरत अमोजनया की खरी द ; \"बाध्य इकाई  हठरत हाइड्रोजन या हठरत अमोजनया क े  क्रय \nद्वारा भी अपने निीकरणीय क्रय दाजयत्ि को पूरा कर सकती है  और ऐसी हठरत हाइड्रोजन या हठरत \nअमोजनया की मात्रा की गणना निीकरणीय स्रोतों से एक मेगािाि  प्रजत घंिा जिद्युत या इसक े  गुणकों से \nउत्पाददत हठरत हाइड्रो जन या हठरत अमोजनया की समतुल्यता पर जिचार करते हुए की जाएगी  तथा इस \nसंबंध में  मानदंड क ें द्रीय आयोग द्वारा अजधसूजचत दकए जाएंगे।  \n(छ ) क ें द्रीय सरकार द्वारा यथाअिधा ठरत, कोई अन्य स्रोत, यदद कोई हों । \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:3-3:e455450053b0e165",
+      "clause_number": "5",
+      "confidence": "medium",
+      "content_sha256": "e455450053b0e1657e16fe3795154d0e4dd58a7b6d1bb02580990708fe9b7c42",
+      "extraction_status": "identified",
+      "heading": "हठरत ऊजाा खुली पहुंच - (1) हठरत ऊजाा क े  उपभोिाओं को हठरत ऊजाा की खुली पहुंच प्रदान करने क े  जलए ,",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 3,
+      "page_start": 3,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        3
+      ],
+      "text": "5. हठरत ऊजाा खुली पहुंच - (1) हठरत ऊजाा क े  उपभोिाओं को हठरत ऊजाा की खुली पहुंच प्रदान करने क े  जलए , \nसमुजचत  आयोग, यदद आिश्यक हो, अपने द्वारा बनाए गए संगत  जिजनयमों में संिोधन कर  सक े गा  और ऐसे \nजिजनयम इन जनयमों क े अनुरूप होंगे।  \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:3-3:650f74bdaaeed2f0",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "650f74bdaaeed2f08eb9dcffe8e25065209bba12e5003ef7c9940a88e47eae9a",
+      "extraction_status": "identified",
+      "heading": "इस संबंध में हठरत ऊजाा की खुली पहुंच क े  जलए नोडल अजभकरण  द्वारा पंद्रह ददनों की अिजध क े  भीतर स भी",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 3,
+      "page_start": 3,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:3-3:e455450053b0e165",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        3
+      ],
+      "text": "(2) इस संबंध में हठरत ऊजाा की खुली पहुंच क े  जलए नोडल अजभकरण  द्वारा पंद्रह ददनों की अिजध क े  भीतर स भी \nआिेदनों को अनु ज्ञा दी जाएगी:  \nपरंतु क े िल िे उपभोिा जो  हठरत ऊजाा खुली पहुंच क े  माध्यम से जिद्युत लेने क े  पात्र होंगे जजनक े  पास सौ \nदकलोिाि और उससे अजधक की अनुबंजधत मांग  अथिा स्ट्िीक ृत भार है तथा  हठरत ऊजाा खुली पहुंच क े  अंतगात \nजिद्युत लेने िाले क ै जटिि उपभोिाओं क े जलए जिद्युत की आपूर्तत की कोई सीमा नहीं होगी।  \nपरंतु यह और दक िाइम ब्लॉकों  की न्यूनतम संख्या , जो बारह  िाइम ब्लॉकों  से अजधक नहीं होगी , जैसी यथोजचत \nितें अजधरोजपत की जा सक ें , जजसक े  जलए उपभोिा खुली पहुंच क े  माध्यम से खपत की गई जिद्युत की मात्रा  में \nपठरितान नहीं करेगा , तादक जितरण अनुज्ञजप्तधारी द्वारा पूरी की जाने िाली मांग में अजधक उतार -चढाि से बचा \nजा सक े ।  \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:3-3:bdbe1e1cb3788a33",
+      "clause_number": "6",
+      "confidence": "medium",
+      "content_sha256": "bdbe1e1cb3788a334a296452cbfdf10d509f7630513808a4b469055221c93f7d",
+      "extraction_status": "identified",
+      "heading": "नोडल अजभकरण  – (1) क ें द्रीय सरकार द्वारा निीकरणीय ऊजाा क े  जलए ससगल सिडो हठरत ऊजाा खुली पहुंच प्रणाली",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 3,
+      "page_start": 3,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        3
+      ],
+      "text": "6. नोडल अजभकरण  – (1) क ें द्रीय सरकार द्वारा निीकरणीय ऊजाा क े  जलए ससगल सिडो हठरत ऊजाा खुली पहुंच प्रणाली \nकी स्ट्थापना और प्रचालन क े  जलए एक  क ें द्रीय नोडल अजभकरण को अजधसूजचत दकया जाएगा । \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:3-3:08bca69b39d71f0d",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "08bca69b39d71f0df77702c07ddc7a0007a0ed4dd1ebbc91718b1a665f831365",
+      "extraction_status": "identified",
+      "heading": "क ें द्रीय नोडल अजभकरण सभी हठरत ऊजाा खुली पहुंच िाले उपभोिाओं क े जलए एक क ें द्रीक ृ त रजजस्ट्री स्ट्थाजपत",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 3,
+      "page_start": 3,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:3-3:bdbe1e1cb3788a33",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        3
+      ],
+      "text": "(2) क ें द्रीय नोडल अजभकरण सभी हठरत ऊजाा खुली पहुंच िाले उपभोिाओं क े जलए एक क ें द्रीक ृ त रजजस्ट्री स्ट्थाजपत \nकरे गा और  हठरत ऊजाा खुली पहुंच से संबंजधत सभी आिेदन क ेंद्रीय नोडल अजभकरण द्वारा स्ट्थाजपत पोिाल पर \nप्रस्ट्तुत दकए जाएंगे  और ये  आिेदन हठरत ऊजाा खुली पहुंच की स्ट् िी क ृ जत क े  जलए समुजचत आयोग द्वारा \nअजधसूजचत संबंजधत नोडल अजभकरण को भेजे  जाएं गे। \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:3-3:38785deaf3b092e3",
+      "clause_number": "(3)",
+      "confidence": "medium",
+      "content_sha256": "38785deaf3b092e3e107008d6b94ae9795c7cce13c850a1178d8e64aef7a7318",
+      "extraction_status": "identified",
+      "heading": "समुजचत आयोग , अल्पािजध क े  जलए हठरत ऊजाा खुली पहुंच प्रदान करने क े  जलए उपयुि भार प्रेषण क ें द्र को ,",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 3,
+      "page_start": 3,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:3-3:bdbe1e1cb3788a33",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        3
+      ],
+      "text": "(3) समुजचत आयोग , अल्पािजध क े  जलए हठरत ऊजाा खुली पहुंच प्रदान करने क े  जलए उपयुि भार प्रेषण क ें द्र को , \nनोडल अजभकरण क े रूप में , और समुजचत आयोग द्वारा पठरभाजषत  दकए जाने िाले , मध्यम और दीघाािजध क े \nजलए हठरत ऊजाा खुली पहुंच प्रदान करने क े जलए , यथाजस्ट्थजत, राज्य या क ें द्रीय पारेषण यूठिजलिी, को नोडल \nअजभकरण क े रूप में अजधसूजचत करेगा।  \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:3-3:3c7238456a0fdb23",
+      "clause_number": "(4)",
+      "confidence": "medium",
+      "content_sha256": "3c7238456a0fdb23ea734d0b7f342e52409911b6bd41a39a3e5590d4726e74e7",
+      "extraction_status": "identified",
+      "heading": "नोडल अजभकरण  क ें द्रीय नोडल अजभकरण क े  पोिाल पर जनता क े  जलए हठरत ऊजाा खुली पहुंच क े  संबंध में",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 3,
+      "page_start": 3,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:3-3:bdbe1e1cb3788a33",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        3
+      ],
+      "text": "(4) नोडल अजभकरण  क ें द्रीय नोडल अजभकरण क े  पोिाल पर जनता क े  जलए हठरत ऊजाा खुली पहुंच क े  संबंध में \nसभी प्रासंजगक जानकारी उपलब्ध कराएं गे। \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:3-3:f8d9f1e23de4a12c",
+      "clause_number": "7",
+      "confidence": "medium",
+      "content_sha256": "f8d9f1e23de4a12c0fbbe20d32e653cc438ac62660687e9deb3319abb81a90e5",
+      "extraction_status": "identified",
+      "heading": "हठरत ऊजाा खुली पहुंच प्रदान करने  की प्रदक्रया - (1) क ें द्रीय नोडल अजभकरण, इन जनयमों क े  प्रारंभ होने क े साि",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 3,
+      "page_start": 3,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        3
+      ],
+      "text": "7. हठरत ऊजाा खुली पहुंच प्रदान करने  की प्रदक्रया - (1) क ें द्रीय नोडल अजभकरण, इन जनयमों क े  प्रारंभ होने क े साि \nददनों की  अिजध क े भीतर, हठरत ऊजाा खुली पहुंच क े जलए जिजनयामक मंच क े  परा मिा से  एक सामान्य आिेदन प्रारूप \nतैयार करेगा  तथा  इस प्रारूप में  हठरत ऊजाा खुली पहुंच क े  जलए आिेदन दक ए जाएं गे। \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:3-4:25f406bac59001a2",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "25f406bac59001a2c5479877331ba044eb83b47b9560f76d9e6d64c4f56a5491",
+      "extraction_status": "identified",
+      "heading": "हठरत ऊजाा खुली पहुंच क े  जलए , पूणा रूप से भरे हुए सभी आिेदन,  क े न्द्रीय नोडल अजभकरण द्वारा स्ट्थाजपत",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 4,
+      "page_start": 3,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:3-3:f8d9f1e23de4a12c",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        3,
+        4
+      ],
+      "text": "(2) हठरत ऊजाा खुली पहुंच क े  जलए , पूणा रूप से भरे हुए सभी आिेदन,  क े न्द्रीय नोडल अजभकरण द्वारा स्ट्थाजपत \nपोिाल पर प्रस्ट्तुत दकए जाएंगे।  4  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART II—SEC. 3(i)] \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:4-4:297496f1252ea5ca",
+      "clause_number": "(3)",
+      "confidence": "medium",
+      "content_sha256": "297496f1252ea5caf06e91070e94e76f99c8944888a349f505b03a2327f5bea6",
+      "extraction_status": "identified",
+      "heading": "संबंजधत नोड ल अजभकरण , जलजखत में एक आदेि द्वारा , पंद्रह ददनों की अिजध क े भीतर हठरत ऊजाा खुली पहुुँच",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 4,
+      "page_start": 4,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:3-3:f8d9f1e23de4a12c",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        4
+      ],
+      "text": "(3) संबंजधत नोड ल अजभकरण , जलजखत में एक आदेि द्वारा , पंद्रह ददनों की अिजध क े भीतर हठरत ऊजाा खुली पहुुँच \nक े  जलए आिेदनों को अनुमोददत करेगी , जजसमें जिफल रहने पर इसे समुजचत आयोग द्वारा यथाजिजनर्ददष्ट \nतकनीकी अपेिाओं की पूर्तत क े  अधीन अनुमोददत समझा  जाएगा।  \nपरंतु हठरत ऊजाा खु ली पहुंच क े  जलए ऐसे आिेदनों को प्रदक्रयागत करने  का क्रम फस्ट्िा इन फस्ट्िा आउि क े \nअनुसार होगा।  \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:4-4:68fd233b98a09834",
+      "clause_number": "(4)",
+      "confidence": "medium",
+      "content_sha256": "68fd233b98a09834b522a2aa7958c490baa4aec1f270b4510c423a92564ed36b",
+      "extraction_status": "identified",
+      "heading": "अल् प अिजध और मध् य अिजध खुली पहुंच की अनुज्ञा तब दी जाएगी , जब पारेषण प्रणाली में दकसी अजभिृजद्ध",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 4,
+      "page_start": 4,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:3-3:f8d9f1e23de4a12c",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        4
+      ],
+      "text": "(4) अल् प अिजध और मध् य अिजध खुली पहुंच की अनुज्ञा तब दी जाएगी , जब पारेषण प्रणाली में दकसी अजभिृजद्ध \nक े  जबना पयााप्त अजतठरि िमता उपलब्ध हो , जबदक दीघाािजध क  खुली पहुंच क े जलए पारेषण प्रणाली में , यदद \nअपेजित हो, अजभिृजद्ध की जा सक े ।  \nपरंतु यदद अजतठरि िमता उपलब्ध हो तो , जिद्यमान प्रणाली में दीघाािजध को प्राथजमकता दी जाएगी  और \nइसक े  अजतठरक् त , गैर-जीिाश्म ईंधन स्रोतों क े जलए खुली पहुंच को जीिाश्म ईंधन से खुली पहुं च पर \nप्राथजमकता दी जाएगी।  \nस्ट्पष्टीकरण: इस जनयम क े प्रयोजनों क े  जलए , \"जीिाश्म ईंधन\" अजभव्यजि में ईंधन जैसे  कोयला , जलग्नाइि, गैस , \nतरल ईंधन या इनक े  संयोजन ऊजाा क े  प्राथजमक स्रोत क े  रूप में सजममजलत  हैं, जजनका उपयोग जिद्युत उत्पादन  \nक े  जलए ताप जिद्युत स्ट्िेिन में दकया जाता है।  \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:4-4:527300fa159e0b74",
+      "clause_number": "(5)",
+      "confidence": "medium",
+      "content_sha256": "527300fa159e0b7497e164ad18c549e063d221b109e23a4f6c9e562f8eb9c440",
+      "extraction_status": "identified",
+      "heading": "खुली पहुुँच क े  जलए दकसी भी आिेदन को तब तक अस्ट्िीकार नहीं दकया जाएगा जब तक दक आिेदक को",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 4,
+      "page_start": 4,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:3-3:f8d9f1e23de4a12c",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        4
+      ],
+      "text": "(5) खुली पहुुँच क े  जलए दकसी भी आिेदन को तब तक अस्ट्िीकार नहीं दकया जाएगा जब तक दक आिेदक को \nमामले में सुनिाई का अिसर नहीं ददया गया है और खुली पहुुँच से इनकार करने िाले सभी आदेि सकारण  \nआदेि होंगे। \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:4-4:422818dee940a27d",
+      "clause_number": "(6)",
+      "confidence": "medium",
+      "content_sha256": "422818dee940a27da4de4e588d7b95668914f94ea64de951481a1a610175a024",
+      "extraction_status": "identified",
+      "heading": "संबंजधत नोडल अजभकरण क े  आदेि क े  जिरुद्ध सभी अपीलें , जनयम 7 क े  उप-जनयम ( 4) क े  अधीन आदेि प्राप्त",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 4,
+      "page_start": 4,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:3-3:f8d9f1e23de4a12c",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        4
+      ],
+      "text": "(6) संबंजधत नोडल अजभकरण क े  आदेि क े  जिरुद्ध सभी अपीलें , जनयम 7 क े  उप-जनयम ( 4) क े  अधीन आदेि प्राप्त \nहोने की तारीख से तीस ददनों की अिजध क े  भीतर , समुजचत आयोग क े  समि होंगी।  \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:4-4:fd51d77b693acc77",
+      "clause_number": "(7)",
+      "confidence": "medium",
+      "content_sha256": "fd51d77b693acc77a25222f58b417fffa55c56cef0996fad5423c4e4a9599319",
+      "extraction_status": "identified",
+      "heading": "समुजचत आयोग तीन महीने की अिजध क े  भीतर अपील का जनपिारा करेगा और उसक े  द्वारा जारी आदेि ,",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 4,
+      "page_start": 4,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:3-3:f8d9f1e23de4a12c",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        4
+      ],
+      "text": "(7) समुजचत आयोग तीन महीने की अिजध क े  भीतर अपील का जनपिारा करेगा और उसक े  द्वारा जारी आदेि , \nपिकारों  क े  जलए बाध्यकारी होगा।  \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:4-4:053c04eec0df48db",
+      "clause_number": "8",
+      "confidence": "medium",
+      "content_sha256": "053c04eec0df48dbcff7818b8c8eb99e9bdb4815ed3cd3e7b54743f35385d97a",
+      "extraction_status": "identified",
+      "heading": "बैंककग  – (1) बैंककग द्वारा जितरण अनुज्ञजप्तधारी को अजतठरि लागत , यदद कोई हो , की प्रजतपूर्तत क े  जलए प्रभारों क े",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 4,
+      "page_start": 4,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        4
+      ],
+      "text": "8. बैंककग  – (1) बैंककग द्वारा जितरण अनुज्ञजप्तधारी को अजतठरि लागत , यदद कोई हो , की प्रजतपूर्तत क े  जलए प्रभारों क े \nभुगतान पर माजसक आधार पर बैंककग की अनुमजत दी जा  सक ेगी और  समुजचत आयोग लागू प्रभार जनयत करेगा।  \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:4-4:5093804792164df0",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "5093804792164df02615308ef1634db47916aeb912a0afb6020541feeea1baad",
+      "extraction_status": "identified",
+      "heading": "हठरत ऊजाा खुली पहुंच उपभोिाओं द्वारा एकजत्रत ऊजाा की  अनुमत  मा त्रा उपभोिाओं द्वारा जितरण",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 4,
+      "page_start": 4,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:4-4:053c04eec0df48db",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        4
+      ],
+      "text": "(2) हठरत ऊजाा खुली पहुंच उपभोिाओं द्वारा एकजत्रत ऊजाा की  अनुमत  मा त्रा उपभोिाओं द्वारा जितरण \nअनुज्ञजप्तधारी से जिद्युत की क ुल माजसक  खपत की  कम से कम तीस  प्रजतित होगी। \nस्ट्पष्टीकरण: इस जनयम क े  प्रयोजनों क े  जलए, \"बैंककग\" अजभव्यजि से  जिड में अंतैःिेजपत अजधिेष हठरत ऊजाा अजभप्रेत \nहै और हठरत ऊजाा खुली पहुुँच उपभोिाओं द्वारा जितरण अनुज्ञजप्तधारी ऊजाा में  जमा की जाती है और इसे अजतठरि \nलागतों , यदद कोई हो, की िजतपूर्तत क े  जलए प्रभारों क े  साथ जलया जाएगा:  \nपरंतु एकजत्रत ऊजाा को  जमा करने क े  पिात  क े  महीनों में अिनीत दकए जाने की अनु ज्ञा नहीं दी जाएगी और माह  क े \nदौरान एक जत्रत ऊजाा क े  जमा दकए जाने  को उसी महीने क े दौरान समायोजजत दकया जाएगा।  \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:4-4:6293fa4a1276144c",
+      "clause_number": "9",
+      "confidence": "medium",
+      "content_sha256": "6293fa4a1276144c7ff83d67ee245b3456c29ec262b84492b4b4516afd5e71e6",
+      "extraction_status": "identified",
+      "heading": "खुली पहुुँच क े  जलए िसूला  जाने िाला प्रभार - (1) हठरत ऊजाा खुली पहुुँच उपभोिाओं पर लगाया जाने िाला",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 4,
+      "page_start": 4,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        4
+      ],
+      "text": "9. खुली पहुुँच क े  जलए िसूला  जाने िाला प्रभार - (1) हठरत ऊजाा खुली पहुुँच उपभोिाओं पर लगाया जाने िाला \nप्रभार जनम्नानुसार होगा: - \n(क ) पारेषण प्रभार; \n(ख) व्हीसलग प्रभार; \n(ग) क्रॉस सजब्सडी प्रभार ; \n(घ) आपा तोपयोगी प्रभार जहां भी लागू हो ; और \n(ङ) उपयुाि प्रभार क े  अलािा , कोई अन्य प्रभार, िसूला नहीं जाएगा।  \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:4-5:fb2439a33ebd4623",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "fb2439a33ebd4623b8f9d8879f8fd08a7598000e71e97f07bb045fbf3365d158",
+      "extraction_status": "identified",
+      "heading": "क्रॉस सजब्सडी अजधभार अजधजनयम क े  अधीन क ें द्रीय सरकार द्वारा अजधसूजचत िैठरफ नीजत क े  उपबंधों क े",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 4,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:4-4:6293fa4a1276144c",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        4,
+        5
+      ],
+      "text": "(2) क्रॉस सजब्सडी अजधभार अजधजनयम क े  अधीन क ें द्रीय सरकार द्वारा अजधसूजचत िैठरफ नीजत क े  उपबंधों क े \nअनुसार होगाैः [भाग  II—खण् ड 3(i)] भारत का राजपत्र : असाधारण   5 \nपरंतु निीकरणीय ऊजाा स्रोतों का प्रयोग कर ते हुए उत्पादन संयंत्र से , हठरत ऊजाा खरीदने िाले हठरत ऊजाा खुली \nपहुंच उपभोिा क े जलए क्रॉस अजधभार , निीकरणीय ऊजाा स्रोतों का प्रयोग करने िाले उत्पादन संयंत्र क े  \nप्रचालनीकरण की तारीख  से बारह िषों क े  दौरान खुली पहुंच प्रदान करने क े  िषा क े  जलए जनयत अजधभार क े  पचास \nप्रजतित से अजधक नहीं बढाया जाएगा।  \nपरंतु यह और दक यदद ऐसे उपभोक् ता  द्वारा जनयत प्रभारों का भुगतान दकया जा रहा है , तो हठरत ऊजाा खुली पहुंच \nउपभोिा ओं क े  जलए अजतठरि अजधभार लागू नहीं होगा।  \nपरंतु यह भी दक खुली पहुंच उपभोक् ता  को अपजिष्ट-से -ऊजाा सं यंत्र से उत्पाददत जिद्युत की आपूर्तत दकए जाने की \nजस्ट्थजत में क्रॉस सजब्सडी अजधभार और अजतठरि अजधभार लागू नहीं होंगे।   \nपरंतु यह भी दक यदद हठरत ऊजाा का उपयोग हठरत हाइड्रोजन तथा हठरत अमोजनया क े  उत्पादन क े  जलए दकया \nजाता है तो क्रॉस सजब्सडी अजधभार और अजतठरि  अजधभार लागू नहीं होंगे।  \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:5-5:c4128fc13065ebf5",
+      "clause_number": "(3)",
+      "confidence": "medium",
+      "content_sha256": "c4128fc13065ebf5598170f38c0cc4c49259a595c8084f4b2019369174b86524",
+      "extraction_status": "identified",
+      "heading": "दकसी उपभोिा द्वारा सं देय क्रॉस सजब्सडी अजधभार ऐसा होगा जो जितरण अनुज्ञजप्तधारी की आपूर्तत क े िेत्र में",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:4-4:6293fa4a1276144c",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "(3) दकसी उपभोिा द्वारा सं देय क्रॉस सजब्सडी अजधभार ऐसा होगा जो जितरण अनुज्ञजप्तधारी की आपूर्तत क े िेत्र में \nक्रॉस सजब्सडी क े  ितामान स्ट्तर को पूरा करे।  \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:5-5:82cc1b1c2f215041",
+      "clause_number": "(4)",
+      "confidence": "medium",
+      "content_sha256": "82cc1b1c2f215041612bdc85fb343b784c03877704b2854191d6404474e4bcde",
+      "extraction_status": "identified",
+      "heading": "आपातोपयोगी  प्रभार, जहां भी लागू  हो तो, राज्य आयोग द्वारा जिजनर्ददष्ट दकया जाएगा  और यदद हठरत ऊजाा",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:4-4:6293fa4a1276144c",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "(4) आपातोपयोगी  प्रभार, जहां भी लागू  हो तो, राज्य आयोग द्वारा जिजनर्ददष्ट दकया जाएगा  और यदद हठरत ऊजाा \nखुली पहुंच उपभोिाओं ने जितरण अनुज्ञजप्तधारी को आपातोपयोगी  व्यिस्ट्था क े  जलए, जिद्युत क े  पठरदान  क े  समय से \nकम से कम चौबीस  घंिे पहले अजिम रूप से , नोठिस ददया है , तो ऐसे  कोई प्रभार लागू नहीं हों गे। \nपरंतु लागू आपातोपयोगी प्रभार उप भोिा िैठरफ प्रिगा क े जलए लागू ऊजाा प्रभारों क े  दस  प्रजतित से अजधक नहीं \nहोंगे। \nस्ट्पष्टीकरण: इस जनयम क े प्रयोजनों क े  जलए , (i) \"आपातोपयोगी प्रभार\" अजभव्यजि से  जितरण अनुज्ञजप्तधारी द्वारा \nदी  गई आपातोपयोगी व्यिस्ट्था की तुलना में खुली पहुुँच उपभोिाओं पर ला गू प्रभार अजभप्रेत हैं, यदद खुली पहुुँच \nउपभोिा उत्पादन  स्रोतों से जिद्युत उपाप्त करने में असमथा हैं , जजन स्रोतों क े  साथ उत्पादक,  पारेषण पठरसंपजत्तयों \nऔर इसी तरह की अन्य किौजतयों क े  कारण जिद्युत उपाप्त करने क े  जलए उनक े करार  हैं। \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:ambiguous_item:5-5:a362888974d3c210",
+      "clause_number": "(ii)",
+      "confidence": "low",
+      "content_sha256": "a362888974d3c2105a9f8ed0e796f656ad13824a1f454e8864cff953bd7241a2",
+      "extraction_status": "ambiguous",
+      "heading": "यह स्ट्पष्ट दकया जाता है दक ऐसी जस्ट्थजतयों में खुली पहुुँच उपभोिा को जितरण अनुज्ञजप्तधारी जैसे िैकजल्पक",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "Ambiguous Roman/alphabetic item; hierarchy intentionally not assigned."
+      ],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "(ii) यह स्ट्पष्ट दकया जाता है दक ऐसी जस्ट्थजतयों में खुली पहुुँच उपभोिा को जितरण अनुज्ञजप्तधारी जैसे िैकजल्पक \nस्रोतों से जिद्युत लेनी पड़ती है और ऐसे उपभोिाओं क े  जलए इन सहाय क  सेिाओं को प्रदान करने क े  जलए जितरण \nअनुज्ञजप्तधारी द्वारा  आपातोपयोगी व्यिस्ट्था बनाए रखने क े जलए उपगत लागत  को दिााना  चाजहए।  \n",
+      "unit_type": "ambiguous_item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:5-5:edb0a78366ff4abf",
+      "clause_number": "10",
+      "confidence": "medium",
+      "content_sha256": "edb0a78366ff4abff28fe9af509e8e47cf8c1a6b7bbeb771b1bc6ec6e7a32341",
+      "extraction_status": "identified",
+      "heading": "हठरत प्रमाण-पत्र - जितरण अनुज्ञजप्तधारी उपभोिाओं क े  निीकरणीय क्रय आिेप से परे अनुज्ञजप्तधारी द्वारा उपभोिा",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "10. हठरत प्रमाण-पत्र - जितरण अनुज्ञजप्तधारी उपभोिाओं क े  निीकरणीय क्रय आिेप से परे अनुज्ञजप्तधारी द्वारा उपभोिा \nको उसक े  अनुरोध पर आपूर्तत की जाने िाली हठरत ऊजाा क े  जलए उपभोिाओं को िार्तषक आधार पर हठरत प्रमाण पत्र \nदेगा।  \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:5-5:4ac215c33d31317a",
+      "clause_number": "11",
+      "confidence": "medium",
+      "content_sha256": "4ac215c33d31317a26c7fb189ee18d00c1ac31619f223175a1b22c554550fe4e",
+      "extraction_status": "identified",
+      "heading": "रेटिग - राज्य आ योग, जितरण अनुज्ञजप्तधारी क े  उपभोिा की रेटिग की अिधारणा को , ऐसे उपभोिा  द्वारा खरीदी",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "11. रेटिग - राज्य आ योग, जितरण अनुज्ञजप्तधारी क े  उपभोिा की रेटिग की अिधारणा को , ऐसे उपभोिा  द्वारा खरीदी \nगई हठरत ऊजाा क े प्रजतित क े  आधार पर , प्रस्ट्तुत कर सक े गा । \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:5-5:07031e95c6fa2266",
+      "clause_number": "12",
+      "confidence": "medium",
+      "content_sha256": "07031e95c6fa2266a482ac3beab4c0303b0ba9ac9f6a751690969f02650fdb8d",
+      "extraction_status": "identified",
+      "heading": "कायापद्धजत संबंधी मॉडल जिजनयम – (1) समस्ट् त खुली पहुंच प्रभारों की गणना हेतु एक सामान्य काया पद्धजत क े  जलए,",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "12. कायापद्धजत संबंधी मॉडल जिजनयम – (1) समस्ट् त खुली पहुंच प्रभारों की गणना हेतु एक सामान्य काया पद्धजत क े  जलए, \nजिजनयामक मंच इ न जनयमों  क े आरंभ होने  की तारीख  से चार माह की  अिजध क े भीतर खुली पहुंच प्रभार, साथ ही \nबैंककग प्रभार की गणना की काया पद्धजत क े  संबंध में एक मॉडल जिजनयम तैयार करेगा।  \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:5-6:4fb457e55b7161b7",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "4fb457e55b7161b78743d86d8deceb967ba4c89ef57dbb08d854424d9c532b93",
+      "extraction_status": "identified",
+      "heading": "जिजनयामक मंच  क े उप-जनयम (1) में जिजनर्ददष्ट कायापद्धजत का जिरचन यह  सुजनजि त करेगा दक जिजभन्न अनुमेय",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 6,
+      "page_start": 5,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:5-5:07031e95c6fa2266",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        5,
+        6
+      ],
+      "text": "(2) जिजनयामक मंच  क े उप-जनयम (1) में जिजनर्ददष्ट कायापद्धजत का जिरचन यह  सुजनजि त करेगा दक जिजभन्न अनुमेय \nप्रभार कष् िकर न हों और हठरत ऊजाा खुली पहुंच उपभोक् ता ओं द्वारा हठरत ऊजाा क े  उपापन को  बढािा देने क े  उद्देश्य \nकी पूर्तत क े  जलए जितरण अनुज्ञजप्तधारी की जििेकपूणा लागत की पूर्तत करें।  \n[फा . सं. 23/09/2021 -आर एंड आर] \nघनश्याम प्रसाद , संयुि सजचि  \n 6  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART II—SEC. 3(i)] \nMINISTRY OF POWER  \nNOTIFICATION \nNew Delhi, the 6th June, 2022 \nG.S.R. 418(E).—In exercise of the powers conferred by sub -section (1) read with clause (z) of  \nsub-section (2) of section 176 of the Electricity Act, 2003 (Act 36 of 2003), the Central Government hereby \nmakes the following rules, namely:-  \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:6-6:4e95c571667b83c5",
+      "clause_number": "1",
+      "confidence": "medium",
+      "content_sha256": "4e95c571667b83c5686e8022488822b0bcc004870f26741a5cc8c8f13b5ee80b",
+      "extraction_status": "identified",
+      "heading": "Short title and commencement.–(1)These rules may be called the Electricity (Promoting Renewable",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "1. Short title and commencement.–(1)These rules may be called the Electricity (Promoting Renewable \nEnergy Through Green Energy Open Access) Rules, 2022. \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:6-6:8cd0c64bbb5f6b71",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "8cd0c64bbb5f6b71599eebcd09fcf4fada03161129a2077468231eac5c4d6cb9",
+      "extraction_status": "identified",
+      "heading": "They shall come into force on the date of their publication in the Official Gazette.",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:6-6:4e95c571667b83c5",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "(2) They shall come into force on the date of their publication in the Official Gazette. \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:6-6:e741276b95261635",
+      "clause_number": "2",
+      "confidence": "medium",
+      "content_sha256": "e741276b952616351ff69e1e41816a847242ae109d52a5adff7a5735463f6e55",
+      "extraction_status": "identified",
+      "heading": "Definitions. – (1) In these rules, unless the context otherwise, requires: -",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "2. Definitions. – (1) In these rules, unless the context otherwise, requires: - \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:item:6-6:82c65aa5e7acee21",
+      "clause_number": "(a)",
+      "confidence": "medium",
+      "content_sha256": "82c65aa5e7acee211b959086568eee53c1a15b594e5cd2665cd5bb64d4c54ccc",
+      "extraction_status": "identified",
+      "heading": "―Act‖ means  the Electricity Act, 2003 (36 of 2003);",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:6-6:e741276b95261635",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "(a) ―Act‖ means  the Electricity Act, 2003 (36 of 2003); \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:item:6-6:122d1e76b037b41c",
+      "clause_number": "(b)",
+      "confidence": "medium",
+      "content_sha256": "122d1e76b037b41c18cf2f9d638ff6e1becda07d1b9fff13e97aed7e61bb1fe6",
+      "extraction_status": "identified",
+      "heading": "―entity‖ means any consumer who has contracted demand orsanctioned l oad of 100 kW or",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:6-6:e741276b95261635",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "(b) ―entity‖ means any consumer who has contracted demand orsanctioned l oad of 100 kW or \nmore except for captive consumers: \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:proviso:6-6:a35441dd716fd1d6",
+      "clause_number": "Provided that",
+      "confidence": "high",
+      "content_sha256": "a35441dd716fd1d69c5b02a368af1dba4b043e5840f35cc9279cc1032bf5fb6c",
+      "extraction_status": "identified",
+      "heading": "in case of captive consumers there shall not be any load limitation;",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": "mop-green-energy-open-access-2022:item:6-6:122d1e76b037b41c",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "Provided that in case of captive consumers there shall not be any load limitation; \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:item:6-6:d1b50bc163170212",
+      "clause_number": "(c)",
+      "confidence": "medium",
+      "content_sha256": "d1b50bc16317021262df616249cb85e77f8f7155fe57524872642ab82ece24c4",
+      "extraction_status": "identified",
+      "heading": "―forum of regulators‖ means the forum as referred to in sub -section (2) of section 166 of the",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:6-6:e741276b95261635",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "(c) ―forum of regulators‖ means the forum as referred to in sub -section (2) of section 166 of the \nAct.  \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:item:6-6:a8291dc2d0138e9d",
+      "clause_number": "(d)",
+      "confidence": "medium",
+      "content_sha256": "a8291dc2d0138e9d50f68a153ae1bd63836e8fb403a7746c421e7df2a5c4a92a",
+      "extraction_status": "identified",
+      "heading": "―green energy‖ means the electrical energy from renewable sources of energyincluding",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:6-6:e741276b95261635",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "(d) ―green energy‖ means the electrical energy from renewable sources of energyincluding \nhydro and storage (if the storage uses renewable energy) or any other technology asmay be \nnotified by the Government of Indiafrom time to time andshall also include any mechanism \nthat utilises green energy to replace fossil fuels including production of green hydrogen or \ngreen ammonia as perprovision of clause G of sub-rule(2)  of rule 4; \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:item:6-6:665c7b1782cdc55d",
+      "clause_number": "(e)",
+      "confidence": "medium",
+      "content_sha256": "665c7b1782cdc55dc50aaff638fb72df920ae63be323ac20a9f7516fdc343411",
+      "extraction_status": "identified",
+      "heading": "―obligated entity‖ means the entities mandated under clause (e) of sub -section(1) of",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:6-6:e741276b95261635",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "(e) ―obligated entity‖ means the entities mandated under clause (e) of sub -section(1) of \nsection86 of theAct  to fulfill Renewable Purchase Obligation, which includes distribution \nlicensee, captive user, andopen access consumer. \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:6-6:ee4e975daeaf186d",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "ee4e975daeaf186ddd7867c2b2acf4c82ad7c7f2371bad015535eb8a2c514619",
+      "extraction_status": "identified",
+      "heading": "The words and expressions used and not defined herein but defined in the Act shall have the",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:6-6:e741276b95261635",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "(2) The words and expressions used and not defined herein but defined in the Act shall have the \nmeaningsrespectively assigned to them in the Act. \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:6-6:6f86c5a11dedc9f5",
+      "clause_number": "3",
+      "confidence": "medium",
+      "content_sha256": "6f86c5a11dedc9f5d0e2c75f847d1138d3be48f1c816414c5c2708307f6dada8",
+      "extraction_status": "identified",
+      "heading": "Applicability.– This rules shall be applicable forgeneration, purchase and consumption of green",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "3. Applicability.– This rules shall be applicable forgeneration, purchase and consumption of green \nenergy as defined under clause (c) of rule 2,including the energy from Waste-to-Energy plant. \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:6-6:7f6ae141b1e9311d",
+      "clause_number": "4",
+      "confidence": "medium",
+      "content_sha256": "7f6ae141b1e9311d5d23892dbb4d42b324f35e3aab84beb2a2e059c4d9c3b999",
+      "extraction_status": "identified",
+      "heading": "Renewable Purchase Obligation .– (1) On and from the date of commencement of these rules,there",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "4. Renewable Purchase Obligation .– (1) On and from the date of commencement of these rules,there \nshall be an uniform renewable purchase obligation, on all obligated entities  in area of a distribution \nlicensee. \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:6-6:5d5347db0693f2f7",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "5d5347db0693f2f7193943548940b52d84acf152959177bb3be76a03d3cac927",
+      "extraction_status": "identified",
+      "heading": "Any entity, whether obligated or not may elect to generate, purchase and consume renewable",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:6-6:7f6ae141b1e9311d",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "(2) Any entity, whether obligated or not may elect to generate, purchase and consume renewable \nenergy as per their requirements by one or more of the following methods:- \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:item:6-6:49c3fc173c3a6095",
+      "clause_number": "(a)",
+      "confidence": "medium",
+      "content_sha256": "49c3fc173c3a60950d6f5edcc6e3c9d11b42a621bc4b789b7b92dffd4d451449",
+      "extraction_status": "identified",
+      "heading": "Own Generation from renewable energy sources .–There shall not be any capacity limit for",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:6-6:5d5347db0693f2f7",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "(A) Own Generation from renewable energy sources .–There shall not be any capacity limit for \ninstallation of power plants from renewable energy sources, by entitiesfor their own consumption \nand such plants may be set up at any location in India and power shall be transmitted by \nusingopenaccess: \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:proviso:6-6:54d013164b9842de",
+      "clause_number": "Provided  that",
+      "confidence": "high",
+      "content_sha256": "54d013164b9842dec89d32cbe72a3bdd19bf9f36936a951b75056a6561f2bfda",
+      "extraction_status": "identified",
+      "heading": "the generating plant may be set up by the entity itself or by a developer with which",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": "mop-green-energy-open-access-2022:item:6-6:49c3fc173c3a6095",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "Provided  that the generating plant may be set up by the entity itself or by a developer with which \nthe entity enters into a power purchase agreement. \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:item:6-6:115e1d8b562138ac",
+      "clause_number": "(b)",
+      "confidence": "medium",
+      "content_sha256": "115e1d8b562138ac90608845a9f7229bacf518aacfe9e7e9b91050fb947f04ec",
+      "extraction_status": "identified",
+      "heading": "By pro curing Renewable Energy through Open Access from any Developer either directly or",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:6-6:5d5347db0693f2f7",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "(B) By pro curing Renewable Energy through Open Access from any Developer either directly or \nthrough a trading licensee or through power markets. \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:explanation:6-6:3d419ce6907bca77",
+      "clause_number": "Explanation",
+      "confidence": "high",
+      "content_sha256": "3d419ce6907bca778c440e54dc51efb0ec7a766659debdb06b1daf58b97e81d3",
+      "extraction_status": "identified",
+      "heading": "(1) Developer means the generating company who generate electrical energy from",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": "mop-green-energy-open-access-2022:item:6-6:115e1d8b562138ac",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "Explanation: (1) Developer means the generating company who generate electrical energy from \nrenewable sources of energy. \n",
+      "unit_type": "explanation"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:6-6:45b7e8eb410599c3",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "45b7e8eb410599c3955c5e05c2bd76bb18a76b9e2dabe242ac56f1ad6ad1f946",
+      "extraction_status": "identified",
+      "heading": "Trading Licenseemeans a person who has been granted a licence by appropriate commission,",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:6-6:7f6ae141b1e9311d",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": "(2) Trading Licenseemeans a person who has been granted a licence by appropriate commission,  \nfor purchase of electricity for resale thereof. \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:item:6-7:fc5c411992aa2bc3",
+      "clause_number": "(c)",
+      "confidence": "medium",
+      "content_sha256": "fc5c411992aa2bc3dd51146b2cb2d6899ec1f5f15d3a2639edd7efeb7198e51e",
+      "extraction_status": "identified",
+      "heading": "By requisition from distribution licensee .–(a) Any entity may elect to purchasegreen energy",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 7,
+      "page_start": 6,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:6-6:45b7e8eb410599c3",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6,
+        7
+      ],
+      "text": "(C) By requisition from distribution licensee .–(a) Any entity may elect to purchasegreen energy \neitherupto a certain percentage of the consumption or its entire consumption and they may place a \nrequisition for this with their distribution licensee, which shall procure such quantity of green [भाग  II—खण् ड 3(i)] भारत का राजपत्र : असाधारण   7 \nenergy and supply it and the consumer shall have the flexibility to give separate r equisition for \nsolar andnon-solar; \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:item:7-7:1f7fb704af292074",
+      "clause_number": "(b)",
+      "confidence": "medium",
+      "content_sha256": "1f7fb704af29207479ff82808f55461b09115786f22bba7e73c8b5c6f6090846",
+      "extraction_status": "identified",
+      "heading": "The consumer may purchase on a voluntary basis, more renewable energy, than he is",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 7,
+      "page_start": 7,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:6-6:45b7e8eb410599c3",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7
+      ],
+      "text": "(b) The consumer may purchase on a voluntary basis, more renewable energy, than he is \nobligated to do and for ease of implementation, this may be  in steps of Twenty five per cent \nand going upto Hundred per cent; \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:item:7-7:5cce23a1455d423a",
+      "clause_number": "(c)",
+      "confidence": "medium",
+      "content_sha256": "5cce23a1455d423a3b4b9f44bcd24ba597fd3071dab5b347670e8fa7443d5591",
+      "extraction_status": "identified",
+      "heading": "The tariff for the green energy shall be determined separatelyby the Appropriate Commission,",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 7,
+      "page_start": 7,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:6-6:45b7e8eb410599c3",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7
+      ],
+      "text": "(c) The tariff for the green energy shall be determined separatelyby the Appropriate Commission, \nwhich shall comprise of the average pooled power purchase cost of the renewable energy, \ncross-subsidy charges if any, and service chargescovering theprudent cost of the distri bution \nlicensee for providing the green energy; \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:item:7-7:14d5eb5c2c983a5e",
+      "clause_number": "(d)",
+      "confidence": "medium",
+      "content_sha256": "14d5eb5c2c983a5e8054f30b8b131595ed7374120c402c2d6c1b34c1ac4bad13",
+      "extraction_status": "identified",
+      "heading": "Any requisition for green energy from a distribution licensee shall be for a minimum period",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 7,
+      "page_start": 7,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:6-6:45b7e8eb410599c3",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7
+      ],
+      "text": "(d) Any requisition for green energy from a distribution licensee shall be for a minimum period \nof one year; \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:item:7-7:d046222d245e4969",
+      "clause_number": "(e)",
+      "confidence": "medium",
+      "content_sha256": "d046222d245e496957d8259e328ec72ce461ed0f36b84b53cc9c9e42bd3b63c2",
+      "extraction_status": "identified",
+      "heading": "The quantum of green energy shall be pre-specified for at least one year;",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 7,
+      "page_start": 7,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:6-6:45b7e8eb410599c3",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7
+      ],
+      "text": "(e) The quantum of green energy shall be pre-specified for at least one year; \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:item:7-7:8feb4446a7573e73",
+      "clause_number": "(f)",
+      "confidence": "medium",
+      "content_sha256": "8feb4446a7573e73b4fd8b12885ed162e0692fbdf9b4719e61a6b1d9ef8e62ac",
+      "extraction_status": "identified",
+      "heading": "The green energy purchased fr om distribution licensee or from Renewable Energy sources",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 7,
+      "page_start": 7,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:6-6:45b7e8eb410599c3",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7
+      ],
+      "text": "(f) The green energy purchased fr om distribution licensee or from Renewable Energy sources \nother than distribution licensee in excess of Renewable Purchase Obligation of obligated \nentity shall be counted towards Renewable Purchase Obligation compliance of the \ndistribution licensee; \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:item:7-7:061359e2c45853e9",
+      "clause_number": "(g)",
+      "confidence": "medium",
+      "content_sha256": "061359e2c45853e99216a8f2a33c03be99efd7836709e38e96ae6bbfe9388cdb",
+      "extraction_status": "identified",
+      "heading": "The Ac counting of renewable energy supplied at distribution licensee level shall be on a",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 7,
+      "page_start": 7,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:6-6:45b7e8eb410599c3",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7
+      ],
+      "text": "(g) The Ac counting of renewable energy supplied at distribution licensee level shall be on a \nmonthly basis; \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:item:7-7:2563855abf32bdaa",
+      "clause_number": "(d)",
+      "confidence": "medium",
+      "content_sha256": "2563855abf32bdaa3613446fe9c1ff30079a9a33677aa16b088097c27d22d0d5",
+      "extraction_status": "identified",
+      "heading": "By consuming green energy from captive power plant.",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 7,
+      "page_start": 7,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:6-6:45b7e8eb410599c3",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7
+      ],
+      "text": "(D) By consuming green energy from captive power plant. \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:item:7-7:f115dc8bdd5ba626",
+      "clause_number": "(e)",
+      "confidence": "medium",
+      "content_sha256": "f115dc8bdd5ba62625fedabe9bd0b836f293293428f20d0c23d3ef9e08d023ee",
+      "extraction_status": "identified",
+      "heading": "By purchasing of renewable energy certificates in accordance with the applicable regulations.",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 7,
+      "page_start": 7,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:6-6:45b7e8eb410599c3",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7
+      ],
+      "text": "(E) By purchasing of renewable energy certificates in accordance with the applicable regulations. \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:item:7-7:c40f984dae417ab8",
+      "clause_number": "(f)",
+      "confidence": "medium",
+      "content_sha256": "c40f984dae417ab8bc3a12b544798fb41425d128f546faba9838c61ce1268227",
+      "extraction_status": "identified",
+      "heading": "Purchase of green hydrogen or green ammonia; ―the obligated entity can also meet their",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 7,
+      "page_start": 7,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:6-6:45b7e8eb410599c3",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7
+      ],
+      "text": "(F) Purchase of green hydrogen or green ammonia; ―the obligated entity can also meet their \nRenewable Purchase Obligation by purchasing green hydrogen or green ammonia and the \nquantum of such green hydrogen or green ammonia would be computed by considering the \nequivalence to the green hydrogenor  green ammonia produced from one MWh of electricity from \nthe renewable sources or its multiples and norms in this regard shall be notified by the Central \nCommission. \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:item:7-7:06e4920b13a77d75",
+      "clause_number": "(g)",
+      "confidence": "medium",
+      "content_sha256": "06e4920b13a77d75fbddaaf9e34062fe61551905c72260a052245283826253fb",
+      "extraction_status": "identified",
+      "heading": "Any other sources, as may be, determinedby the Central Government.",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 7,
+      "page_start": 7,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:6-6:45b7e8eb410599c3",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7
+      ],
+      "text": "(G) Any other sources, as may be, determinedby the Central Government.  \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:7-7:3a3bee4cb1fd92ca",
+      "clause_number": "5",
+      "confidence": "medium",
+      "content_sha256": "3a3bee4cb1fd92ca6edf4f7c5f71bc86670dfacc1c11d2c44d1d43a8b266edc0",
+      "extraction_status": "identified",
+      "heading": "Green Energy Open Access. – (1) To provide Green Energy Open Access to consumers of green",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 7,
+      "page_start": 7,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7
+      ],
+      "text": "5. Green Energy Open Access. – (1) To provide Green Energy Open Access to consumers of green \nenergy, the appropriate Commission may, if necessary, amend the relevant regulations made by it and \nsuch regulations shall be consistent with these rules. \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:7-7:eb63430463e50d92",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "eb63430463e50d92e4ccbfaa06b9b57fd22501de439e2607b6bc447a80d97c8f",
+      "extraction_status": "identified",
+      "heading": "All applications for open access of green energy in this regard shall be allowed by the nodal agency",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 7,
+      "page_start": 7,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:7-7:3a3bee4cb1fd92ca",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7
+      ],
+      "text": "(2) All applications for open access of green energy in this regard shall be allowed by the nodal agency \nwithin a period of fifteen days: \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:proviso:7-7:198534e4f63c1e13",
+      "clause_number": "Provided that",
+      "confidence": "high",
+      "content_sha256": "198534e4f63c1e1324652bacd85961482202ed0b249b86c4c60efd45ac78927f",
+      "extraction_status": "identified",
+      "heading": "only consumers who have contracted demand or sanctioned load of hundred kW and",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 7,
+      "page_start": 7,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:7-7:eb63430463e50d92",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7
+      ],
+      "text": "Provided that only consumers who have contracted demand or sanctioned load of hundred kW and \nabove shall be eligible to take po wer through Green Energy Open Access and there shall be no \nlimit of supply of power for the captive consumers taking power under Green Energy Open Access: \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:proviso:7-7:7266b6ef3db68721",
+      "clause_number": "Provided further that",
+      "confidence": "high",
+      "content_sha256": "7266b6ef3db687216ab0eaa7586849f509985c8555478806d081b3a1758cbfb5",
+      "extraction_status": "identified",
+      "heading": "reasonable conditions such as the minimum number of time blocks, which",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 7,
+      "page_start": 7,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:7-7:eb63430463e50d92",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7
+      ],
+      "text": "Provided further that reasonable conditions such as the minimum number of time blocks, which \nshall not be more than twelve time blocks, for which the consumer shall not change the quantum \nof power consumed through open access may be imposed so as to avoid high variation in demand \nto be met by the distribution licensee. \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:7-7:296cef6092f25e11",
+      "clause_number": "6",
+      "confidence": "medium",
+      "content_sha256": "296cef6092f25e110cca281c791f6f9f4bd4fd680020bb2e6366eae9839f2550",
+      "extraction_status": "identified",
+      "heading": "Nodal Agency.– (1) A Central Nodal Agency shall be notified by the Central Government to set up",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 7,
+      "page_start": 7,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7
+      ],
+      "text": "6. Nodal Agency.– (1) A Central Nodal Agency shall be notified by the Central Government to set up \nand operate a single window green energy open access system for renewable energy. \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:7-7:18bad247604ff60e",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "18bad247604ff60e5743d229f0e73bcbb4e74c7e17f09cc206da6d7cd757cedc",
+      "extraction_status": "identified",
+      "heading": "The Central Nodal agency shall set up a centralised registry for all Green Energy Open Access",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 7,
+      "page_start": 7,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:7-7:296cef6092f25e11",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7
+      ],
+      "text": "(2) The Central Nodal agency shall set up a centralised registry for all Green Energy Open Access \nconsumers and all the applications related to green energy open access shall be submitted on the portal \nset up by the said the Central Nodal Agency and these applications shallget routed to the concerned \nnodal agency notified by the Appropriate Commission for grant of green energy open access.  \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:7-8:11eef886bb554b4b",
+      "clause_number": "(3)",
+      "confidence": "medium",
+      "content_sha256": "11eef886bb554b4b38e70b58eb78ba633cce03be51925a1594510fddc1ca596b",
+      "extraction_status": "identified",
+      "heading": "The Appropriate Commission shall notify the appropriate Load Despatch Centre as the nodal",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 8,
+      "page_start": 7,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:7-7:296cef6092f25e11",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        7,
+        8
+      ],
+      "text": "(3) The Appropriate Commission shall notify the appropriate Load Despatch Centre as the nodal \nagency for grant of green energy open access for short term, to be defined by the Appropriate \nCommission,andthe State or Central Transmission Utility, as the case may be, as the nodal agency for \ngrant of Green Energy Open Access, for medium and long term. 8  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART II—SEC. 3(i)] \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:8-8:8e22f817f70b7879",
+      "clause_number": "(4)",
+      "confidence": "medium",
+      "content_sha256": "8e22f817f70b7879553370d6eb0f7e52a29b35f56868c6d7fee66f827a919395",
+      "extraction_status": "identified",
+      "heading": "The nodal agencies shall make available all relevant information regarding green energy open",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:7-7:296cef6092f25e11",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "(4) The nodal agencies shall make available all relevant information regarding green energy open \naccess to the public on the portal of the Central Nodal Agency. \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:8-8:264efd64f0756c26",
+      "clause_number": "7",
+      "confidence": "medium",
+      "content_sha256": "264efd64f0756c26708f1e061ddeb0bdc20a5e2117a778f874ca7455d80a7d2b",
+      "extraction_status": "identified",
+      "heading": "Procedure for grant of Green Energy Open Access .– (1) The Central Nodal Agency shall prepare,",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "7. Procedure for grant of Green Energy Open Access .– (1) The Central Nodal Agency shall prepare, \nwithin a period of sixty days of commencement of these rules, a common application format for the \nGreen Energy Open Access in consultation  with the Forum of Regulators and applications for the \nGreen Energy Open Access shall be made in this format. \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:8-8:5a94b2f4d0110142",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "5a94b2f4d0110142d27b2154a425563872c7721b814da071c97dc470ec6ee62b",
+      "extraction_status": "identified",
+      "heading": "All the applications for the Green Energy Open Access complete in all respects, shall be submitted",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:8-8:264efd64f0756c26",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "(2) All the applications for the Green Energy Open Access complete in all respects, shall be submitted \non the portal set up by the Central Nodal Agency.   \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:8-8:7735874a4cfe9bd4",
+      "clause_number": "(3)",
+      "confidence": "medium",
+      "content_sha256": "7735874a4cfe9bd4b8bb005e4220421d2011628f537d9656c1f89c165c06ad5f",
+      "extraction_status": "identified",
+      "heading": "The concerned nodal agency shall, by an order in writing, approve the applications for the Green",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:8-8:264efd64f0756c26",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "(3) The concerned nodal agency shall, by an order in writing, approve the applications for the Green \nEnergy Open Access within a period of fifteen days, failing which it shall be deemed to have been \napproved subject to the fulfillment of the techn ical requirements as specified by the appropriate \nCommission: \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:proviso:8-8:983f1d757d8219d8",
+      "clause_number": "Provided that",
+      "confidence": "high",
+      "content_sha256": "983f1d757d8219d82b827057ece4b3cc1a8adbe55707ac65e5891330e63301ab",
+      "extraction_status": "identified",
+      "heading": "the order of processing of such applications for Green Energy Open Access shall be",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:8-8:7735874a4cfe9bd4",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "Provided that the order of processing of such applications for Green Energy Open Access shall be \nfirst in first out. \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:8-8:ddef124faa5e2dce",
+      "clause_number": "(4)",
+      "confidence": "medium",
+      "content_sha256": "ddef124faa5e2dce25387efdaa5773428c7e80818d72741a79a0acf4ceb50516",
+      "extraction_status": "identified",
+      "heading": "The Short term and medium term open access shall be allowed, if there is sufficient spare capacity",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:8-8:264efd64f0756c26",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "(4) The Short term and medium term open access shall be allowed, if there is sufficient spare capacity \navailable in the transmission system without any augmentation whereas for long term open access, the \ntransmission system may be augmented if required: \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:proviso:8-8:f22cab4077aaa596",
+      "clause_number": "Provided that",
+      "confidence": "high",
+      "content_sha256": "f22cab4077aaa5967d0f012b6a95c0b6e9f63383ed5e7777a1a44586aab2f47f",
+      "extraction_status": "identified",
+      "heading": "priority shall be given to long term in the existing system if sp are capacity is",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:8-8:ddef124faa5e2dce",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "Provided that priority shall be given to long term in the existing system if sp are capacity is \navailable and further, open access for non -fossil fuel sources shall be given priority over the open \naccess from the fossil fuel.   \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:explanation:8-8:c03650d0f05a8aa8",
+      "clause_number": "Explanation",
+      "confidence": "high",
+      "content_sha256": "c03650d0f05a8aa847b37c22adb203f8f26a173494aa17ce097d17493c15e9f4",
+      "extraction_status": "identified",
+      "heading": "For the purposes of this rule, the expression ―Fossil Fuel‖includes the fuels such as coal,",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:8-8:ddef124faa5e2dce",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "Explanation: For the purposes of this rule, the expression ―Fossil Fuel‖includes the fuels such as coal, \nlignite, gas, liquid fuel or combination of these as its primary source of energy, which are used in \nThermal Generating Station for generating electricity.  \n",
+      "unit_type": "explanation"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:8-8:867b95bd7fd10fe9",
+      "clause_number": "(5)",
+      "confidence": "medium",
+      "content_sha256": "867b95bd7fd10fe9cc44bc71c8debd1f8c336c317dd5744b502e769475016db7",
+      "extraction_status": "identified",
+      "heading": "No application for open access shall be denied unless the applicant has been given an opportunity",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:8-8:264efd64f0756c26",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "(5) No application for open access shall be denied unless the applicant has been given an opportunity \nof being heard in the matter and all orders denying open access shall be speaking orders. \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:8-8:e02b2f57675fe290",
+      "clause_number": "(6)",
+      "confidence": "medium",
+      "content_sha256": "e02b2f57675fe2900b57261a4cfe95bd08354945ea05798d456b1702bb0137b5",
+      "extraction_status": "identified",
+      "heading": "Appeals against an order of the concerned nodal agency, shall lie beforethe Appropriate",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:8-8:264efd64f0756c26",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "(6)  Appeals against an order of the concerned nodal agency, shall lie beforethe Appropriate \nCommission, within a period of thirty days from the date of receipt of or der under sub -rule (4) of  \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:section:8-8:61fd0993dad1a511",
+      "clause_number": "rule 7",
+      "confidence": "high",
+      "content_sha256": "61fd0993dad1a511abd85f7dc6cdfa70a06a21c502abdc49c6c85f0876a1d584",
+      "extraction_status": "identified",
+      "heading": null,
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "rule 7. \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:8-8:41ba431be66600b9",
+      "clause_number": "(7)",
+      "confidence": "medium",
+      "content_sha256": "41ba431be66600b9e94a64a7d2296aaadf795db09c175ebba84fca3765200090",
+      "extraction_status": "identified",
+      "heading": "The Appropriate Commission shall dispose the appeal within a period of three months and the",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": "mop-green-energy-open-access-2022:section:8-8:61fd0993dad1a511",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "(7)   The Appropriate Commission shall dispose the appeal within a period of three months and the \norder issued by it, shall be binding on the parties. \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:8-8:b1cbc888e628fbe9",
+      "clause_number": "8",
+      "confidence": "medium",
+      "content_sha256": "b1cbc888e628fbe9efd107abe1075803eb03b9593ecc8bcd4ba4db84dcd6fc23",
+      "extraction_status": "identified",
+      "heading": "Banking.– (1) Banking shall be permitted at least on a monthly basis on  payment of charges to",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "8. Banking.– (1) Banking shall be permitted at least on a monthly basis on  payment of charges to \ncompensate additional costs, if any, to the distribution licensee by the Banking and the Appropriate \nCommission shall fix the applicable charges. \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:8-8:3600be54f72474dd",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "3600be54f72474dd46443cc932c3e6efe525927b7a3c3f29c0bc4a023ec00ba7",
+      "extraction_status": "identified",
+      "heading": "The permitted quantum of banked energy by the Green Energy Open Access consumers sha ll be at",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:8-8:b1cbc888e628fbe9",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "(2) The permitted quantum of banked energy by the Green Energy Open Access consumers sha ll be at \nleast thirty percent of the total monthly consumption of electricity from the distribution licensee by the \nconsumers. \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:explanation:8-8:5de1bde699cd3867",
+      "clause_number": "Explanation",
+      "confidence": "high",
+      "content_sha256": "5de1bde699cd38672323fdf908ac27645797a70b13334bb00b2db2d61d126636",
+      "extraction_status": "identified",
+      "heading": "For the purposes of this rule, the expression―Banking‖ means the surplus greenenergy",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:8-8:3600be54f72474dd",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "Explanation: For the purposes of this rule, the expression―Banking‖ means the surplus greenenergy \ninjected in the grid and credit ed with the distribution licensee energy by the Green Energy Open \nAccess consumers and that shall be drawn along with charges to compensate additional costs if any: \n",
+      "unit_type": "explanation"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:proviso:8-8:bcd4cbdd481a3b7f",
+      "clause_number": "Provided that",
+      "confidence": "high",
+      "content_sha256": "bcd4cbdd481a3b7fcb36456170289a9cde7c95bd07bd1fddf86f164b627b9a99",
+      "extraction_status": "identified",
+      "heading": "the credit for banked energy shall not be permitted to be carried forward to subsequent",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:8-8:3600be54f72474dd",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "Provided that the credit for banked energy shall not be permitted to be carried forward to subsequent \nmonths and the credit of energy banked during the month shall be adjusted during the same month. \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:8-8:7b50b55a106bde8b",
+      "clause_number": "9",
+      "confidence": "medium",
+      "content_sha256": "7b50b55a106bde8ba36846790bc7321f4207f0ef8645afdf60bd93c3471475d5",
+      "extraction_status": "identified",
+      "heading": "Charges to be levied for Open Access .– (1) The charges to be levied on Green Energy Open Access",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "9. Charges to be levied for Open Access .– (1) The charges to be levied on Green Energy Open Access \nconsumers shall be as follows:- \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:item:8-8:cc26aefb3618b849",
+      "clause_number": "(a)",
+      "confidence": "medium",
+      "content_sha256": "cc26aefb3618b849d8e3d881dc01baa40dfb3506c7438721d1f3cf5c7d583be7",
+      "extraction_status": "identified",
+      "heading": "Transmission charges;",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:8-8:7b50b55a106bde8b",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "(a) Transmission charges; \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:item:8-8:925665225d576a2f",
+      "clause_number": "(b)",
+      "confidence": "medium",
+      "content_sha256": "925665225d576a2fda9686dd6cf3961579495ed0477e526b3b6f304bdb09d42b",
+      "extraction_status": "identified",
+      "heading": "Wheeling charges;",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:8-8:7b50b55a106bde8b",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "(b) Wheeling charges; \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:item:8-8:980ba0fbed7c33ff",
+      "clause_number": "(c)",
+      "confidence": "medium",
+      "content_sha256": "980ba0fbed7c33ff75613ef170781b9a7f2cfb950a6dd9c5eac8da237e85e281",
+      "extraction_status": "identified",
+      "heading": "Cross subsidy Surcharge;",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:8-8:7b50b55a106bde8b",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "(c) Cross subsidy Surcharge; \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:item:8-8:007889ebcafecaf0",
+      "clause_number": "(d)",
+      "confidence": "medium",
+      "content_sha256": "007889ebcafecaf00ce15671caaf3de0b8113503b89c939d847d475d99f79ac5",
+      "extraction_status": "identified",
+      "heading": "Standby charges wherever applicable; and",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 8,
+      "page_start": 8,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:8-8:7b50b55a106bde8b",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8
+      ],
+      "text": "(d) Standby charges wherever applicable; and \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:item:8-9:41419c6d0d330e88",
+      "clause_number": "(e)",
+      "confidence": "medium",
+      "content_sha256": "41419c6d0d330e88ef428243654b395b363891c42fa0db0b0102aea52d88e1e7",
+      "extraction_status": "identified",
+      "heading": "No other charges except the charges above, shall be levied.",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 9,
+      "page_start": 8,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:8-8:7b50b55a106bde8b",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        8,
+        9
+      ],
+      "text": "(e) No other charges except the charges above, shall be levied. [भाग  II—खण् ड 3(i)] भारत का राजपत्र : असाधारण   9 \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:9-9:b0fc38196d0acbf5",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "b0fc38196d0acbf5a875e996d1e1947ac4cc9e8d9cbfc683825db2b79765bf06",
+      "extraction_status": "identified",
+      "heading": "The Cross subsidy surcharge shall be as per the provisions of tariff policy notified by the Central",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 9,
+      "page_start": 9,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:8-8:7b50b55a106bde8b",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        9
+      ],
+      "text": "(2) The Cross subsidy surcharge shall be as per the provisions of tariff policy notified by the Central \nGovernment under the Act : \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:proviso:9-9:882619e4d84676b4",
+      "clause_number": "Provided that",
+      "confidence": "high",
+      "content_sha256": "882619e4d84676b4e3ec204b26ffa17ebc6d57e8faa61fe994fa619fc68e2686",
+      "extraction_status": "identified",
+      "heading": "the cross subsidy surcharge for Green Energy Open Access Consumer purchasing",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 9,
+      "page_start": 9,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:9-9:b0fc38196d0acbf5",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        9
+      ],
+      "text": "Provided that the cross subsidy surcharge for Green Energy Open Access Consumer purchasing \ngreen energy, from a generating plant using renewable energy sources, shall not be increased, \nduring twelve years from the date of operating of the generating plant using renewable energy \nsources, by more than fifty percent of the surcharge fixed for the year in which open access is \ngranted; \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:proviso:9-9:b5fbb69ca78530c5",
+      "clause_number": "Provided",
+      "confidence": "high",
+      "content_sha256": "b5fbb69ca78530c5f675f6df2d6893fc41075643dcc2f9f9e3d78f458c857000",
+      "extraction_status": "identified",
+      "heading": "further thatthe additional surcharge shall not be applicable for Green Energy Open",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 9,
+      "page_start": 9,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:9-9:b0fc38196d0acbf5",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        9
+      ],
+      "text": "Provided further thatthe additional surcharge shall not be applicable for Green Energy Open \nAccess Consumers,if fixed charges are being paid by such a consumer: \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:proviso:9-9:4fe3abe66a561adf",
+      "clause_number": "Provided also",
+      "confidence": "high",
+      "content_sha256": "4fe3abe66a561adfa74aeb1ae492aa88df22db815dd93426a7c2f29b5b2c1dc3",
+      "extraction_status": "identified",
+      "heading": "that cross subsidy surcharge and additional surcharge shall not be  applicable in case",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 9,
+      "page_start": 9,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:9-9:b0fc38196d0acbf5",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        9
+      ],
+      "text": "Provided also that cross subsidy surcharge and additional surcharge shall not be  applicable in case \npower produced from a Waste-to-Energy plant is supplied to the Open Access Consumer. \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:proviso:9-9:581adee776ea28bf",
+      "clause_number": "Provided also",
+      "confidence": "high",
+      "content_sha256": "581adee776ea28bf85a6261d5f824ab2ca467ade7b948b4eac0584a5ac2f0445",
+      "extraction_status": "identified",
+      "heading": "that Cross subsidy surcharge and additional surcharge shall not be applicable if",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 9,
+      "page_start": 9,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:9-9:b0fc38196d0acbf5",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        9
+      ],
+      "text": "Provided also that Cross subsidy surcharge and additional surcharge shall not be applicable if \ngreen energy is utilized for production of green hydrogen and green ammonia. (3) The cross \nsubsidy surcharge payable by a consumer shall be such as to meet the current level of cross subsidy \nwithin the area of supply of the distribution licensee. \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:9-9:601a0263719c192b",
+      "clause_number": "(4)",
+      "confidence": "medium",
+      "content_sha256": "601a0263719c192be0f065c38689741050b1ec0f0345e91ed66bb0106f24cee1",
+      "extraction_status": "identified",
+      "heading": "The standby charges, wherever applicable, shall be specified by the State Commission and",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 9,
+      "page_start": 9,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:8-8:7b50b55a106bde8b",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        9
+      ],
+      "text": "(4) The standby charges, wherever applicable, shall be specified by the State Commission and \nsuchcharges shall not be applicable if the Green Energy Open Access Consumers have givennotic e, in \nadvance at least twenty four hours before the time of delivery of power, for standby arrangement to the \ndistribution licensee: \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:proviso:9-9:8f3d0003f77e1aa7",
+      "clause_number": "Provided that",
+      "confidence": "high",
+      "content_sha256": "8f3d0003f77e1aa739ebde24fce9346920ee96463c8088632f009b6ff5d5390c",
+      "extraction_status": "identified",
+      "heading": "the applicable standby charges shall not be more than Ten per cent of the energy",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 9,
+      "page_start": 9,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:9-9:601a0263719c192b",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        9
+      ],
+      "text": "Provided that the applicable standby charges shall not be more than Ten per cent of the energy \ncharges applicable to consumer tariff category. \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:explanation:9-9:70a2c714064a33e9",
+      "clause_number": "Explanation",
+      "confidence": "high",
+      "content_sha256": "70a2c714064a33e97ebe22cc389e2866068f33001cab52ae0e061a1ee37dbb1a",
+      "extraction_status": "identified",
+      "heading": "For the purposes of this rule, (i) the expression ―standby charges‖ means the charges",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 9,
+      "page_start": 9,
+      "parent_clause_id": "mop-green-energy-open-access-2022:subclause:9-9:601a0263719c192b",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        9
+      ],
+      "text": "Explanation: For the purposes of this rule, (i) the expression ―standby charges‖ means the charges \napplicable to open access consumers against the standby arrangement provided by the distribution \nlicensee, in case the open access cons umer is unable to procure power from the generating sources \nwith whom they have the agreements to procure power due to outages of generator, transmission assets \nand the like. \n",
+      "unit_type": "explanation"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:ambiguous_item:9-9:9a4a9bd711210971",
+      "clause_number": "(ii)",
+      "confidence": "low",
+      "content_sha256": "9a4a9bd71121097147f3d715814ae472bc2ea0e97f6c459027ea24731ce1dab7",
+      "extraction_status": "ambiguous",
+      "heading": "It is hereby clarified that in such situations the open access consumer has to take power from an",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 9,
+      "page_start": 9,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "Ambiguous Roman/alphabetic item; hierarchy intentionally not assigned."
+      ],
+      "source_page_numbers": [
+        9
+      ],
+      "text": "(ii) It is hereby clarified that in such situations the open access consumer has to take power from an \nalternate sources like the distribution licensee and the charges for maintaining standby arrangements \nfor such consumers should be reflective of the costs incurred by distribution licensee for providing \nthese support services. \n",
+      "unit_type": "ambiguous_item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:9-9:b1366e288aceda25",
+      "clause_number": "10",
+      "confidence": "medium",
+      "content_sha256": "b1366e288aceda25f0bc39016d00530190ff3d855642455c51666d636f30907f",
+      "extraction_status": "identified",
+      "heading": "Green c ertificate.–The distribution licensee shall give green certificate on yearly basis to the",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 9,
+      "page_start": 9,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        9
+      ],
+      "text": "10. Green c ertificate.–The distribution licensee shall give green certificate on yearly basis to the \nconsumers for the green energy supplied by the licensee to consumer on his request beyond the \nrenewable purchase obligation of the consumers. \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:9-9:dd3809642ae47b3d",
+      "clause_number": "11",
+      "confidence": "medium",
+      "content_sha256": "dd3809642ae47b3da0c83f582f7994ac93b7e723f9cf8ad4bd3ccf16e64940f5",
+      "extraction_status": "identified",
+      "heading": "Rating.–The State Commis sion may introduce the concept of rating of the consumer of the",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 9,
+      "page_start": 9,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        9
+      ],
+      "text": "11. Rating.–The State Commis sion may introduce the concept of rating of the consumer of the \ndistribution licensee, based on the percentof green energy purchased by such consumer. \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:numbered_clause:9-9:1c7ddd42a74d8b52",
+      "clause_number": "12",
+      "confidence": "medium",
+      "content_sha256": "1c7ddd42a74d8b52281eb8b252cf6cab71791b9c8c877e97aaa059f22853763b",
+      "extraction_status": "identified",
+      "heading": "Model regulation on methodology. – (1) In order to have acommon methodology for calculation of",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 9,
+      "page_start": 9,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        9
+      ],
+      "text": "12. Model regulation on methodology. – (1) In order to have acommon methodology for calculation of \nall the open access charges, theforum of regulators shall prepare a model regulations on methodology \nfor calculation of open access charges, as well as banking charges within a period of four months from \nthe date of commencement of these rules. \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-green-energy-open-access-2022:subclause:9-9:cc0d334072e37046",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "cc0d334072e37046cb0ee3126958ed8a0c5006c8c5c8c56a94db4c17e4881a05",
+      "extraction_status": "identified",
+      "heading": "The framing of methodology referred to in sub-rule (1), of the forum of regulators shall ensure that",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 9,
+      "page_start": 9,
+      "parent_clause_id": "mop-green-energy-open-access-2022:numbered_clause:9-9:1c7ddd42a74d8b52",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        9
+      ],
+      "text": "(2) The framing of methodology referred to in sub-rule (1), of the forum of regulators shall ensure that \nvarious permissible charges are not beonerous and shall meet the prudent cost of the distribution \nlicensee in order to fulfil the objective of promoting the procurement of green energy by Green Energy \nOpen Access Consumers.  \n[F. No. 23/09/2021-R&R] \nGHANSHYAM PRASAD, Jt. Secy. \n \n \nUploaded by Dte. of Printing at Government of India Press, Ring Road, Mayapuri, New Delhi-110064 \nand Published by the Controller of Publications, Delhi-110054. ",
+      "unit_type": "subclause"
+    }
+  ]
+}

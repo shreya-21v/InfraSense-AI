@@ -1,9 +1,11 @@
 import { useState } from 'react'
 import { Compass, MapPin, Search, Sparkles } from 'lucide-react'
 import { FacilityMap } from '../components/FacilityMap'
+import { InfrastructureSummary } from '../components/InfrastructureSummary'
+import { GridProximityPanel } from '../components/GridProximityPanel'
 import { StatusBanner } from '../components/StatusBanner'
-import { getNearbyInfrastructure } from '../services/api'
-import type { InfrastructureResult } from '../types'
+import { getGridProximity, getNearbyInfrastructure } from '../services/api'
+import type { GridProximityResult, InfrastructureResult } from '../types'
 
 const PRESET_HUBS = [
   { name: 'Delhi / Okhla', lat: 28.528, lon: 77.279 },
@@ -17,7 +19,9 @@ export function MapExplorerPage() {
   const [lat, setLat] = useState(28.528)
   const [lon, setLon] = useState(77.279)
   const [data, setData] = useState<InfrastructureResult | null>(null)
+  const [gridData, setGridData] = useState<GridProximityResult | null>(null)
   const [error, setError] = useState<string | null>(null)
+  const [gridError, setGridError] = useState<string | null>(null)
   const [busy, setBusy] = useState(false)
 
   async function load(customLat?: number, customLon?: number) {
@@ -25,15 +29,22 @@ export function MapExplorerPage() {
     const targetLon = customLon ?? lon
     setBusy(true)
     setError(null)
-    try {
-      const res = await getNearbyInfrastructure(targetLat, targetLon)
-      setData(res)
-    } catch (err) {
-      setError(err instanceof Error ? err.message : 'Lookup failed')
+    setGridError(null)
+    const [osmResult, gridResult] = await Promise.allSettled([
+      getNearbyInfrastructure(targetLat, targetLon),
+      getGridProximity(targetLat, targetLon),
+    ])
+    if (osmResult.status === 'fulfilled') setData(osmResult.value)
+    else {
+      setError(osmResult.reason instanceof Error ? osmResult.reason.message : 'OSM lookup failed')
       setData(null)
-    } finally {
-      setBusy(false)
     }
+    if (gridResult.status === 'fulfilled') setGridData(gridResult.value)
+    else {
+      setGridError(gridResult.reason instanceof Error ? gridResult.reason.message : 'Registered grid asset lookup failed')
+      setGridData(null)
+    }
+    setBusy(false)
   }
 
   function handleSelectHub(hub: (typeof PRESET_HUBS)[0]) {
@@ -51,8 +62,7 @@ export function MapExplorerPage() {
           <h1 className="text-2xl font-bold text-white">Geospatial Grid Explorer</h1>
         </div>
         <p className="mt-2 text-xs leading-relaxed text-slate-400 sm:text-sm">
-          Queries OpenStreetMap through the backend Overpass client. Distances are straight-line
-          geodesic calculations. Proximity to mapped substations does not indicate available spare capacity.
+          Queries OpenStreetMap through the backend Overpass client. Distances are straight-line geodesic calculations to OSM node coordinates or, for ways and relations, to the Overpass bounding-box center. Proximity to mapped substations does not indicate available spare capacity.
         </p>
 
         {/* Quick Hub Presets */}
@@ -105,7 +115,7 @@ export function MapExplorerPage() {
           disabled={busy}
         >
           <Search className="h-4 w-4" />
-          <span>{busy ? 'Querying Overpass…' : 'Lookup Nearby Substations'}</span>
+          <span>{busy ? 'Querying infrastructure…' : 'Lookup Nearby Infrastructure'}</span>
         </button>
       </div>
 
@@ -115,18 +125,10 @@ export function MapExplorerPage() {
         </StatusBanner>
       ) : null}
 
-      {data && !data.available ? (
-        <StatusBanner tone="warn" title="No live OSM features">
-          {data.error ?? 'Unavailable'}
-        </StatusBanner>
-      ) : null}
+      {gridError ? <StatusBanner tone="warn" title="Registered grid asset lookup unavailable">{gridError}</StatusBanner> : null}
 
-      {data && data.available ? (
-        <div className="rounded-xl border border-teal-500/30 bg-teal-500/10 px-4 py-2.5 text-xs text-teal-300 flex items-center justify-between">
-          <span>Found {data.features.length} mapped electrical features in 15 km perimeter</span>
-          <span className="font-mono text-slate-400 text-[11px]">{data.license_attribution}</span>
-        </div>
-      ) : null}
+      {data ? <InfrastructureSummary data={data} /> : null}
+      {gridData ? <GridProximityPanel data={gridData} /> : null}
 
       <div className="rounded-2xl border border-slate-800 bg-slate-900/60 p-4 shadow-sm">
         <div className="mb-2 flex items-center justify-between text-xs text-slate-400">
@@ -143,6 +145,7 @@ export function MapExplorerPage() {
           longitude={lon}
           heightClass="h-[520px]"
           features={data?.features ?? []}
+          registeredAssets={gridData ? Object.values(gridData.assets_by_category).flat() : undefined}
           onMove={(a, b) => {
             setLat(Number(a.toFixed(6)))
             setLon(Number(b.toFixed(6)))

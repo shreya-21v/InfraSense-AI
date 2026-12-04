@@ -44,3 +44,4 @@ Thumbs.db
 .vscode/*
 !.vscode/extensions.json
 *.log
+data/external/bdg2/electricity_cleaned.csv

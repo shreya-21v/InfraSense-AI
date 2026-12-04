@@ -1,0 +1,398 @@
+{
+  "acquired_pdf_count": 16,
+  "documents": [
+    {
+      "acquisition_status": "not_acquired",
+      "document_id": "cea-connectivity-2007",
+      "extraction_status": "not_attempted",
+      "reason": "No source PDF is acquired in the local corpus.",
+      "retrieval_eligibility": "not_assessed"
+    },
+    {
+      "acquisition_status": "not_acquired",
+      "document_id": "cea-connectivity-amendment-2013",
+      "extraction_status": "not_attempted",
+      "reason": "No source PDF is acquired in the local corpus.",
+      "retrieval_eligibility": "not_assessed"
+    },
+    {
+      "acquisition_status": "not_acquired",
+      "document_id": "cea-connectivity-amendment-2019",
+      "extraction_status": "not_attempted",
+      "reason": "No source PDF is acquired in the local corpus.",
+      "retrieval_eligibility": "not_assessed"
+    },
+    {
+      "acquisition_status": "not_acquired",
+      "document_id": "cea-connectivity-draft-2026",
+      "extraction_status": "not_attempted",
+      "reason": "No source PDF is acquired in the local corpus.",
+      "retrieval_eligibility": "not_assessed"
+    },
+    {
+      "acquisition_status": "not_acquired",
+      "document_id": "cea-grid-standards-2010",
+      "extraction_status": "not_attempted",
+      "reason": "No source PDF is acquired in the local corpus.",
+      "retrieval_eligibility": "not_assessed"
+    },
+    {
+      "acquisition_status": "not_acquired",
+      "document_id": "cea-safety-2023",
+      "extraction_status": "not_attempted",
+      "reason": "No source PDF is acquired in the local corpus.",
+      "retrieval_eligibility": "not_assessed"
+    },
+    {
+      "acquisition_status": "not_acquired",
+      "document_id": "cea-safety-amendment-2026",
+      "extraction_status": "not_attempted",
+      "reason": "No source PDF is acquired in the local corpus.",
+      "retrieval_eligibility": "not_assessed"
+    },
+    {
+      "acquisition_status": "acquired",
+      "clauses_artifact": "extracted/clauses/cerc-gna-2022.json",
+      "document_artifact": "extracted/documents/cerc-gna-2022.json",
+      "document_id": "cerc-gna-2022",
+      "english_candidate_unit_count": 521,
+      "extraction_status": "incomplete",
+      "historical_warning_count": 0,
+      "language_page_counts": {
+        "en": 27,
+        "hi": 29
+      },
+      "language_specific_clause_artifact": "extracted/clauses/en/cerc-gna-2022.json",
+      "page_count": 56,
+      "pages_with_text": 56,
+      "retrieval_eligibility": "extraction_incomplete",
+      "structured_unit_count": 520,
+      "unit_count": 521,
+      "warning_count": 52
+    },
+    {
+      "acquisition_status": "acquired",
+      "clauses_artifact": "extracted/clauses/cerc-gna-amendment-2023-1.json",
+      "document_artifact": "extracted/documents/cerc-gna-amendment-2023-1.json",
+      "document_id": "cerc-gna-amendment-2023-1",
+      "english_candidate_unit_count": 149,
+      "extraction_status": "incomplete",
+      "historical_warning_count": 0,
+      "language_page_counts": {
+        "en": 9,
+        "hi": 11
+      },
+      "language_specific_clause_artifact": "extracted/clauses/en/cerc-gna-amendment-2023-1.json",
+      "page_count": 20,
+      "pages_with_text": 20,
+      "retrieval_eligibility": "extraction_incomplete",
+      "structured_unit_count": 148,
+      "unit_count": 149,
+      "warning_count": 19
+    },
+    {
+      "acquisition_status": "acquired",
+      "clauses_artifact": "extracted/clauses/cerc-gna-amendment-2024-2.json",
+      "document_artifact": "extracted/documents/cerc-gna-amendment-2024-2.json",
+      "document_id": "cerc-gna-amendment-2024-2",
+      "english_candidate_unit_count": 0,
+      "extraction_status": "complete",
+      "historical_warning_count": 0,
+      "language_page_counts": {
+        "und": 9
+      },
+      "language_specific_clause_artifact": null,
+      "page_count": 9,
+      "pages_with_text": 9,
+      "retrieval_eligibility": "amendment_only",
+      "structured_unit_count": 77,
+      "unit_count": 78,
+      "warning_count": 0
+    },
+    {
+      "acquisition_status": "acquired",
+      "clauses_artifact": "extracted/clauses/cerc-gna-amendment-2025-3.json",
+      "document_artifact": "extracted/documents/cerc-gna-amendment-2025-3.json",
+      "document_id": "cerc-gna-amendment-2025-3",
+      "english_candidate_unit_count": 442,
+      "extraction_status": "incomplete",
+      "historical_warning_count": 0,
+      "language_page_counts": {
+        "en": 49,
+        "hi": 41
+      },
+      "language_specific_clause_artifact": "extracted/clauses/en/cerc-gna-amendment-2025-3.json",
+      "page_count": 90,
+      "pages_with_text": 90,
+      "retrieval_eligibility": "extraction_incomplete",
+      "structured_unit_count": 441,
+      "unit_count": 442,
+      "warning_count": 49
+    },
+    {
+      "acquisition_status": "acquired",
+      "clauses_artifact": "extracted/clauses/cerc-gna-amendment-2026-4.json",
+      "document_artifact": "extracted/documents/cerc-gna-amendment-2026-4.json",
+      "document_id": "cerc-gna-amendment-2026-4",
+      "english_candidate_unit_count": 168,
+      "extraction_status": "incomplete",
+      "historical_warning_count": 0,
+      "language_page_counts": {
+        "en": 17,
+        "hi": 11
+      },
+      "language_specific_clause_artifact": "extracted/clauses/en/cerc-gna-amendment-2026-4.json",
+      "page_count": 28,
+      "pages_with_text": 28,
+      "retrieval_eligibility": "extraction_incomplete",
+      "structured_unit_count": 167,
+      "unit_count": 168,
+      "warning_count": 14
+    },
+    {
+      "acquisition_status": "acquired",
+      "document_id": "cerc-ie-grid-code-2023",
+      "extraction_status": "not_attempted",
+      "reason": "Source acquired in Phase 9.3; Phase 9.1 extraction has not been run for this document.",
+      "retrieval_eligibility": "not_assessed",
+      "page_count": 185
+    },
+    {
+      "acquisition_status": "acquired",
+      "clauses_artifact": "extracted/clauses/cerc-ie-grid-code-2024-1.json",
+      "document_artifact": "extracted/documents/cerc-ie-grid-code-2024-1.json",
+      "document_id": "cerc-ie-grid-code-2024-1",
+      "english_candidate_unit_count": 25,
+      "extraction_status": "incomplete",
+      "historical_warning_count": 0,
+      "language_page_counts": {
+        "en": 3,
+        "hi": 5
+      },
+      "language_specific_clause_artifact": "extracted/clauses/en/cerc-ie-grid-code-2024-1.json",
+      "page_count": 8,
+      "pages_with_text": 8,
+      "retrieval_eligibility": "extraction_incomplete",
+      "structured_unit_count": 24,
+      "unit_count": 25,
+      "warning_count": 9
+    },
+    {
+      "acquisition_status": "not_acquired",
+      "document_id": "electricity-act-2003",
+      "extraction_status": "not_attempted",
+      "reason": "No source PDF is acquired in the local corpus.",
+      "retrieval_eligibility": "not_assessed"
+    },
+    {
+      "acquisition_status": "not_acquired",
+      "document_id": "gerc-green-open-access-2024",
+      "extraction_status": "not_attempted",
+      "reason": "No source PDF is acquired in the local corpus.",
+      "retrieval_eligibility": "not_assessed"
+    },
+    {
+      "acquisition_status": "not_acquired",
+      "document_id": "gerc-green-open-access-amendment-2024-1",
+      "extraction_status": "not_attempted",
+      "reason": "No source PDF is acquired in the local corpus.",
+      "retrieval_eligibility": "not_assessed"
+    },
+    {
+      "acquisition_status": "not_acquired",
+      "document_id": "gerc-green-open-access-amendment-2025-2",
+      "extraction_status": "not_attempted",
+      "reason": "No source PDF is acquired in the local corpus.",
+      "retrieval_eligibility": "not_assessed"
+    },
+    {
+      "acquisition_status": "not_acquired",
+      "document_id": "gerc-green-open-access-amendment-2025-3",
+      "extraction_status": "not_attempted",
+      "reason": "No source PDF is acquired in the local corpus.",
+      "retrieval_eligibility": "not_assessed"
+    },
+    {
+      "acquisition_status": "not_acquired",
+      "document_id": "gerc-grid-interactive-distributed-renewables-2026",
+      "extraction_status": "not_attempted",
+      "reason": "No source PDF is acquired in the local corpus.",
+      "retrieval_eligibility": "not_assessed"
+    },
+    {
+      "acquisition_status": "not_acquired",
+      "document_id": "kerc-green-open-access-2023",
+      "extraction_status": "not_attempted",
+      "reason": "No source PDF is acquired in the local corpus.",
+      "retrieval_eligibility": "not_assessed"
+    },
+    {
+      "acquisition_status": "not_acquired",
+      "document_id": "kerc-open-access-2025-candidate",
+      "extraction_status": "not_attempted",
+      "reason": "No source PDF is acquired in the local corpus.",
+      "retrieval_eligibility": "not_assessed"
+    },
+    {
+      "acquisition_status": "not_acquired",
+      "document_id": "kerc-supply-code-2004",
+      "extraction_status": "not_attempted",
+      "reason": "No source PDF is acquired in the local corpus.",
+      "retrieval_eligibility": "not_assessed"
+    },
+    {
+      "acquisition_status": "acquired",
+      "clauses_artifact": "extracted/clauses/mop-electricity-act-rules-compilation-2023.json",
+      "document_artifact": "extracted/documents/mop-electricity-act-rules-compilation-2023.json",
+      "document_id": "mop-electricity-act-rules-compilation-2023",
+      "english_candidate_unit_count": 0,
+      "extraction_status": "complete",
+      "historical_warning_count": 189,
+      "language_page_counts": {
+        "und": 245
+      },
+      "language_specific_clause_artifact": null,
+      "page_count": 245,
+      "pages_with_text": 245,
+      "retrieval_eligibility": "excluded_mixed_compilation",
+      "structured_unit_count": 2222,
+      "unit_count": 2223,
+      "warning_count": 185
+    },
+    {
+      "acquisition_status": "acquired",
+      "clauses_artifact": "extracted/clauses/mop-green-energy-open-access-2022.json",
+      "document_artifact": "extracted/documents/mop-green-energy-open-access-2022.json",
+      "document_id": "mop-green-energy-open-access-2022",
+      "english_candidate_unit_count": 0,
+      "extraction_status": "complete",
+      "historical_warning_count": 0,
+      "language_page_counts": {
+        "und": 9
+      },
+      "language_specific_clause_artifact": null,
+      "page_count": 9,
+      "pages_with_text": 9,
+      "retrieval_eligibility": "source_status_unverified",
+      "structured_unit_count": 103,
+      "unit_count": 104,
+      "warning_count": 0
+    },
+    {
+      "acquisition_status": "acquired",
+      "clauses_artifact": "extracted/clauses/mop-green-energy-open-access-amendment-2023-1.json",
+      "document_artifact": "extracted/documents/mop-green-energy-open-access-amendment-2023-1.json",
+      "document_id": "mop-green-energy-open-access-amendment-2023-1",
+      "english_candidate_unit_count": 0,
+      "extraction_status": "complete",
+      "historical_warning_count": 0,
+      "language_page_counts": {
+        "und": 4
+      },
+      "language_specific_clause_artifact": null,
+      "page_count": 4,
+      "pages_with_text": 4,
+      "retrieval_eligibility": "source_status_unverified",
+      "structured_unit_count": 25,
+      "unit_count": 26,
+      "warning_count": 0
+    },
+    {
+      "acquisition_status": "acquired",
+      "clauses_artifact": "extracted/clauses/mop-green-energy-open-access-amendment-2023-2.json",
+      "document_artifact": "extracted/documents/mop-green-energy-open-access-amendment-2023-2.json",
+      "document_id": "mop-green-energy-open-access-amendment-2023-2",
+      "english_candidate_unit_count": 0,
+      "extraction_status": "complete",
+      "historical_warning_count": 0,
+      "language_page_counts": {
+        "und": 3
+      },
+      "language_specific_clause_artifact": null,
+      "page_count": 3,
+      "pages_with_text": 3,
+      "retrieval_eligibility": "source_status_unverified",
+      "structured_unit_count": 12,
+      "unit_count": 13,
+      "warning_count": 0
+    },
+    {
+      "acquisition_status": "acquired",
+      "document_id": "mop-rights-consumers-2020",
+      "extraction_status": "not_attempted",
+      "reason": "Source acquired in Phase 9.3; Phase 9.1 extraction has not been run for this document.",
+      "retrieval_eligibility": "not_assessed",
+      "page_count": 10
+    },
+    {
+      "acquisition_status": "acquired",
+      "clauses_artifact": "extracted/clauses/mop-rights-consumers-amendment-2022.json",
+      "document_artifact": "extracted/documents/mop-rights-consumers-amendment-2022.json",
+      "document_id": "mop-rights-consumers-amendment-2022",
+      "english_candidate_unit_count": 0,
+      "extraction_status": "complete",
+      "historical_warning_count": 0,
+      "language_page_counts": {
+        "und": 4
+      },
+      "language_specific_clause_artifact": null,
+      "page_count": 4,
+      "pages_with_text": 4,
+      "retrieval_eligibility": "principal_missing",
+      "structured_unit_count": 27,
+      "unit_count": 28,
+      "warning_count": 0
+    },
+    {
+      "acquisition_status": "acquired",
+      "clauses_artifact": "extracted/clauses/mop-rights-consumers-amendment-2023.json",
+      "document_artifact": "extracted/documents/mop-rights-consumers-amendment-2023.json",
+      "document_id": "mop-rights-consumers-amendment-2023",
+      "english_candidate_unit_count": 0,
+      "extraction_status": "complete",
+      "historical_warning_count": 0,
+      "language_page_counts": {
+        "und": 4
+      },
+      "language_specific_clause_artifact": null,
+      "page_count": 4,
+      "pages_with_text": 4,
+      "retrieval_eligibility": "principal_missing",
+      "structured_unit_count": 16,
+      "unit_count": 17,
+      "warning_count": 0
+    },
+    {
+      "acquisition_status": "acquired",
+      "clauses_artifact": "extracted/clauses/mop-rights-consumers-amendment-2024.json",
+      "document_artifact": "extracted/documents/mop-rights-consumers-amendment-2024.json",
+      "document_id": "mop-rights-consumers-amendment-2024",
+      "english_candidate_unit_count": 0,
+      "extraction_status": "complete",
+      "historical_warning_count": 0,
+      "language_page_counts": {
+        "und": 6
+      },
+      "language_specific_clause_artifact": null,
+      "page_count": 6,
+      "pages_with_text": 6,
+      "retrieval_eligibility": "principal_missing",
+      "structured_unit_count": 48,
+      "unit_count": 49,
+      "warning_count": 0
+    },
+    {
+      "document_id": "mop-rights-consumers-amendment-2021",
+      "acquisition_status": "acquired",
+      "extraction_status": "not_attempted",
+      "page_count": 4,
+      "retrieval_eligibility": "not_assessed",
+      "reason": "Source acquired in Phase 9.3; Phase 9.1 extraction has not been run for this document."
+    }
+  ],
+  "page_language_metadata": "manifests/page_language_ranges.json",
+  "registry_version": "phase9.0-v1",
+  "schema_version": "phase9.1.1-v1",
+  "scope": "Local acquired PDFs only; no network access; no amendment consolidation.",
+  "verification_as_of": "2026-11-23"
+}

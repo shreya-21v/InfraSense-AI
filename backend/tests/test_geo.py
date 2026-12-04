@@ -20,6 +20,21 @@ def test_does_not_use_degree_subtraction() -> None:
     assert abs(metres / 1000.0 - degree_delta) > 100
 
 
+def test_rejects_non_finite_or_out_of_range_coordinates() -> None:
+    for coordinates in (
+        (float("nan"), 0.0, 0.0, 0.0),
+        (0.0, float("inf"), 0.0, 0.0),
+        (91.0, 0.0, 0.0, 0.0),
+        (0.0, 0.0, 0.0, 181.0),
+    ):
+        try:
+            geodesic_distance_m(*coordinates)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("Expected invalid WGS84 coordinates to be rejected")
+
+
 def test_voltage_volts() -> None:
     values, flags = parse_osm_voltage_kv("220000")
     assert values == [220.0]

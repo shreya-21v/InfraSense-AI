@@ -1,0 +1,52 @@
+# Authoritative Grid Data Acquisition Readiness
+
+**Project:** InfraSense AI
+**Review date:** 12 November 2026
+**Scope:** Access readiness only. No access was requested, no credentials were used, and no data was imported.
+
+## Current baseline and conclusions
+
+The project has 330 distinct OSM candidates, 10 Phase 5.2 identity investigations (9 identity corroborated and one partial), no independently verified coordinates from Phase 5.3, no official grid assets in the production registry, and 85 separate CEA regional observations. These counts are project-supplied/current audit context; they do not imply asset coverage.
+
+The most realistic Karnataka pathway is a written, scoped academic request to KPTCL as data custodian, with KSRSAC guidance on geospatial format and sharing. Public K-GIS downloads currently list administrative boundary datasets and maps, not electrical asset layers. Its page warns that data are not for legal use and that derived information must be validated with agencies; it also warns against data leakage or misuse. A 2017 K-GIS design document establishes that departmental GIS asset layers and QA/QC were part of the program design, but it is not proof that KPTCL records are currently shareable externally. The current K-GIS downloads page identifies KSRSAC as owner/maintainer and shows a last-updated date of 21 April 2026. [K-GIS downloads](https://kgis.ksrsac.in/kgis/downloads.aspx) · [K-GIS Asset Version 1, August 2017](https://ksrsac.in/web/sites/default/files/projects/2018-02/K-GIS%20Asset%20Version%201%20Document.pdf)
+
+ISRO/SAC Energy Map is a realistic national discovery and potential candidate source, but its geospatial feature data are restricted to authorized users. The official guide describes account access through an authorized nodal officer of a participating ministry/department, routed to the Director (Energy), NITI Aayog. No login was attempted. Public metadata and layer visualization do not constitute permission to extract, retain, or redistribute feature records. [Energy Map portal](https://vedas.sac.gov.in/energymap/view/powergis.jsp) · [About and access statement](https://vedas.sac.gov.in/energymap/site/about.html?lang=english) · [Official user guide](https://vedas.sac.gov.in/powergis_main/site/content/geospatial_energy_map_India_user_guide.pdf)
+
+CTUIL provides a practical, limited review-only path for certain ISTS renewable-energy pooling stations. Its public page links coordinate PDFs, and a bay-allocation report contains named substations, coordinate text, region, planned/existing/under-implementation transformation capacity, connectivity/bay information, and remarks. Some coordinates are explicitly boundary or tentative coordinates, not surveyed station points. The documents do not establish a complete as-built national inventory, current operating status, coordinate accuracy, or reuse license. [Tentative Coordinates of RE PS](https://ctuil.in/Tentative-Coordinates-of-RE-PS) · [Status of allocation of bays, February 2025 report](https://ctuil.in/uploads/assets/174644368967Allocation%20of%20bays%20Feb%2725_R3.pdf)
+
+## Source comparison
+
+| Source | Coverage and available asset data | Location, attributes, vintage | Access and suitability |
+|---|---|---|---|
+| ISRO/SAC Geospatial Energy Map of India, NITI Aayog/ISRO | India-wide thematic portal; public portal lists Substations and Transmission Lines layers. About page says utility data from about 38 utility companies are organized. | User-guide substation attributes include datasource, sheet, utility, substation, owner, voltage, latitude, longitude, Transcap, details, village, commissioning date, modified-by and confirmation. Meaning/unit of Transcap needs custodian clarification. The guide does not establish the production grid layers' CRS, coordinate type/accuracy, or a uniform asset vintage. Portal says third-party custodians supply data and completeness/update regularity is not guaranteed. | Metadata/viewing are public; feature data require authorized login. The guide's KML/GeoJSON download is for user-created/drawn features, not evidence of bulk export of restricted layers. Strong discovery candidate after authorization; not import-ready without access terms, metadata and field validation. |
+| KPTCL | Karnataka transmission utility. Public documents can identify some substations, schemes, voltage ratios, capacity/progress and commissioning context. KPTCL GIS work has been described for transmission lines, EHV cables, towers and connected substations in a Bengaluru transmission zone. | Public progress reports can include station, voltage ratio, capacity, progress, tested/commissioned MVA and target dates, usually without coordinates. The 2023 Karnataka legislative reply is evidence of GIS survey/work, not evidence the dataset is externally downloadable. No current public asset-coordinate schema, CRS, vintage or national coverage established. | Formal written permission required for non-public utility GIS. Best first Karnataka approach because the asset custodian can confirm identity/status and can route a shareable extract. Ask for a minimal academic subset and explicit permitted use. |
+| KSRSAC / K-GIS | Karnataka statewide GIS framework. Public downloads inspected list administrative boundaries, map downloads and reports; no electrical grid asset download was listed. | 2017 K-GIS design document describes geotagged departmental asset layers, QA/QC and a version-1 WGS 84 / UTM framework. Do not assume this CRS applies to a current KPTCL extract. K-GIS website says current online geospatial information is representational and must be validated; its download page warns about leakage/misuse. | Public admin boundary files are available in PDF/SHP/KML. Electrical asset data access and academic external sharing are not established; request KSRSAC assistance and KPTCL custodian approval. |
+| CTUIL / Central Transmission Utility of India Ltd. | Selected ISTS and RE pooling stations, not a comprehensive distribution/sub-transmission inventory. Public coordinate sheets and bay-allocation/status reports are available. | Reports may show station name, region, coordinate text, voltage, transformation capacity split by planned/existing/under implementation, connectivity/bay fields, margins and remarks. February 2025 report is a dated snapshot. Footnotes distinguish boundary coordinates (site periphery) and tentative coordinates subject to land availability. No CRS or positional accuracy is established in the reviewed allocation table. | Public PDFs are downloadable. A small, review-only source pilot is realistic, but retain planning status, geometry type, exact date and PDF evidence; do not interpret old bay margins as present capacity. Reuse permission was not clear in reviewed reports. |
+| OSM candidates already in InfraSense | Candidate coverage reflects four saved assessment snapshots, not India-wide completeness. | OSM element type + ID is the identity; tags and coordinates are community supplied. Repeated snapshots are repeated observations, not independent validation. | Already available as a separate review dataset. Appropriate for candidate discovery only; never treat it as authoritative verification. |
+
+**Additional official references:** [Karnataka legislative reply concerning KPTCL GIS mapping](https://kla.kar.nic.in/council/Replies/unstarred/10072023/usq439%2810072023%29.pdf); the document was not retrievable in this web review, so the prior investigation's description should be checked against a local copy before relying on its wording. [CTUIL tentative coordinate index](https://ctuil.in/Tentative-Coordinates-of-RE-PS).
+
+## What the sources can and cannot establish
+
+- A named station in an official directory can corroborate identity, but does not independently corroborate a candidate's point coordinate.
+- A coordinate pair must be classified as surveyed/asset point, approximate point, site centroid, boundary corner, tentative planning point, or unknown. Boundary corners must not be collapsed into a station point.
+- A stated transformation capacity is not transformer-specific nameplate unless the source says so and unambiguously identifies the equipment. It is never actual loading or spare capacity.
+- Planned, under-construction, commissioned, tested, and operational descriptions must remain distinct and source-attributed.
+- State/system energy or peak statistics support regional context only, not local asset capacity or connection availability.
+- No reviewed source here provides reliable site-specific spare transformer capacity or connection approval.
+
+## Recommended access sequence and first pilot
+
+1. Send the Karnataka request in [kptcl_academic_data_request.md](kptcl_academic_data_request.md) to the competent KPTCL data-sharing authority and request KSRSAC GIS-format/metadata guidance. Ask the recipient to route it internally if needed. Request only an approved, non-sensitive subset.
+2. Submit the separate [ISRO/SAC academic access request](isro_sac_access_request.md) through an authorized participating ministry/department nodal officer, following the current official user guide. Do not seek or use another person's credentials.
+3. While approvals are pending, define a CTUIL document-level pilot for one clearly scoped station such as Koppal-II from the February 2025 bay-allocation report. Stage it for human review only; its boundary-coordinate and project-status semantics must be retained. Do not insert it into the registry.
+4. Ask each provider for written permission, attribution requirements, redistribution limits, update cadence, field dictionary, CRS, geometry semantics, and an authoritative status date before any ingestion design is finalized.
+
+## Unavailable or unresolved information
+
+- No authorized Energy Map account or export permission; current layer data, detailed field definitions, underlying CRS and coordinate accuracy were not independently inspected.
+- No public KPTCL/KSRSAC grid asset download or external academic sharing permission was found.
+- Current KPTCL asset identifiers, coordinate precision, transformer-level geometry, operational status and current data vintage remain unknown.
+- CTUIL records are selected transmission planning records; tentative/boundary coordinates and dated capacity/margin values are not equivalent to as-built asset data.
+- Reuse rights for the reviewed CTUIL PDFs were not explicit.
+- These are access-readiness findings as of the review date and should be reconfirmed before acquisition.

@@ -7,38 +7,55 @@ import {
   AlertTriangle,
 } from 'lucide-react'
 import { getMapTileConfig } from '../services/mapConfig'
-import type { InfraFeature } from '../types'
+import type { InfraFeature, InfrastructureCategory } from '../types'
+import type { GridAssetCategory, GridAssetVerificationStatus, GridProximityAsset } from '../types'
+import {
+  getInfrastructureCategory,
+  hasValidFeatureCoordinates,
+} from '../services/infrastructure'
+import { distanceBasisDescription } from '../services/assessmentDisplay'
+import { RegisteredGridGeometryLayer, geometryDisplayStatusLabel } from './RegisteredGridGeometryLayer'
+import {
+  formatGeometryValue,
+  getLinkedGridGeometryObservation,
+  parseRegisteredGridAssetGeometry,
+} from '../services/gridAssetGeometry'
 
 type Props = {
   latitude: number
   longitude: number
+  proposedLatitude?: number
+  proposedLongitude?: number
   features?: InfraFeature[]
+  registeredAssets?: GridProximityAsset[]
   onMove?: (lat: number, lon: number) => void
+  onSelectProposed?: (lat: number, lon: number) => void
   heightClass?: string
 }
 
-function ClickCatcher({ onMove }: { onMove: (lat: number, lon: number) => void }) {
+function ClickCatcher({
+  onMove,
+  onSelectProposed,
+}: {
+  onMove?: (lat: number, lon: number) => void
+  onSelectProposed?: (lat: number, lon: number) => void
+}) {
   useMapEvents({
     click(event) {
-      onMove(event.latlng.lat, event.latlng.lng)
+      if (onSelectProposed) {
+        onSelectProposed(event.latlng.lat, event.latlng.lng)
+      } else if (onMove) {
+        onMove(event.latlng.lat, event.latlng.lng)
+      }
     },
   })
   return null
 }
 
-type FeatureType = 'substation' | 'transformer' | 'line' | 'plant' | 'other'
+type FeatureType = InfrastructureCategory
 type FeatureCategory = 'all' | FeatureType
 type VoltageCategory = 'all' | 'ehv' | 'hv' | 'mv' | 'lv_or_unspecified'
 type DistanceFilter = 'all' | '5' | '10' | '15'
-
-function getFeatureCategory(feature: InfraFeature): FeatureType {
-  const tag = (feature.power_tag ?? '').toLowerCase()
-  if (tag === 'substation') return 'substation'
-  if (tag === 'transformer') return 'transformer'
-  if (tag === 'line' || tag === 'minor_line' || tag === 'cable' || tag === 'tower') return 'line'
-  if (tag === 'plant' || tag === 'generator') return 'plant'
-  return 'other'
-}
 
 function getVoltageCategory(feature: InfraFeature): VoltageCategory {
   const kvList = feature.voltage_kv
@@ -64,6 +81,13 @@ const ICONS_CONFIG: Record<
     label: 'Proposed Facility',
     svg: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>`,
   },
+  proposed: {
+    color: '#f59e0b',
+    border: '#d97706',
+    bg: '#78350f',
+    label: 'Proposed Map Location (Unconfirmed)',
+    svg: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" stroke-dasharray="3 3"/><path d="M12 8v4M12 16h.01"/></svg>`,
+  },
   substation: {
     color: '#fbbf24',
     border: '#d97706',
@@ -82,7 +106,7 @@ const ICONS_CONFIG: Record<
     color: '#22d3ee',
     border: '#0891b2',
     bg: '#164e63',
-    label: 'Transmission Line / Tower',
+    label: 'Power Line / Cable',
     svg: `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M5 7h14M7 13h10M3 19h18M7 7l5 15M17 7l-5 15"/></svg>`,
   },
   plant: {
@@ -131,23 +155,45 @@ function makeLeafletIcon(key: string, isFacility = false) {
   })
 }
 
+function makeRegisteredGridIcon(category: GridAssetCategory) {
+  const substation = category === 'substation'
+  const color = substation ? '#fbbf24' : '#38bdf8'
+  const html = `<div aria-label="Registered ${substation ? 'substation' : 'grid asset'}" style="width:20px;height:20px;border:3px solid #e2e8f0;border-radius:${substation ? '4px' : '50%'};background:${color};box-shadow:0 0 0 2px #0f172a,0 0 10px ${color}99"></div>`
+  return L.divIcon({ html, className: 'registered-grid-asset-icon', iconSize: [20, 20], iconAnchor: [10, 10], popupAnchor: [0, -10] })
+}
+
+function coordinateKey(latitude: number, longitude: number) {
+  return `${latitude}|${longitude}`
+}
+
 export function FacilityMap({
   latitude,
   longitude,
+  proposedLatitude,
+  proposedLongitude,
   features = [],
+  registeredAssets,
   onMove,
+  onSelectProposed,
   heightClass = 'h-[440px]',
 }: Props) {
   const [tileError, setTileError] = useState(false)
   const [typeFilter, setTypeFilter] = useState<FeatureCategory>('all')
   const [voltageFilter, setVoltageFilter] = useState<VoltageCategory>('all')
   const [distanceFilter, setDistanceFilter] = useState<DistanceFilter>('all')
+  const [gridCategoryFilter, setGridCategoryFilter] = useState<GridAssetCategory | 'all'>('all')
+  const [gridVerificationFilter, setGridVerificationFilter] = useState<GridAssetVerificationStatus | 'all'>('all')
+  const [showRegisteredGeometry, setShowRegisteredGeometry] = useState(true)
+  const [showRegisteredPoints, setShowRegisteredPoints] = useState(true)
+  const [showRegisteredLines, setShowRegisteredLines] = useState(true)
+  const [showRegisteredAreas, setShowRegisteredAreas] = useState(true)
   const [showControls, setShowControls] = useState(true)
 
   const tileConfig = getMapTileConfig()
 
   // Icons memoized
   const facilityIcon = useMemo(() => makeLeafletIcon('facility', true), [])
+  const proposedIcon = useMemo(() => makeLeafletIcon('proposed', true), [])
   const markerIcons: Record<FeatureType, L.DivIcon> = useMemo(() => {
     return {
       substation: makeLeafletIcon('substation'),
@@ -161,11 +207,11 @@ export function FacilityMap({
   // Filter features
   const filteredFeatures = useMemo(() => {
     return features.filter((f) => {
-      if (f.latitude == null || f.longitude == null) return false
+      if (!hasValidFeatureCoordinates(f)) return false
 
       // Type filter
       if (typeFilter !== 'all') {
-        const cat = getFeatureCategory(f)
+        const cat = getInfrastructureCategory(f)
         if (cat !== typeFilter) return false
       }
 
@@ -185,6 +231,42 @@ export function FacilityMap({
     })
   }, [features, typeFilter, voltageFilter, distanceFilter])
 
+  const validRegisteredAssets = useMemo(() => (registeredAssets ?? []).filter((asset) =>
+    Number.isFinite(asset.latitude) && Number.isFinite(asset.longitude) &&
+    asset.latitude >= -90 && asset.latitude <= 90 && asset.longitude >= -180 && asset.longitude <= 180,
+  ), [registeredAssets])
+
+  const filteredRegisteredAssets = useMemo(() => validRegisteredAssets.filter((asset) =>
+    (gridCategoryFilter === 'all' || asset.category === gridCategoryFilter) &&
+    (gridVerificationFilter === 'all' || asset.verification_status === gridVerificationFilter),
+  ), [validRegisteredAssets, gridCategoryFilter, gridVerificationFilter])
+
+  const registeredGeometryItems = useMemo(
+    () => filteredRegisteredAssets.map(parseRegisteredGridAssetGeometry),
+    [filteredRegisteredAssets],
+  )
+
+  const registeredMarkerGroups = useMemo(() => {
+    const groups = new Map<string, { latitude: number; longitude: number; assets: GridProximityAsset[]; features: InfraFeature[] }>()
+    const add = (latitude: number, longitude: number) => {
+      const key = coordinateKey(latitude, longitude)
+      if (!groups.has(key)) groups.set(key, { latitude, longitude, assets: [], features: [] })
+      return groups.get(key)!
+    }
+    filteredRegisteredAssets.forEach((asset) => add(asset.latitude, asset.longitude).assets.push(asset))
+    filteredFeatures.filter(hasValidFeatureCoordinates).forEach((feature) => {
+      const group = groups.get(coordinateKey(feature.latitude!, feature.longitude!))
+      if (group) group.features.push(feature)
+    })
+    return groups
+  }, [filteredFeatures, filteredRegisteredAssets])
+
+  const coLocatedFeatureKeys = useMemo(() => {
+    const keys = new Set<string>()
+    registeredMarkerGroups.forEach((group) => group.features.forEach((feature) => keys.add(`${feature.osm_type}-${feature.osm_id}`)))
+    return keys
+  }, [registeredMarkerGroups])
+
   // Count summaries for type filters
   const counts = useMemo(() => {
     const res: Record<FeatureCategory, number> = {
@@ -196,19 +278,20 @@ export function FacilityMap({
       other: 0,
     }
     for (const f of features) {
-      const c = getFeatureCategory(f)
+      const c = getInfrastructureCategory(f)
       res[c] = (res[c] ?? 0) + 1
     }
     return res
   }, [features])
 
   const hasActiveFilters =
-    typeFilter !== 'all' || voltageFilter !== 'all' || distanceFilter !== 'all'
+    typeFilter !== 'all' || voltageFilter !== 'all' || distanceFilter !== 'all' ||
+    gridCategoryFilter !== 'all' || gridVerificationFilter !== 'all'
 
   return (
     <div className="relative flex flex-col space-y-2">
       {/* Map Filter & Legend Panel (Only shown if features exist) */}
-      {features.length > 0 && (
+      {(features.length > 0 || validRegisteredAssets.length > 0) && (
         <div className="rounded-xl border border-slate-800 bg-slate-900/90 p-3 shadow-lg backdrop-blur-sm">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-2">
@@ -229,6 +312,8 @@ export function FacilityMap({
                     setTypeFilter('all')
                     setVoltageFilter('all')
                     setDistanceFilter('all')
+                    setGridCategoryFilter('all')
+                    setGridVerificationFilter('all')
                   }}
                   className="rounded px-2 py-0.5 text-[11px] font-medium text-amber-400 hover:bg-amber-950/40"
                 >
@@ -340,10 +425,10 @@ export function FacilityMap({
                     onChange={(e) => setVoltageFilter(e.target.value as VoltageCategory)}
                   >
                     <option value="all">All Voltages</option>
-                    <option value="ehv">Extra High Voltage (≥ 132 kV)</option>
-                    <option value="hv">High Voltage (33 – 66 kV)</option>
-                    <option value="mv">Medium Voltage (11 – 33 kV)</option>
-                    <option value="lv_or_unspecified">Low / Unspecified (&lt; 11 kV or missing)</option>
+                    <option value="ehv">≥ 132 kV</option>
+                    <option value="hv">33 to &lt; 132 kV</option>
+                    <option value="mv">11 to &lt; 33 kV</option>
+                    <option value="lv_or_unspecified">&lt; 11 kV / Unspecified</option>
                   </select>
                 </label>
 
@@ -384,6 +469,68 @@ export function FacilityMap({
           )}
         </div>
       )}
+
+      {validRegisteredAssets.length > 0 ? (
+        <section aria-label="Registered grid asset map filters" className="flex flex-wrap items-end gap-3 rounded-xl border border-slate-800 bg-slate-900/90 p-3 text-xs">
+          <strong className="mr-1 text-teal-300">Registered assets: showing {filteredRegisteredAssets.length} of {validRegisteredAssets.length}</strong>
+          <label className="text-slate-400">Asset category
+            <select aria-label="Registered asset category filter" className="ml-2 rounded-lg border border-slate-700 bg-slate-950 px-2 py-1 text-slate-200" value={gridCategoryFilter} onChange={(event) => setGridCategoryFilter(event.target.value as GridAssetCategory | 'all')}>
+              <option value="all">All</option><option value="substation">Substations</option><option value="power_transformer">Transformers</option><option value="transmission_line">Transmission lines</option><option value="distribution_feeder">Distribution feeders</option><option value="other_grid_asset">Other</option>
+            </select>
+          </label>
+          <label className="text-slate-400">Verification status
+            <select aria-label="Registered asset verification filter" className="ml-2 rounded-lg border border-slate-700 bg-slate-950 px-2 py-1 text-slate-200" value={gridVerificationFilter} onChange={(event) => setGridVerificationFilter(event.target.value as GridAssetVerificationStatus | 'all')}>
+              <option value="all">All statuses</option><option value="verified_official">Verified official</option><option value="authorized_unverified">Authorized, unverified</option><option value="community_mapped_unverified">Community-mapped, unverified</option><option value="pending_verification">Pending verification</option><option value="conflicting_records">Conflicting records</option><option value="missing_information">Missing information</option>
+            </select>
+          </label>
+          {filteredRegisteredAssets.length === 0 ? <span className="text-slate-400">No registry markers match these filters.</span> : null}
+          <fieldset className="w-full border-t border-slate-700 pt-2">
+            <legend className="mb-1 font-semibold text-slate-300">Registered geometry layers</legend>
+            <div className="flex flex-wrap gap-x-4 gap-y-2">
+              <label className="inline-flex items-center gap-1.5 text-slate-200">
+                <input aria-label="Show registered geometry" type="checkbox" checked={showRegisteredGeometry} onChange={(event) => setShowRegisteredGeometry(event.target.checked)} className="accent-teal-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300" />
+                Show registered geometry
+              </label>
+              <label className="inline-flex items-center gap-1.5 text-slate-300">
+                <input aria-label="Show registered point geometries" type="checkbox" checked={showRegisteredPoints} disabled={!showRegisteredGeometry} onChange={(event) => setShowRegisteredPoints(event.target.checked)} className="accent-teal-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300" />
+                Points
+              </label>
+              <label className="inline-flex items-center gap-1.5 text-slate-300">
+                <input aria-label="Show registered line geometries" type="checkbox" checked={showRegisteredLines} disabled={!showRegisteredGeometry} onChange={(event) => setShowRegisteredLines(event.target.checked)} className="accent-teal-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300" />
+                Lines
+              </label>
+              <label className="inline-flex items-center gap-1.5 text-slate-300">
+                <input aria-label="Show registered area geometries" type="checkbox" checked={showRegisteredAreas} disabled={!showRegisteredGeometry} onChange={(event) => setShowRegisteredAreas(event.target.checked)} className="accent-teal-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300" />
+                Areas
+              </label>
+            </div>
+            <p className="mt-2 text-[11px] text-slate-400">Geometry is limited to registered assets returned by this proximity response and its search radius; this is not complete registry coverage.</p>
+            <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-[11px] text-slate-400" aria-label="Map legend">
+              <span className="inline-flex items-center gap-1"><span className="h-2.5 w-2.5 rounded-full border-2 border-white bg-teal-500" />Facility location</span>
+              <span className="inline-flex items-center gap-1"><span className="h-2.5 w-2.5 rounded-full border-2 border-white bg-amber-500" />Registered point assets</span>
+              <span className="inline-flex items-center gap-1"><span className="h-1 w-5 border-t-2 border-dashed border-amber-500" />Registered line assets</span>
+              <span className="inline-flex items-center gap-1"><span className="h-3 w-4 border border-amber-500 bg-amber-500/20" />Registered area assets</span>
+              <span className="inline-flex items-center gap-1"><span className="h-2.5 w-2.5 rounded-full bg-cyan-400" />Existing OSM features</span>
+              <span className="text-slate-500">Solid: source-reported · dashed: derived · dotted: other or unrecorded origin</span>
+            </div>
+            {registeredGeometryItems.some((item) => item.status !== 'ready') ? (
+              <details className="mt-2 rounded bg-slate-950/60 p-2 text-[11px] text-slate-300">
+                <summary className="cursor-pointer font-medium">Geometry not drawn ({registeredGeometryItems.filter((item) => item.status !== 'ready').length})</summary>
+                <ul className="mt-1 max-h-32 space-y-1 overflow-auto">
+                  {registeredGeometryItems.filter((item) => item.status !== 'ready').map((item) => (
+                    <li key={item.asset.asset_id}>
+                      <span className="font-medium">{item.asset.name ?? item.asset.asset_id}</span>: {geometryDisplayStatusLabel(item)}
+                      {item.issues.length ? <span className="text-slate-400"> — {item.issues.join('; ')}</span> : null}
+                    </li>
+                  ))}
+                </ul>
+              </details>
+            ) : null}
+          </fieldset>
+        </section>
+      ) : registeredAssets !== undefined ? (
+        <div role="status" className="rounded-xl border border-slate-800 bg-slate-900/60 p-3 text-xs text-slate-400">No registered grid assets with usable coordinates are available inside this search radius. This proximity response is radius-limited and does not represent complete registry coverage. OSM markers remain separately sourced and are not registry assets.</div>
+      ) : null}
 
       {/* Map View Container */}
       <div className={`relative ${heightClass} overflow-hidden rounded-xl border border-slate-800`}>
@@ -427,15 +574,17 @@ export function FacilityMap({
             }}
           />
 
-          {onMove ? <ClickCatcher onMove={onMove} /> : null}
+          {onSelectProposed || onMove ? (
+            <ClickCatcher onMove={onMove} onSelectProposed={onSelectProposed} />
+          ) : null}
 
-          {/* Proposed Facility Pin */}
+          {/* Current Saved Facility Pin */}
           <Marker position={[latitude, longitude]} icon={facilityIcon}>
             <Popup>
               <div className="max-w-[260px] p-1 text-slate-900">
                 <div className="flex items-center gap-1.5 border-b border-slate-200 pb-1.5">
                   <span className="rounded bg-teal-100 px-1.5 py-0.5 text-[10px] font-bold text-teal-800">
-                    PROPOSED FACILITY
+                    CURRENT FACILITY PIN
                   </span>
                 </div>
                 <p className="mt-1.5 font-semibold text-xs text-slate-900">
@@ -451,10 +600,73 @@ export function FacilityMap({
             </Popup>
           </Marker>
 
+          {/* Proposed Map Selection Pin (Awaiting Confirmation) */}
+          {proposedLatitude != null && proposedLongitude != null && (
+            <Marker position={[proposedLatitude, proposedLongitude]} icon={proposedIcon}>
+              <Popup>
+                <div className="max-w-[260px] p-1 text-slate-900">
+                  <div className="flex items-center gap-1.5 border-b border-amber-200 pb-1.5">
+                    <span className="rounded bg-amber-100 px-1.5 py-0.5 text-[10px] font-bold text-amber-800">
+                      PROPOSED SELECTION
+                    </span>
+                    <span className="text-[10px] text-amber-600 font-medium">Unconfirmed</span>
+                  </div>
+                  <p className="mt-1.5 font-semibold text-xs text-slate-900">
+                    Clicked Map Location
+                  </p>
+                  <p className="font-mono text-xs text-slate-600">
+                    {proposedLatitude.toFixed(5)}°N, {proposedLongitude.toFixed(5)}°E
+                  </p>
+                  <p className="mt-1 text-[10px] text-slate-500">
+                    Confirm in the advisory panel to apply these coordinates.
+                  </p>
+                </div>
+              </Popup>
+            </Marker>
+          )}
+
+          {/* Exact-coordinate grouping prevents stacked duplicate markers without reconciling source records. */}
+          {Array.from(registeredMarkerGroups.entries()).map(([key, group]) => (
+            <Marker key={`registered-${key}`} position={[group.latitude, group.longitude]} icon={makeRegisteredGridIcon(group.assets[0].category)}>
+              <Popup>
+                <div className="max-h-80 min-w-[240px] max-w-[340px] overflow-y-auto p-1 text-slate-900">
+                  <p className="border-b border-slate-200 pb-1 text-xs font-bold">Registered grid asset records at this coordinate</p>
+                  {group.assets.map((asset) => (
+                    <article key={asset.asset_id} className="border-b border-slate-100 py-2 text-[11px]">
+                      <p className="font-semibold">{asset.name ?? 'Name not recorded'} <span className="capitalize text-slate-500">· {asset.category.replaceAll('_', ' ')}</span></p>
+                      <p>Voltage: {asset.voltage_level ?? 'Not recorded'} · Distance: {asset.distance_km.toFixed(2)} km</p>
+                      <p>Verification: {asset.verification_status.replaceAll('_', ' ')}</p>
+                      <p>Source: {asset.source_provider ?? 'Not recorded'}{asset.source_reference ? <> · <a href={asset.source_reference} target="_blank" rel="noreferrer" className="text-teal-700 underline">Reference</a></> : null}</p>
+                      {(() => {
+                        const linked = getLinkedGridGeometryObservation(asset)
+                        const parsed = registeredGeometryItems.find((item) => item.asset.asset_id === asset.asset_id)
+                        const pointMatches = parsed?.geometry?.type === 'Point' && parsed.geometry.coordinates[0] === asset.latitude && parsed.geometry.coordinates[1] === asset.longitude
+                        return <div className="mt-1 rounded bg-slate-50 p-1.5 text-slate-600">
+                          <p>Geometry: {geometryDisplayStatusLabel(parsed ?? { asset, observation: linked, geometry: null, status: asset.geometry_lineage_status === 'resolved' ? 'not_validated' : asset.geometry_lineage_status === 'not_recorded' ? 'not_recorded' : 'unresolved', issues: asset.geometry_validation_issues ?? [] })}{pointMatches ? ' · represented by this registered coordinate marker' : ''}</p>
+                          <p>Geometry source: {linked?.source_provider ?? 'Not recorded'}</p>
+                          <p>Origin: {formatGeometryValue(linked?.geometry_origin)} · Role: {formatGeometryValue(linked?.geometry_role)} · CRS: {formatGeometryValue(linked?.geometry_crs)}</p>
+                          {linked?.geometry_verification_status ? <p>Geometry verification: {linked.geometry_verification_status.replaceAll('_', ' ')}</p> : null}
+                          <p>Coordinate provenance: {formatGeometryValue(asset.coordinate_origin)} · {formatGeometryValue(asset.coordinate_role)} · {formatGeometryValue(asset.coordinate_verification_status)}</p>
+                          {asset.geometry_unavailable_reason ? <p>{asset.geometry_unavailable_reason}</p> : null}
+                          {asset.geometry_validation_issues?.length ? <details className="mt-1"><summary className="cursor-pointer">Validation issues</summary><ul className="list-disc pl-4">{asset.geometry_validation_issues.map((issue, index) => <li key={`${asset.asset_id}-geometry-issue-${index}`}>{issue}</li>)}</ul></details> : null}
+                        </div>
+                      })()}
+                      {asset.observation_conflict_detected ? <p className="font-semibold text-amber-800">Source observations conflict; no observation is selected as authoritative.</p> : null}
+                      {asset.data_quality_notes.map((note, index) => <p key={`${asset.asset_id}-quality-${index}`} className="text-slate-600">{note}</p>)}
+                    </article>
+                  ))}
+                  {group.features.length > 0 ? <div className="pt-2 text-[10px] text-slate-600"><p className="font-semibold">OSM records at the exact same coordinate (separate source records)</p>{group.features.map((feature) => <p key={`${feature.osm_type}-${feature.osm_id}`}>{feature.name ?? feature.power_tag ?? 'Mapped power feature'} · <a href={`https://www.openstreetmap.org/${feature.osm_type}/${feature.osm_id}`} target="_blank" rel="noreferrer" className="text-teal-700 underline">OSM {feature.osm_type}/{feature.osm_id}</a></p>)}</div> : null}
+                  <p className="mt-2 rounded bg-amber-50 p-1.5 text-[10px] text-amber-900">Proximity is not proof of connectivity, available capacity, power availability, or approval.</p>
+                </div>
+              </Popup>
+            </Marker>
+          ))}
+
           {/* Mapped Infrastructure Markers */}
           {filteredFeatures.map((feature) => {
-            if (feature.latitude == null || feature.longitude == null) return null
-            const category = getFeatureCategory(feature)
+            if (!hasValidFeatureCoordinates(feature)) return null
+            if (coLocatedFeatureKeys.has(`${feature.osm_type}-${feature.osm_id}`)) return null
+            const category = getInfrastructureCategory(feature)
             const icon = markerIcons[category] ?? markerIcons.other
             const title = feature.name ?? `Unnamed mapped ${category}`
             const voltageDisplay =
@@ -488,13 +700,29 @@ export function FacilityMap({
                       </div>
 
                       <div className="flex justify-between">
-                        <span className="text-slate-500">Straight-line Distance:</span>
+                        <span className="text-slate-500">{distanceBasisDescription(feature)}</span>
                         <span className="font-semibold font-mono text-teal-800">
                           {feature.distance_m != null
                             ? `${(feature.distance_m / 1000).toFixed(2)} km`
                             : 'Uncalculated'}
                         </span>
                       </div>
+
+                      <div className="flex justify-between">
+                        <span className="text-slate-500">OSM power tag:</span>
+                        <span className="font-medium">{feature.power_tag ?? 'Not tagged'}</span>
+                      </div>
+
+                      {feature.geometry_type ? (
+                        <div className="flex justify-between">
+                          <span className="text-slate-500">Geometry basis:</span>
+                          <span className="font-medium">{feature.geometry_type}</span>
+                        </div>
+                      ) : null}
+
+                      <p className="rounded bg-slate-100 p-1.5 text-[10px] leading-tight text-slate-600">
+                        Mapped OpenStreetMap feature only; proximity does not establish electrical connectivity or spare grid capacity.
+                      </p>
 
                       {feature.operator && (
                         <div className="flex justify-between">
@@ -515,6 +743,15 @@ export function FacilityMap({
                           <ExternalLink className="h-2.5 w-2.5" />
                         </a>
                       </div>
+
+                      {feature.tags && Object.keys(feature.tags).length > 0 ? (
+                        <details className="rounded bg-slate-100 p-1.5 text-[10px]">
+                          <summary className="cursor-pointer font-medium text-slate-700">Original OSM tags</summary>
+                          <pre className="mt-1 max-h-32 overflow-auto whitespace-pre-wrap break-all text-[9px] text-slate-600">
+                            {JSON.stringify(feature.tags, null, 2)}
+                          </pre>
+                        </details>
+                      ) : null}
                     </div>
 
                     {/* Quality Flags if any */}
@@ -546,6 +783,14 @@ export function FacilityMap({
               </Marker>
             )
           })}
+
+          <RegisteredGridGeometryLayer
+            items={registeredGeometryItems}
+            visible={showRegisteredGeometry}
+            showPoints={showRegisteredPoints}
+            showLines={showRegisteredLines}
+            showAreas={showRegisteredAreas}
+          />
         </MapContainer>
       </div>
     </div>

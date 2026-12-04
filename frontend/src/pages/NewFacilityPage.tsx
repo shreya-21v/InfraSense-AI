@@ -1,4 +1,4 @@
-import { useMemo, useState, type FormEvent, type ReactNode } from 'react'
+import { useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react'
 import { useNavigate } from 'react-router-dom'
 import {
   Building2,
@@ -9,12 +9,16 @@ import {
   Info,
   Clock,
   Zap,
+  AlertTriangle,
+  Check,
+  X,
 } from 'lucide-react'
 import { FacilityMap } from '../components/FacilityMap'
 import { StatusBanner } from '../components/StatusBanner'
 import { createAssessment, createFacility } from '../services/api'
-import { FACILITY_TYPES, PRODUCTION_UNITS, type FacilityPayload } from '../types'
-import { emptyFacility, validateFacilityForm } from '../validation'
+import { checkLocationAdvisory } from '../services/geoAdvisory'
+import { FACILITY_TYPES, PRODUCTION_UNITS, type AssessmentOptionalInputs, type FacilityPayload } from '../types'
+import { buildAssessmentOptionalInputs, emptyFacility, validateFacilityForm, validateOptionalAssessmentForm } from '../validation'
 
 function numberOrEmpty(raw: string): number | undefined {
   if (raw.trim() === '') return undefined
@@ -76,6 +80,31 @@ export function NewFacilityPage() {
   const [errors, setErrors] = useState<Record<string, string>>({})
   const [serverError, setServerError] = useState<string | null>(null)
   const [busy, setBusy] = useState(false)
+  const [savedFacilityId, setSavedFacilityId] = useState<string | null>(null)
+  const [pendingAssessmentInputs, setPendingAssessmentInputs] = useState<AssessmentOptionalInputs | undefined>(undefined)
+  const [assessmentRetryAvailable, setAssessmentRetryAvailable] = useState(false)
+  const submissionInProgress = useRef(false)
+  const [proposedCoords, setProposedCoords] = useState<{ latitude: number; longitude: number } | null>(null)
+  const [lineQuantity, setLineQuantity] = useState('')
+  const [lineUnit, setLineUnit] = useState<'m' | 'km'>('km')
+  const [lineRate, setLineRate] = useState('')
+  const [lineRateUnit, setLineRateUnit] = useState<'m' | 'km'>('km')
+  const [lineSource, setLineSource] = useState('')
+  const [lineUrl, setLineUrl] = useState('')
+  const [lineDate, setLineDate] = useState('')
+  const [lineGeography, setLineGeography] = useState('')
+  const [roofArea, setRoofArea] = useState('')
+  const [capacityDensity, setCapacityDensity] = useState('')
+  const [annualYield, setAnnualYield] = useState('')
+  const [solarSource, setSolarSource] = useState('')
+  const [solarUrl, setSolarUrl] = useState('')
+  const [solarDate, setSolarDate] = useState('')
+  const [solarGeography, setSolarGeography] = useState('')
+
+  const advisory = useMemo(
+    () => checkLocationAdvisory(form.latitude, form.longitude, form.state, form.city),
+    [form.latitude, form.longitude, form.state, form.city],
+  )
 
   const field = useMemo(
     () =>
@@ -86,6 +115,7 @@ export function NewFacilityPage() {
   )
 
   const applyPreset = (preset: (typeof INDUSTRIAL_CORRIDOR_PRESETS)[0]) => {
+    setProposedCoords(null)
     setForm((current) => ({
       ...current,
       name: `${preset.name} Facility`,
@@ -101,9 +131,20 @@ export function NewFacilityPage() {
 
   async function onSubmit(event: FormEvent) {
     event.preventDefault()
-    const nextErrors = validateFacilityForm(form)
+    if (submissionInProgress.current || savedFacilityId) return
+    const optionalValues = {
+      lineQuantity, lineUnit, lineRate, lineRateUnit, lineSource, lineUrl, lineDate, lineGeography,
+      roofArea, capacityDensity, annualYield, solarSource, solarUrl, solarDate, solarGeography,
+    }
+    const nextErrors = {
+      ...validateFacilityForm(form),
+      ...validateOptionalAssessmentForm(optionalValues),
+    }
     setErrors(nextErrors)
     if (Object.keys(nextErrors).length) return
+    const optionalInputs = buildAssessmentOptionalInputs(optionalValues)
+    setPendingAssessmentInputs(optionalInputs)
+    submissionInProgress.current = true
     setBusy(true)
     setServerError(null)
     try {
@@ -111,12 +152,35 @@ export function NewFacilityPage() {
         Object.entries(form).filter(([, value]) => value !== '' && value !== undefined),
       ) as FacilityPayload
       const facility = await createFacility(cleaned)
-      const assessment = await createAssessment(facility.id)
-      navigate(`/assessments/${assessment.id}`)
+      setSavedFacilityId(facility.id)
+      try {
+        const assessment = await createInitialAssessment(facility.id, optionalInputs)
+        navigate(`/assessments/${assessment.id}`)
+      } catch (err) {
+        setAssessmentRetryAvailable(true)
+        setServerError(`The facility was saved, but its initial assessment failed: ${errorMessage(err)}`)
+      }
     } catch (err) {
-      setServerError(err instanceof Error ? err.message : 'Request failed.')
+      setServerError(errorMessage(err))
     } finally {
       setBusy(false)
+      submissionInProgress.current = false
+    }
+  }
+
+  async function retryInitialAssessment() {
+    if (!savedFacilityId || submissionInProgress.current) return
+    submissionInProgress.current = true
+    setBusy(true)
+    setServerError(null)
+    try {
+      const assessment = await createInitialAssessment(savedFacilityId, pendingAssessmentInputs)
+      navigate(`/assessments/${assessment.id}`)
+    } catch (err) {
+      setServerError(`The facility was saved, but its initial assessment retry failed: ${errorMessage(err)}`)
+    } finally {
+      setBusy(false)
+      submissionInProgress.current = false
     }
   }
 
@@ -143,7 +207,7 @@ export function NewFacilityPage() {
       </div>
 
       {serverError ? (
-        <StatusBanner tone="error" title="Could not complete assessment">
+        <StatusBanner tone="error" title={savedFacilityId ? 'Facility saved; initial assessment failed' : 'Could not complete assessment'}>
           {serverError}
         </StatusBanner>
       ) : null}
@@ -155,7 +219,7 @@ export function NewFacilityPage() {
             <Sparkles className="h-4 w-4 text-amber-400" />
             Quick Industrial Corridor Presets
           </span>
-          <span className="text-[11px] text-slate-500">Auto-fills verified coordinates & industrial sector</span>
+          <span className="text-[11px] text-slate-500">Starting location presets — confirm coordinates before assessment</span>
         </div>
         <div className="flex flex-wrap gap-2">
           {INDUSTRIAL_CORRIDOR_PRESETS.map((p) => (
@@ -174,10 +238,11 @@ export function NewFacilityPage() {
       {/* Split-pane Form & Map */}
       <form onSubmit={onSubmit} className="grid gap-6 lg:grid-cols-[1.1fr_0.9fr]" noValidate>
         {/* Left Column: Form */}
-        <div className="space-y-4 rounded-2xl border border-slate-800 bg-slate-900/60 p-5 shadow-sm">
+        <div className="space-y-4">
+        <fieldset disabled={savedFacilityId !== null} className="min-w-0 space-y-4 rounded-2xl border border-slate-800 bg-slate-900/60 p-5 shadow-sm">
           <h2 className="flex items-center gap-2 text-sm font-semibold text-white">
             <Building2 className="h-4 w-4 text-teal-400" />
-            Facility Details & Location
+            A. Facility details & location
           </h2>
 
           <Field label="Facility name *" error={errors.name}>
@@ -203,6 +268,37 @@ export function NewFacilityPage() {
               ))}
             </select>
           </Field>
+
+          <div className="grid gap-3 sm:grid-cols-[1fr_9rem]">
+            <Field label="Building floor area (optional)" error={errors.area_value}>
+              <input
+                className="input"
+                type="number"
+                min="0"
+                step="any"
+                inputMode="decimal"
+                aria-describedby="floor-area-help"
+                value={form.area_value ?? ''}
+                onChange={(e) => field('area_value', numberOrEmpty(e.target.value))}
+                placeholder="e.g. 5,000"
+              />
+            </Field>
+            <Field label="Floor-area unit" error={errors.area_unit}>
+              <select
+                className="input"
+                aria-label="Floor-area unit"
+                value={form.area_unit ?? ''}
+                onChange={(e) => field('area_unit', (e.target.value || undefined) as FacilityPayload['area_unit'])}
+              >
+                <option value="">Select unit</option>
+                <option value="sqm">m²</option>
+                <option value="sqft">ft²</option>
+              </select>
+            </Field>
+          </div>
+          <p id="floor-area-help" className="-mt-3 text-[11px] text-slate-400">
+            Building floor area supports the ML forecast; it is not usable rooftop area. Forecasts are available only for supported facility categories and training-area ranges.
+          </p>
 
           <div className="grid gap-3 sm:grid-cols-2">
             <Field label="State / UT">
@@ -248,7 +344,10 @@ export function NewFacilityPage() {
                 type="number"
                 step="any"
                 value={form.latitude}
-                onChange={(e) => field('latitude', Number(e.target.value))}
+                onChange={(e) => {
+                  setProposedCoords(null)
+                  field('latitude', Number(e.target.value))
+                }}
               />
             </Field>
             <Field label="Longitude *" error={errors.longitude}>
@@ -257,10 +356,28 @@ export function NewFacilityPage() {
                 type="number"
                 step="any"
                 value={form.longitude}
-                onChange={(e) => field('longitude', Number(e.target.value))}
+                onChange={(e) => {
+                  setProposedCoords(null)
+                  field('longitude', Number(e.target.value))
+                }}
               />
             </Field>
           </div>
+
+          {/* Location Consistency Advisory (Non-blocking) */}
+          {advisory.warning && (
+            <div
+              data-testid="location-advisory-banner"
+              className="rounded-xl border border-amber-500/40 bg-amber-500/10 p-3.5 text-xs text-amber-200"
+            >
+              <div className="flex items-center gap-1.5 font-semibold text-amber-300">
+                <AlertTriangle className="h-4 w-4 shrink-0 text-amber-400" />
+                <span>Location Consistency Advisory</span>
+              </div>
+              <p className="mt-1 text-slate-200">{advisory.advisoryMessage}</p>
+              <p className="mt-1.5 text-[11px] text-amber-300/80 italic">{advisory.disclaimer}</p>
+            </div>
+          )}
 
           {/* Operational Hours */}
           <div className="border-t border-slate-800/80 pt-4">
@@ -344,29 +461,123 @@ export function NewFacilityPage() {
                   <option value="kWh">kWh</option>
                 </select>
               </Field>
-              <Field label="Peak power (MW)" error={errors.known_peak_power}>
-                <input
-                  className="input"
-                  type="number"
-                  step="any"
-                  placeholder="e.g. 1.2"
-                  value={form.known_peak_power ?? ''}
-                  onChange={(e) => field('known_peak_power', numberOrEmpty(e.target.value))}
-                />
-              </Field>
+              <div className="grid grid-cols-[1fr_7rem] gap-3">
+                <Field label="Peak power" error={errors.known_peak_power}>
+                  <input
+                    className="input"
+                    type="number"
+                    step="any"
+                    placeholder="e.g. 1.2"
+                    value={form.known_peak_power ?? ''}
+                    onChange={(e) => {
+                      const value = numberOrEmpty(e.target.value)
+                      field('known_peak_power', value)
+                      if (value != null && !form.known_peak_power_unit) {
+                        field('known_peak_power_unit', 'MW')
+                      }
+                    }}
+                  />
+                </Field>
+                <Field label="Unit">
+                  <select
+                    className="input"
+                    aria-label="Peak power unit"
+                    value={form.known_peak_power_unit ?? 'MW'}
+                    onChange={(e) => field('known_peak_power_unit', e.target.value as FacilityPayload['known_peak_power_unit'])}
+                  >
+                    <option value="MW">MW</option>
+                    <option value="kW">kW</option>
+                  </select>
+                </Field>
+              </div>
             </div>
           </div>
+
+          <section className="space-y-3 border-t border-slate-800/80 pt-4" aria-labelledby="cost-assumptions-heading">
+            <div>
+              <h2 id="cost-assumptions-heading" className="text-sm font-semibold text-white">B. Optional infrastructure cost assumptions</h2>
+              <p className="mt-1 text-[11px] text-slate-400">Enter both a user-verified route length and a user-assumed line rate. Blank values stay unavailable; missing rates are never treated as zero.</p>
+              <p className="mt-1 text-[11px] text-amber-300">The application does not verify the route or rate. OSM proximity is not a construction route length.</p>
+            </div>
+            <div className="grid gap-3 sm:grid-cols-[1fr_7rem]">
+              <Field label="User-verified route length (optional)" error={errors.lineQuantity}>
+                <input className="input" type="number" min="0" step="any" inputMode="decimal" value={lineQuantity} onChange={(e) => setLineQuantity(e.target.value)} placeholder="e.g. 2.5" />
+              </Field>
+              <Field label="Route unit">
+                <select className="input" aria-label="Route-length unit" value={lineUnit} onChange={(e) => setLineUnit(e.target.value as 'm' | 'km')}>
+                  <option value="km">km</option><option value="m">m</option>
+                </select>
+              </Field>
+            </div>
+            <div className="grid gap-3 sm:grid-cols-[1fr_7rem]">
+              <Field label="User-assumed line-extension rate (optional)" error={errors.lineRate}>
+                <input className="input" type="number" min="0" step="any" inputMode="decimal" value={lineRate} onChange={(e) => setLineRate(e.target.value)} placeholder="Rate in INR per selected rate unit" />
+              </Field>
+              <Field label="Rate unit">
+                <select className="input" aria-label="Rate denominator unit" value={lineRateUnit} onChange={(e) => setLineRateUnit(e.target.value as 'm' | 'km')}>
+                  <option value="km">INR/km</option><option value="m">INR/m</option>
+                </select>
+              </Field>
+            </div>
+            <p className="text-[11px] text-slate-400">Metres and kilometres are converted explicitly by the assessment service. The rate is always classified as a user assumption.</p>
+            <div className="grid gap-3 sm:grid-cols-2">
+              <Field label="Assumption/source note"><input className="input" value={lineSource} onChange={(e) => setLineSource(e.target.value)} placeholder="Optional description; otherwise labeled as user-provided" /></Field>
+              <Field label="Source URL (optional)"><input className="input" value={lineUrl} onChange={(e) => setLineUrl(e.target.value)} placeholder="Reference for your assumption, if available" /></Field>
+              <Field label="Rate date / price vintage (optional)"><input className="input" value={lineDate} onChange={(e) => setLineDate(e.target.value)} /></Field>
+              <Field label="Geographic applicability (optional)"><input className="input" value={lineGeography} onChange={(e) => setLineGeography(e.target.value)} placeholder="State / voltage / project conditions" /></Field>
+            </div>
+          </section>
+
+          <section className="space-y-3 border-t border-slate-800/80 pt-4" aria-labelledby="solar-assumptions-heading">
+            <div>
+              <h2 id="solar-assumptions-heading" className="text-sm font-semibold text-white">C. Optional rooftop solar assumptions</h2>
+              <p className="mt-1 text-[11px] text-slate-400">Usable rooftop area is separate from building floor area. Enter only known site values; no roof availability, density, or solar yield is assumed.</p>
+            </div>
+            <Field label="Usable rooftop area (m², optional)" error={errors.roofArea}>
+              <input className="input" type="number" min="0" step="any" inputMode="decimal" value={roofArea} onChange={(e) => setRoofArea(e.target.value)} placeholder="e.g. 500" />
+            </Field>
+            <Field label="Capacity density (kWp/m², optional)" error={errors.capacityDensity}>
+              <input className="input" type="number" min="0" max="1" step="any" inputMode="decimal" value={capacityDensity} onChange={(e) => setCapacityDensity(e.target.value)} placeholder="Enter an explicit design assumption" />
+            </Field>
+            <Field label="Annual solar yield (kWh/kWp/year, optional)" error={errors.annualYield}>
+              <input className="input" type="number" min="0" max="8760" step="any" inputMode="decimal" value={annualYield} onChange={(e) => setAnnualYield(e.target.value)} placeholder="Enter a sourced value or explicit assumption" />
+            </Field>
+            <p className="text-[11px] text-slate-400">Yield requires usable rooftop area and capacity density. If no source is entered, the saved result labels the yield as a user-provided illustrative assumption.</p>
+            <div className="grid gap-3 sm:grid-cols-2">
+              <Field label="Solar resource source / assumption"><input className="input" value={solarSource} onChange={(e) => setSolarSource(e.target.value)} placeholder="Optional; blank yield source is labeled as user assumption" /></Field>
+              <Field label="Source URL (optional)"><input className="input" value={solarUrl} onChange={(e) => setSolarUrl(e.target.value)} /></Field>
+              <Field label="Source date / vintage (optional)"><input className="input" value={solarDate} onChange={(e) => setSolarDate(e.target.value)} /></Field>
+              <Field label="Geographic applicability (optional)"><input className="input" value={solarGeography} onChange={(e) => setSolarGeography(e.target.value)} placeholder="Point / district / state coverage" /></Field>
+            </div>
+          </section>
 
           <div className="pt-2">
             <button
               type="submit"
-              disabled={busy}
+              disabled={busy || savedFacilityId !== null}
               className="btn flex w-full items-center justify-center gap-2 py-3 text-sm font-semibold"
             >
-              <span>{busy ? 'Running Deterministic Assessment…' : 'Save Facility & Run Assessment'}</span>
+              <span>{busy ? 'Running Deterministic Assessment…' : savedFacilityId ? 'Facility saved' : 'Save Facility & Run Assessment'}</span>
               <ArrowRight className="h-4 w-4" />
             </button>
           </div>
+        </fieldset>
+
+        {savedFacilityId && assessmentRetryAvailable ? (
+          <div className="rounded-2xl border border-amber-500/40 bg-slate-900/70 p-4 shadow-sm">
+            <p className="text-sm font-semibold text-white">Facility saved</p>
+            <p className="mt-1 text-xs text-slate-300">The facility record is retained as {savedFacilityId}. Your submitted assumptions remain visible and are locked so a retry uses the same inputs.</p>
+            <button
+              type="button"
+              className="btn mt-3 inline-flex items-center gap-2"
+              onClick={retryInitialAssessment}
+              disabled={busy}
+            >
+              <ArrowRight className="h-4 w-4" />
+              <span>{busy ? 'Retrying Initial Assessment…' : 'Retry Initial Assessment'}</span>
+            </button>
+          </div>
+        ) : null}
         </div>
 
         {/* Right Column: Live Map Preview */}
@@ -382,13 +593,81 @@ export function NewFacilityPage() {
               </span>
             </div>
 
+            {/* Map-Click Overwrite Protection Confirmation Panel */}
+            {proposedCoords && (
+              <div
+                data-testid="map-confirmation-panel"
+                className="mb-3 rounded-xl border border-amber-500/60 bg-slate-900/95 p-3.5 shadow-xl text-xs space-y-2.5"
+              >
+                <div className="flex items-center justify-between">
+                  <span className="flex items-center gap-1.5 font-semibold text-amber-300">
+                    <MapPin className="h-4 w-4 text-amber-400" />
+                    Proposed Map Coordinates Selected
+                  </span>
+                  <span className="rounded bg-amber-500/20 px-2 py-0.5 font-mono text-[11px] text-amber-300">
+                    Confirmation Required
+                  </span>
+                </div>
+                <p className="text-slate-300">
+                  You clicked the map. Confirm below to apply these coordinates or cancel to preserve manual inputs.
+                </p>
+                <div className="grid grid-cols-2 gap-2 rounded-lg bg-slate-950/80 p-2.5 border border-slate-800">
+                  <div>
+                    <span className="text-[10px] text-slate-400 uppercase tracking-wider block font-medium">
+                      Current Coordinates
+                    </span>
+                    <span className="font-mono text-slate-300 text-[11px]">
+                      {form.latitude.toFixed(6)}°N, {form.longitude.toFixed(6)}°E
+                    </span>
+                  </div>
+                  <div>
+                    <span className="text-[10px] text-amber-400 uppercase tracking-wider block font-medium">
+                      Proposed Map Selection
+                    </span>
+                    <span className="font-mono text-teal-300 text-[11px] font-bold">
+                      {proposedCoords.latitude.toFixed(6)}°N, {proposedCoords.longitude.toFixed(6)}°E
+                    </span>
+                  </div>
+                </div>
+                <div className="flex items-center gap-2 pt-0.5">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      field('latitude', proposedCoords.latitude)
+                      field('longitude', proposedCoords.longitude)
+                      setProposedCoords(null)
+                    }}
+                    className="inline-flex items-center gap-1.5 rounded-lg bg-teal-600 px-3.5 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-teal-500 focus:outline-none focus:ring-2 focus:ring-teal-400"
+                  >
+                    <Check className="h-3.5 w-3.5" />
+                    <span>Apply Coordinates</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setProposedCoords(null)}
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-800 px-3.5 py-1.5 text-xs font-medium text-slate-300 transition-colors hover:bg-slate-700 hover:text-white focus:outline-none focus:ring-2 focus:ring-slate-500"
+                  >
+                    <X className="h-3.5 w-3.5" />
+                    <span>Cancel</span>
+                  </button>
+                </div>
+                <p className="text-[11px] text-slate-400">
+                  Manually entered coordinates are preserved until explicitly confirmed.
+                </p>
+              </div>
+            )}
+
             <FacilityMap
               latitude={form.latitude}
               longitude={form.longitude}
+              proposedLatitude={proposedCoords?.latitude}
+              proposedLongitude={proposedCoords?.longitude}
               heightClass="h-[460px]"
-              onMove={(lat, lon) => {
-                field('latitude', Number(lat.toFixed(6)))
-                field('longitude', Number(lon.toFixed(6)))
+              onSelectProposed={(lat, lon) => {
+                setProposedCoords({
+                  latitude: Number(lat.toFixed(6)),
+                  longitude: Number(lon.toFixed(6)),
+                })
               }}
             />
 
@@ -406,6 +685,16 @@ export function NewFacilityPage() {
       </form>
     </div>
   )
+}
+
+function errorMessage(error: unknown): string {
+  return error instanceof Error ? error.message : 'Request failed.'
+}
+
+function createInitialAssessment(facilityId: string, inputs: AssessmentOptionalInputs | undefined) {
+  return inputs
+    ? createAssessment(facilityId, undefined, inputs)
+    : createAssessment(facilityId)
 }
 
 function Field({

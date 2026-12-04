@@ -15,51 +15,6 @@ import { StatusBanner } from '../components/StatusBanner'
 import { getHealth, listAssessments, listFacilities } from '../services/api'
 import type { Assessment, Facility } from '../types'
 
-const BENCHMARK_SHOWCASE = [
-  {
-    sector: 'Cement Manufacturing',
-    subsector: 'Dry Process Clinker & PPC Grinding',
-    sec: '0.078 MWh/t',
-    source: 'BEE PAT Cycle VI Targets',
-    pill: 'Statutory Baseline',
-  },
-  {
-    sector: 'Secondary Steel',
-    subsector: 'Induction Furnace & TMT Re-rolling',
-    sec: '0.620 MWh/t',
-    source: 'Ministry of Steel / BEE Norms',
-    pill: 'Statutory Baseline',
-  },
-  {
-    sector: 'Textile Manufacturing',
-    subsector: 'Cotton Yarn Spinning (40s Count)',
-    sec: '2.85 MWh/t',
-    source: 'SITRA & BEE Textile Guidelines',
-    pill: 'Industry Benchmark',
-  },
-  {
-    sector: 'Light Engineering',
-    subsector: 'Automotive Components & Machining',
-    sec: '0.45 MWh/t',
-    source: 'BEE Cluster Energy Audits',
-    pill: 'Industry Benchmark',
-  },
-  {
-    sector: 'Pharmaceuticals',
-    subsector: 'Oral Solid Dosage & Formulation',
-    sec: '0.85 MWh / 100k units',
-    source: 'Pharma Sector Energy Studies',
-    pill: 'Process Reference',
-  },
-  {
-    sector: 'Hyperscale Data Center',
-    subsector: 'Tier III/IV Enterprise Colocation',
-    sec: '1.35 PUE Target',
-    source: 'CEA Data Center Energy Guidelines',
-    pill: 'Design Guideline',
-  },
-]
-
 export function OverviewPage() {
   const [health, setHealth] = useState<{
     status: string
@@ -97,7 +52,7 @@ export function OverviewPage() {
           </h1>
 
           <p className="text-sm leading-relaxed text-slate-300 sm:text-base">
-            Evaluate proposed industrial facility locations with transparent Specific Energy Consumption (SEC) benchmarks,
+            Evaluate proposed industrial facility locations with transparent user-input energy calculations,
             geospatial electrical infrastructure mapping, and deterministic feasibility screening rules.
           </p>
 
@@ -153,7 +108,7 @@ export function OverviewPage() {
             </div>
             <h3 className="mb-2 text-base font-bold text-white">Traceable Energy Modeling</h3>
             <p className="text-xs leading-relaxed text-slate-400">
-              Transparent multi-tier estimation prioritizing metered consumption and Bureau of Energy Efficiency (BEE) benchmarks. Every kilowatt is mathematically audited without hallucinated load curves.
+              Deterministic energy calculations use submitted monthly or annual energy, or a user-provided SEC with production. No official SEC benchmark catalog is loaded.
             </p>
           </div>
           <div className="mt-4 border-t border-slate-800/80 pt-3 text-[11px] font-medium text-teal-400">
@@ -168,7 +123,7 @@ export function OverviewPage() {
             </div>
             <h3 className="mb-2 text-base font-bold text-white">Geospatial Grid Screening</h3>
             <p className="text-xs leading-relaxed text-slate-400">
-              Queries real electrical substations (11kV to 765kV) and transmission corridors using WGS-84 geodesic calculations on OpenStreetMap data with reliable error handling.
+              Retrieves mapped OpenStreetMap power features and calculates straight-line WGS-84 geodesic distances. Map data does not establish electrical connectivity or capacity.
             </p>
           </div>
           <div className="mt-4 border-t border-slate-800/80 pt-3 text-[11px] font-medium text-indigo-400">
@@ -183,7 +138,7 @@ export function OverviewPage() {
             </div>
             <h3 className="mb-2 text-base font-bold text-white">Deterministic Rules Engine</h3>
             <p className="text-xs leading-relaxed text-slate-400">
-              8 deterministic preliminary screening rules that enforce power engineering safety boundaries. Never confuses geographic distance with confirmed spare utility capacity.
+              Deterministic preliminary rules report available evidence and gaps. They do not perform engineering studies or confirm utility capacity.
             </p>
           </div>
           <div className="mt-4 border-t border-slate-800/80 pt-3 text-[11px] font-medium text-emerald-400">
@@ -213,7 +168,7 @@ export function OverviewPage() {
           <p className="mt-3 font-mono text-3xl font-bold text-cyan-200">
             {error ? '—' : assessments.length}
           </p>
-          <p className="mt-1 text-[11px] text-slate-500">With full rule audit trail</p>
+          <p className="mt-1 text-[11px] text-slate-500">With saved screening results</p>
         </div>
 
         <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-5">
@@ -232,46 +187,15 @@ export function OverviewPage() {
         </div>
       </div>
 
-      {/* SEC Benchmark Reference Cards Showcase */}
       <div className="rounded-3xl border border-slate-800 bg-slate-900/50 p-6 sm:p-8">
-        <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
-          <div>
-            <span className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-teal-400">
-              <Layers className="h-4 w-4" />
-              Verified SEC Benchmark Catalog
-            </span>
-            <h2 className="mt-1 text-xl font-bold text-white">
-              Official Indian Industrial Energy Standards
-            </h2>
-          </div>
-          <span className="text-xs text-slate-400">
-            Grounded in BEE PAT Cycles & Sectoral Studies
-          </span>
-        </div>
-
-        <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {BENCHMARK_SHOWCASE.map((b) => (
-            <div
-              key={b.sector}
-              className="rounded-2xl border border-slate-800 bg-slate-950/70 p-4 transition-all hover:border-slate-700 hover:bg-slate-900/90"
-            >
-              <div className="flex items-start justify-between gap-2">
-                <span className="text-xs font-bold text-white">{b.sector}</span>
-                <span className="rounded bg-teal-500/10 px-2 py-0.5 text-[10px] font-semibold text-teal-400 border border-teal-500/20">
-                  {b.pill}
-                </span>
-              </div>
-              <p className="mt-1 text-[11px] text-slate-400">{b.subsector}</p>
-              <div className="mt-3 flex items-baseline justify-between border-t border-slate-800/80 pt-2">
-                <span className="text-[11px] text-slate-500">SEC Baseline</span>
-                <span className="font-mono text-sm font-semibold text-teal-300">{b.sec}</span>
-              </div>
-              <p className="mt-1.5 text-[10px] text-slate-500 truncate" title={b.source}>
-                Source: {b.source}
-              </p>
-            </div>
-          ))}
-        </div>
+        <span className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-teal-400">
+          <Layers className="h-4 w-4" />
+          Energy benchmark status
+        </span>
+        <h2 className="mt-1 text-xl font-bold text-white">No official SEC benchmark catalog is loaded</h2>
+        <p className="mt-2 max-w-3xl text-sm leading-relaxed text-slate-400">
+          Energy estimates use submitted consumption data or a user-provided SEC value. The application does not apply sector benchmarks from BEE, CEA, or industry studies.
+        </p>
       </div>
 
       {/* Recent Facilities List */}

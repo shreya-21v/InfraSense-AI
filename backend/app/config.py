@@ -1,6 +1,7 @@
 from functools import lru_cache
 from pathlib import Path
 
+from pydantic import Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -36,6 +37,15 @@ class Settings(BaseSettings):
     )
     overpass_timeout_seconds: float = 25.0
     overpass_default_radius_m: int = 15000
+    overpass_max_response_bytes: int = Field(default=5 * 1024 * 1024, ge=1024, le=50 * 1024 * 1024)
+    overpass_max_way_vertices: int = Field(default=2000, ge=10, le=50000)
+    grid_asset_search_radius_km: float = Field(default=25.0, ge=1, le=100)
+    grid_asset_max_geometry_bytes: int = Field(default=1024 * 1024, ge=1024, le=20 * 1024 * 1024)
+    grid_asset_max_geometry_vertices: int = Field(default=5000, ge=10, le=50000)
+    land_suitability_road_radius_m: int = 5000
+    report_osm_evidence_limit: int = Field(default=50, ge=0, le=500)
+    report_osm_page_limit: int = Field(default=100, ge=1, le=500)
+    report_pdf_osm_appendix_limit: int = Field(default=20, ge=0, le=100)
     http_user_agent: str = "InfraSenseAI/0.1 (local academic prototype)"
 
     @property

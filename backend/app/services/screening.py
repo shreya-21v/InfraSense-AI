@@ -16,6 +16,10 @@ SITE_CAPACITY_MESSAGE = (
     "approval could not be evaluated. No authoritative evidence for those facts was supplied. "
     "A qualified electrical engineer and the relevant DISCOM/utility must verify them."
 )
+PRELIMINARY_SCREENING_DISCLAIMER = (
+    "These results indicate preliminary geographic and energy screening signals only. "
+    "They do not establish grid feasibility, electrical connectivity, spare capacity, or utility approval."
+)
 
 
 def run_screening(
@@ -57,10 +61,7 @@ def run_screening(
         "category": category.value,
         "category_label": _label(category),
         "category_reason": category_reason,
-        "disclaimer": (
-            "This is a preliminary, evidence-limited screening. It is not official engineering, "
-            "grid, or legal approval."
-        ),
+        "disclaimer": PRELIMINARY_SCREENING_DISCLAIMER,
         "rules": rules,
         "positive_indicators": [r["summary"] for r in rules if r["status"] == "passed" and r.get("positive")],
         "risks_and_uncertainties": _risks(rules, infrastructure, energy),
@@ -75,8 +76,9 @@ def run_screening(
         },
         "distance_type": "straight_line_geodesic",
         "distance_type_note": (
-            "Any distances used here are straight-line geodesic distances, not road distance "
-            "and not electrical network connectivity."
+            "For OSM ways and relations: straight-line geodesic distance to the Overpass bounding-box center. "
+            "For OSM nodes: straight-line geodesic distance to the OSM node coordinate. These are not nearest-boundary or electrical-equipment distances, "
+            "road distances, or electrical network connectivity."
         ),
     }
     _assert_no_disallowed_claims(result)
@@ -85,7 +87,7 @@ def run_screening(
 
 def _label(category: ScreeningCategory) -> str:
     return {
-        ScreeningCategory.positive_preliminary_indicators: "Positive preliminary indicators",
+        ScreeningCategory.positive_preliminary_indicators: "Preliminary screening signals present",
         ScreeningCategory.further_technical_investigation_required: "Further technical investigation required",
         ScreeningCategory.insufficient_data: "Insufficient data",
     }[category]
@@ -193,22 +195,34 @@ def _rule_voltage_evidence(infrastructure: dict[str, Any]) -> dict[str, Any]:
 
 
 def _rule_energy(energy: dict[str, Any]) -> dict[str, Any]:
-    ok = bool(energy.get("available"))
+    available = bool(energy.get("available"))
+    monthly_mwh = energy.get("monthly_energy_mwh")
+    meaningful = available and monthly_mwh is not None and monthly_mwh > 0
+    zero_recorded = available and monthly_mwh == 0
     return {
         "id": "energy_estimate",
         "title": "Energy requirement estimate",
-        "status": "passed" if ok else "not_evaluated",
-        "positive": ok,
+        "status": "passed" if meaningful else "not_evaluated",
+        "positive": meaningful,
         "evidence": {
             "method": energy.get("method"),
-            "monthly_energy_mwh": energy.get("monthly_energy_mwh"),
+            "monthly_energy_mwh": monthly_mwh,
+            "requirement_interpretation": energy.get("requirement_interpretation"),
         },
         "summary": (
             f"Monthly energy estimate available via {energy.get('method')}."
-            if ok
+            if meaningful
+            else "Zero monthly energy was recorded; a meaningful energy requirement cannot be evaluated from this value."
+            if zero_recorded
             else "No defensible energy estimate could be made from the supplied inputs."
         ),
-        "missing": None if ok else "User energy or production + user SEC",
+        "missing": (
+            None
+            if meaningful
+            else "Confirm that the site is intentionally zero-load or provide a non-zero energy requirement."
+            if zero_recorded
+            else "User energy or production + user SEC"
+        ),
     }
 
 
@@ -271,11 +285,17 @@ def _select_category(
         return ScreeningCategory.insufficient_data, "Valid coordinates are required before screening can proceed."
 
     infra_ok = bool(infrastructure.get("available") and infrastructure.get("features"))
-    energy_ok = bool(energy.get("available"))
+    monthly_mwh = energy.get("monthly_energy_mwh")
+    energy_ok = bool(energy.get("available") and monthly_mwh is not None and monthly_mwh > 0)
     nearest = next(r for r in rules if r["id"] == "nearest_mapped_substation")
     nearby = nearest["status"] == "passed"
 
     if not infra_ok and not energy_ok:
+        if energy.get("available") and monthly_mwh == 0:
+            return (
+                ScreeningCategory.insufficient_data,
+                "Zero energy was recorded, but a meaningful energy requirement and mapped infrastructure evidence are unavailable.",
+            )
         return (
             ScreeningCategory.insufficient_data,
             "Neither mapped infrastructure nor a defensible energy estimate was available.",
@@ -285,6 +305,11 @@ def _select_category(
             ScreeningCategory.positive_preliminary_indicators,
             "A mapped substation is within 10 km (straight-line) and an energy figure exists. "
             "These are preliminary geographic/energy indicators only. Site-specific capacity remains unevaluated.",
+        )
+    if energy.get("available") and monthly_mwh == 0:
+        return (
+            ScreeningCategory.further_technical_investigation_required,
+            "Zero energy was recorded, so the energy requirement is not evaluated. Confirm an intentional zero-load scenario or provide a non-zero requirement. Site-specific capacity remains unevaluated.",
         )
     return (
         ScreeningCategory.further_technical_investigation_required,
@@ -305,6 +330,8 @@ def _risks(rules: list[dict[str, Any]], infrastructure: dict[str, Any], energy: 
         risks.append("Monthly energy was approximated by dividing annual energy by 12.")
     if energy.get("method") == "user_provided_sec":
         risks.append("SEC was user-provided and is not an official imported benchmark in Phase 1.")
+    if energy.get("available") and energy.get("monthly_energy_mwh") == 0:
+        risks.append("Zero energy is preserved as user input but is not treated as a meaningful energy requirement.")
     return risks
 
 

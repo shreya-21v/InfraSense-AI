@@ -1,0 +1,26 @@
+{
+  "schema_version": "phase9.1.1-page-language-v1",
+  "classification_basis": "Independent page-level language and legacy-font review supplied for Phase 9.1.1. This is not a translation or legal equivalence finding.",
+  "documents": {
+    "cerc-gna-2022": [
+      {"language": "hi", "page_start": 1, "page_end": 29, "extraction_status": "legacy_font_unreliable", "evidence": "Audited bilingual Gazette page range; legacy Hindi font mapping is unreliable."},
+      {"language": "en", "page_start": 30, "page_end": 56, "extraction_status": "clean_text_verified", "evidence": "Audited English page range; text extraction was inspected as clean."}
+    ],
+    "cerc-gna-amendment-2023-1": [
+      {"language": "hi", "page_start": 1, "page_end": 11, "extraction_status": "legacy_font_unreliable", "evidence": "Audited bilingual Gazette page range; legacy Hindi font mapping is unreliable."},
+      {"language": "en", "page_start": 12, "page_end": 20, "extraction_status": "clean_text_verified", "evidence": "Audited English page range; text extraction was inspected as clean."}
+    ],
+    "cerc-gna-amendment-2025-3": [
+      {"language": "hi", "page_start": 1, "page_end": 41, "extraction_status": "legacy_font_unreliable", "evidence": "Audited bilingual Gazette page range; legacy Hindi font mapping is unreliable."},
+      {"language": "en", "page_start": 42, "page_end": 90, "extraction_status": "clean_text_verified", "evidence": "Audited English page range; text extraction was inspected as clean."}
+    ],
+    "cerc-gna-amendment-2026-4": [
+      {"language": "hi", "page_start": 1, "page_end": 11, "extraction_status": "legacy_font_unreliable", "evidence": "Audited bilingual Gazette page range; legacy Hindi font mapping is unreliable."},
+      {"language": "en", "page_start": 12, "page_end": 28, "extraction_status": "clean_text_verified", "evidence": "Audited English page range; text extraction was inspected as clean."}
+    ],
+    "cerc-ie-grid-code-2024-1": [
+      {"language": "hi", "page_start": 1, "page_end": 5, "extraction_status": "legacy_font_unreliable", "evidence": "Audited bilingual Gazette page range; legacy Hindi font mapping is unreliable."},
+      {"language": "en", "page_start": 6, "page_end": 8, "extraction_status": "clean_text_verified", "evidence": "Audited English page range; text extraction was inspected as clean."}
+    ]
+  }
+}

@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { History, Building2, ArrowRight, Zap } from 'lucide-react'
 import { StatusBanner } from '../components/StatusBanner'
+import { PreliminaryScreeningDisclaimer, ScreeningCategoryBadge } from '../components/ScreeningClarity'
 import { listAssessments } from '../services/api'
 import type { Assessment } from '../types'
 
@@ -23,8 +24,9 @@ export function HistoryPage() {
           <h1 className="text-2xl font-bold text-white">Assessment History Repository</h1>
         </div>
         <p className="mt-2 text-xs text-slate-400 sm:text-sm">
-          All completed industrial feasibility screenings persisted in the local SQLite database.
+          Historical preliminary screening assessments persisted in the local SQLite database.
         </p>
+        <div className="mt-4"><PreliminaryScreeningDisclaimer /></div>
       </header>
 
       {error ? (
@@ -35,13 +37,12 @@ export function HistoryPage() {
 
       {!error && rows.length === 0 ? (
         <StatusBanner tone="info" title="No assessments saved yet">
-          Register a facility to record the first feasibility screening.
+          Register a facility to record the first screening assessment.
         </StatusBanner>
       ) : null}
 
       <div className="grid gap-4">
         {rows.map((row) => {
-          const isPositive = row.screening.category_label.toLowerCase().includes('positive')
           return (
             <div
               key={row.id}
@@ -54,27 +55,25 @@ export function HistoryPage() {
                     to={`/assessments/${row.id}`}
                     className="text-base font-bold text-white hover:text-teal-300 transition-colors"
                   >
-                    {row.facility.name}
+                    {row.facility?.name ?? 'Facility profile not recorded'}
                   </Link>
-                  <span
-                    className={`rounded-full px-2.5 py-0.5 text-[10px] font-semibold border ${
-                      isPositive
-                        ? 'border-emerald-500/30 bg-emerald-500/10 text-emerald-300'
-                        : 'border-amber-500/30 bg-amber-500/10 text-amber-300'
-                    }`}
-                  >
-                    {row.screening.category_label}
-                  </span>
+                  <ScreeningCategoryBadge category={row.screening.category} categoryLabel={row.screening.category_label} />
                 </div>
 
                 <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-400">
-                  <span>{row.facility.industrial_sector ?? row.facility.facility_type}</span>
-                  <span>•</span>
-                  <span>{row.facility.state}</span>
-                  <span>•</span>
-                  <span className="font-mono">
-                    {row.facility.latitude.toFixed(4)}°N, {row.facility.longitude.toFixed(4)}°E
-                  </span>
+                  {row.facility ? (
+                    <>
+                      <span>{row.facility.industrial_sector ?? row.facility.facility_type}</span>
+                      <span>•</span>
+                      <span>{row.facility.state}</span>
+                      <span>•</span>
+                      <span className="font-mono">
+                        {row.facility.latitude.toFixed(4)}°N, {row.facility.longitude.toFixed(4)}°E
+                      </span>
+                    </>
+                  ) : (
+                    <span>{row.facility_snapshot?.message ?? 'Historical facility profile not recorded.'}</span>
+                  )}
                   <span>•</span>
                   <span>{new Date(row.created_at).toLocaleString()}</span>
                 </div>

@@ -1,7 +1,7 @@
 from collections.abc import Generator
 from pathlib import Path
 
-from sqlalchemy import create_engine
+from sqlalchemy import create_engine, inspect, text
 from sqlalchemy.orm import DeclarativeBase, Session, sessionmaker
 
 from app.config import get_settings
@@ -74,6 +74,86 @@ def init_db() -> None:
     from app import models  # noqa: F401
 
     Base.metadata.create_all(bind=engine)
+    ensure_assessment_land_suitability_column(engine)
+    ensure_assessment_grid_proximity_column(engine)
+    ensure_assessment_grid_screening_column(engine)
+    ensure_assessment_facility_snapshot_column(engine)
+    migrate_grid_asset_registry(engine)
+    migrate_cea_regional_context(engine)
+
+
+def ensure_assessment_land_suitability_column(database_engine) -> None:
+    """Add the Phase 2 JSON column to existing SQLite databases without replacing data."""
+    inspector = inspect(database_engine)
+    if "assessments" not in inspector.get_table_names():
+        return
+    columns = {column["name"] for column in inspector.get_columns("assessments")}
+    if "land_suitability_json" not in columns:
+        with database_engine.begin() as connection:
+            connection.execute(text("ALTER TABLE assessments ADD COLUMN land_suitability_json TEXT"))
+
+
+def ensure_assessment_grid_proximity_column(database_engine) -> None:
+    """Add a nullable registered-grid snapshot without rewriting assessments."""
+    inspector = inspect(database_engine)
+    if "assessments" not in inspector.get_table_names():
+        return
+    columns = {column["name"] for column in inspector.get_columns("assessments")}
+    if "grid_proximity_json" not in columns:
+        with database_engine.begin() as connection:
+            connection.execute(text("ALTER TABLE assessments ADD COLUMN grid_proximity_json TEXT"))
+
+
+def ensure_assessment_grid_screening_column(database_engine) -> None:
+    """Add the Phase 6.2 evidence snapshot without rewriting historical assessments."""
+    inspector = inspect(database_engine)
+    if "assessments" not in inspector.get_table_names():
+        return
+    columns = {column["name"] for column in inspector.get_columns("assessments")}
+    if "grid_screening_json" not in columns:
+        with database_engine.begin() as connection:
+            connection.execute(text("ALTER TABLE assessments ADD COLUMN grid_screening_json TEXT"))
+
+
+def ensure_assessment_facility_snapshot_column(database_engine) -> None:
+    """Add a nullable facility-profile snapshot without rewriting historical assessments."""
+    inspector = inspect(database_engine)
+    if "assessments" not in inspector.get_table_names():
+        return
+    columns = {column["name"] for column in inspector.get_columns("assessments")}
+    if "facility_snapshot_json" not in columns:
+        with database_engine.begin() as connection:
+            connection.execute(text("ALTER TABLE assessments ADD COLUMN facility_snapshot_json TEXT"))
+
+
+def migrate_grid_asset_registry(database_engine) -> None:
+    """Create Phase 3 registry tables additively; repeated calls are safe."""
+    from app.models.grid_asset import GridAsset, GridAssetObservation
+
+    Base.metadata.create_all(
+        bind=database_engine,
+        tables=[GridAsset.__table__, GridAssetObservation.__table__],
+    )
+
+
+def migrate_cea_regional_context(database_engine) -> None:
+    """Create regional context table additively without touching existing data."""
+    from app.models.cea_context import CEARegionalObservation
+
+    Base.metadata.create_all(bind=database_engine, tables=[CEARegionalObservation.__table__])
+    inspector = inspect(database_engine)
+    if "cea_regional_observations" in inspector.get_table_names():
+        columns = {column["name"] for column in inspector.get_columns("cea_regional_observations")}
+        additions = {
+            "parent_region": "VARCHAR(120)",
+            "actual_data_vintage_month": "INTEGER",
+            "actual_data_vintage_year": "INTEGER",
+            "actual_data_vintage_status": "VARCHAR(30)",
+        }
+        for name, column_type in additions.items():
+            if name not in columns:
+                with database_engine.begin() as connection:
+                    connection.execute(text(f"ALTER TABLE cea_regional_observations ADD COLUMN {name} {column_type}"))
 
 
 def get_db() -> Generator[Session, None, None]:

@@ -23,7 +23,7 @@ class FacilityCreate(BaseModel):
     address: str | None = Field(default=None, max_length=1000)
     latitude: float
     longitude: float
-    area_value: float | None = None
+    area_value: float | None = Field(default=None, gt=0, allow_inf_nan=False)
     area_unit: AreaUnit | None = None
     number_of_machines: int | None = None
     operating_hours_per_day: float | None = None
@@ -124,6 +124,16 @@ class FacilityCreate(BaseModel):
         for value, unit, message in pairs:
             if value is not None and unit is None:
                 raise ValueError(message)
+        if self.area_value is not None and self.area_unit is not None:
+            area_to_sqm = {
+                AreaUnit.sqm: 1.0,
+                AreaUnit.sqft: 0.09290304,
+                AreaUnit.acre: 4046.8564224,
+                AreaUnit.hectare: 10000.0,
+            }[self.area_unit]
+            # Application input guardrail, not a building-code or engineering limit.
+            if self.area_value * area_to_sqm > 1_000_000:
+                raise ValueError("Building floor area exceeds the application limit of 1,000,000 m².")
         if self.user_sec_value is not None and self.production_quantity is None:
             raise ValueError("Monthly production quantity is required when using a user-provided SEC value.")
         return self

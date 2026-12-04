@@ -1,0 +1,245 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "model_name": "Linear Regression",
+    "algorithm": "linear_regression",
+    "model_version": "1.0.0",
+    "trained_at": "2026-11-22T15:19:49.559471+00:00",
+    "training_dataset": {
+      "dataset_name": "Building Data Genome Project 2 (BDG2)",
+      "dataset_version": "BDG2@9b97ccbe90096aff42ed4fd6493bf7ae692d7118",
+      "dataset_url": "https://github.com/buds-lab/building-data-genome-project-2",
+      "dataset_license": "CC BY-SA 4.0 (repository license; cite BDG2 and retain attribution/share-alike terms)",
+      "source_sha256": "0e809e4dd2d6cfff27618fa0bbe40aaee42700daa6258a6f07f9fbc50256518d",
+      "metadata_record_count": 1636,
+      "matching_category_buildings": 28,
+      "category_metadata_counts": {
+        "warehouse": 15,
+        "manufacturing": 13
+      },
+      "matching_electricity_meter_count": 25,
+      "hourly_record_count": 17544,
+      "coverage_threshold": 1.0,
+      "incomplete_building_month_year_count_excluded": 153,
+      "observed_incomplete_building_month_year_count_excluded": 130,
+      "valid_building_month_year_count": 447,
+      "usable_building_count": 24,
+      "usable_building_month_count": 257,
+      "dropped_building_month_count": 31,
+      "target_definition": "Mean electricity consumption per calendar month, averaging only complete matching 2016/2017 hourly months; incomplete months are excluded without scaling or imputation.",
+      "target_unit": "kWh/month",
+      "limitations": [
+        "Academic prototype only; not validated industrial forecasting or an engineering design estimate.",
+        "Training observations are from North American and European non-residential buildings (2016\u20132017), not Indian facilities.",
+        "Only the dataset's warehouse/storage and manufacturing/industrial categories are mapped; steel, cement, textile, pharmaceutical, and food-processing facilities are not separately represented.",
+        "The training sample contains few matching buildings; held-out metrics are exploratory and may be unstable.",
+        "Only facility category and floor area are used. Site climate/location, occupancy, connected load, and operating schedule are not modeled.",
+        "Forecasts are unavailable when floor area is outside the category-specific training-building range; the model does not extrapolate beyond that support.",
+        "The linear model can produce negative monthly values for some in-range inputs; those forecasts are returned as unavailable and are never clipped to zero.",
+        "The output is an average monthly electricity consumption across calendar months, not peak demand, installed capacity, grid capacity, or a site-specific utility forecast."
+      ]
+    },
+    "feature_names": [
+      "log_floor_area_sqm",
+      "month_sin",
+      "month_cos",
+      "facility_type_manufacturing",
+      "facility_type_warehouse"
+    ],
+    "input_features": [
+      "facility_type",
+      "floor_area_sqm",
+      "calendar_month_internal"
+    ],
+    "target_definition": "Mean electricity consumption per calendar month, averaging only complete matching 2016/2017 hourly months; incomplete months are excluded without scaling or imputation.",
+    "target_unit": "kWh/month",
+    "usable_month_records": 257,
+    "training_month_record_count": 187,
+    "heldout_month_record_count": 70,
+    "training_building_count": 18,
+    "heldout_building_count": 6,
+    "heldout_metrics": {
+      "mae_kwh_per_month": 18763.427397699954,
+      "rmse_kwh_per_month": 24478.878569048004,
+      "r2": 0.44901111616208433
+    },
+    "heldout_metrics_level": "building_month_rows; months are clustered within buildings and are not independent buildings",
+    "heldout_api_average_metrics": {
+      "mae_kwh_per_month": 8472.060810345438,
+      "rmse_kwh_per_month": 11949.572091243605,
+      "r2": 0.8933614369652623,
+      "building_count": 3,
+      "independent_building_count": 3,
+      "heldout_building_count": 6,
+      "actual_complete_building_count": 5,
+      "unavailable_outside_training_support_count": 2,
+      "unavailable_actual_incomplete_count": 1,
+      "evaluation_unit": "one average monthly consumption per held-out building, averaged over its twelve calendar months"
+    },
+    "heldout_api_average_baselines": {
+      "training_global_mean": {
+        "mae_kwh_per_month": 36202.06343919754,
+        "rmse_kwh_per_month": 37135.126500147555,
+        "r2": -0.029862850121222362
+      },
+      "training_category_mean": {
+        "mae_kwh_per_month": 13168.442717361128,
+        "rmse_kwh_per_month": 16683.397645165853,
+        "r2": 0.7921363354710623
+      }
+    },
+    "heldout_all_complete_average_diagnostic": {
+      "model": {
+        "mae_kwh_per_month": 15014.989970473971,
+        "rmse_kwh_per_month": 21294.60385325935,
+        "r2": 0.5566464249499308
+      },
+      "baselines": {
+        "training_global_mean": {
+          "mae_kwh_per_month": 32715.073864722228,
+          "rmse_kwh_per_month": 35234.63713739581,
+          "r2": -0.21380994355827698
+        },
+        "training_category_mean": {
+          "mae_kwh_per_month": 26502.62306708334,
+          "rmse_kwh_per_month": 33822.39376361853,
+          "r2": -0.11845822343576295
+        }
+      },
+      "complete_actual_building_count": 5,
+      "heldout_building_count": 6,
+      "incomplete_actual_excluded_count": 1,
+      "outside_training_area_support_count": 2,
+      "evaluation_unit": "twelve-month actual averages for complete held-out targets; raw model diagnostic includes out-of-support cases not served by API"
+    },
+    "training_area_ranges_sqm": {
+      "manufacturing": {
+        "minimum": 965.0,
+        "maximum": 10360.4
+      },
+      "warehouse": {
+        "minimum": 360.2,
+        "maximum": 18843.4
+      }
+    },
+    "heldout_building_predictions": [
+      {
+        "building_id": "Fox_warehouse_Pearl",
+        "facility_type": "warehouse",
+        "actual_average_kwh_per_month": 23586.675,
+        "predicted_average_kwh_per_month": 3592.8023437834927,
+        "unserved_model_diagnostic_average_kwh_per_month": 3592.8023437834927,
+        "api_status": "available",
+        "evaluation_status": "evaluated_api_supported",
+        "complete_actual_month_count": 12,
+        "floor_area_sqm": 1199.2
+      },
+      {
+        "building_id": "Lamb_industrial_Carla",
+        "facility_type": "manufacturing",
+        "actual_average_kwh_per_month": 93445.22677500003,
+        "predicted_average_kwh_per_month": 98794.67221231425,
+        "unserved_model_diagnostic_average_kwh_per_month": 98794.67221231425,
+        "api_status": "available",
+        "evaluation_status": "evaluated_api_supported",
+        "complete_actual_month_count": 12,
+        "floor_area_sqm": 8426.0
+      },
+      {
+        "building_id": "Lamb_industrial_Enrique",
+        "facility_type": "manufacturing",
+        "actual_average_kwh_per_month": 37869.19243749999,
+        "predicted_average_kwh_per_month": null,
+        "unserved_model_diagnostic_average_kwh_per_month": -4366.043104400247,
+        "api_status": "unavailable_outside_training_area_range",
+        "evaluation_status": "not_api_evaluated_outside_training_area_range",
+        "complete_actual_month_count": 12,
+        "floor_area_sqm": 358.0
+      },
+      {
+        "building_id": "Lamb_industrial_Venessa",
+        "facility_type": "manufacturing",
+        "actual_average_kwh_per_month": 4416.536633333343,
+        "predicted_average_kwh_per_month": null,
+        "unserved_model_diagnostic_average_kwh_per_month": 11840.068512766651,
+        "api_status": "unavailable_outside_training_area_range",
+        "evaluation_status": "not_api_evaluated_outside_training_area_range",
+        "complete_actual_month_count": 12,
+        "floor_area_sqm": 588.0
+      },
+      {
+        "building_id": "Lamb_warehouse_Allan",
+        "facility_type": "warehouse",
+        "actual_average_kwh_per_month": 9879.815495833333,
+        "predicted_average_kwh_per_month": 9952.679833338916,
+        "unserved_model_diagnostic_average_kwh_per_month": 9952.679833338916,
+        "api_status": "available",
+        "evaluation_status": "evaluated_api_supported",
+        "complete_actual_month_count": 12,
+        "floor_area_sqm": 1457.0
+      },
+      {
+        "building_id": "Rat_warehouse_Shari",
+        "facility_type": "warehouse",
+        "actual_average_kwh_per_month": null,
+        "predicted_average_kwh_per_month": 28078.056029982516,
+        "unserved_model_diagnostic_average_kwh_per_month": 28078.056029982516,
+        "api_status": "available",
+        "evaluation_status": "actual_unavailable_incomplete_month_coverage",
+        "complete_actual_month_count": 10,
+        "floor_area_sqm": 2537.9
+      }
+    ],
+    "heldout_model_comparison": {
+      "linear_regression": {
+        "mae_kwh_per_month": 18763.427397699954,
+        "rmse_kwh_per_month": 24478.878569048004,
+        "r2": 0.44901111616208433
+      },
+      "random_forest": {
+        "mae_kwh_per_month": 19658.641388599357,
+        "rmse_kwh_per_month": 27475.121928178727,
+        "r2": 0.3058728079613975
+      }
+    },
+    "grouped_cross_validation": {
+      "linear_regression": {
+        "group_cv_mean_mae_kwh": 32807.30584397286,
+        "fold_count": 4.0
+      },
+      "random_forest": {
+        "group_cv_mean_mae_kwh": 42857.410077457556,
+        "fold_count": 4.0
+      }
+    },
+    "model_selection": "Lowest mean grouped cross-validation MAE on the training buildings; final metrics use a separate held-out building split.",
+    "feature_importance": {
+      "floor area": 17861.62725904089,
+      "month of year": 25.77199029746879,
+      "facility category": 2643.1747213379113
+    },
+    "feature_importance_method": "Grouped permutation importance on held-out buildings; sensitivity measure, not causal explanation.",
+    "random_seed": 2026,
+    "limitations": [
+      "Academic prototype only; not validated industrial forecasting or an engineering design estimate.",
+      "Training observations are from North American and European non-residential buildings (2016\u20132017), not Indian facilities.",
+      "Only the dataset's warehouse/storage and manufacturing/industrial categories are mapped; steel, cement, textile, pharmaceutical, and food-processing facilities are not separately represented.",
+      "The training sample contains few matching buildings; held-out metrics are exploratory and may be unstable.",
+      "Only facility category and floor area are used. Site climate/location, occupancy, connected load, and operating schedule are not modeled.",
+      "Forecasts are unavailable when floor area is outside the category-specific training-building range; the model does not extrapolate beyond that support.",
+      "The linear model can produce negative monthly values for some in-range inputs; those forecasts are returned as unavailable and are never clipped to zero.",
+      "The output is an average monthly electricity consumption across calendar months, not peak demand, installed capacity, grid capacity, or a site-specific utility forecast."
+    ]
+  },
+  "model": {
+    "kind": "linear_regression",
+    "intercept": -212191.23626984065,
+    "coefficients": [
+      32660.840063920485,
+      -1315.3686094626646,
+      2137.329453194236,
+      15762.045805998438,
+      -15762.045805998438
+    ]
+  }
+}

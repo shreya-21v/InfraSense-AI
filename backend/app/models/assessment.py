@@ -22,5 +22,14 @@ class Assessment(Base):
     screening_result_json: Mapped[str] = mapped_column(Text, nullable=False)
     infrastructure_json: Mapped[str] = mapped_column(Text, nullable=False)
     grid_context_json: Mapped[str] = mapped_column(Text, nullable=False)
+    land_suitability_json: Mapped[str | None] = mapped_column(Text, nullable=True)
+    # Stable snapshot of registered-grid proximity at assessment time.
+    grid_proximity_json: Mapped[str | None] = mapped_column(Text, nullable=True)
+    # Separate evidence-coverage snapshot; does not replace the legacy screening category.
+    grid_screening_json: Mapped[str | None] = mapped_column(Text, nullable=True)
+    # Facility profile as it existed when this assessment was created; null for legacy rows.
+    facility_snapshot_json: Mapped[str | None] = mapped_column(Text, nullable=True)
+    infrastructure_cost_json: Mapped[str | None] = mapped_column(Text, nullable=True)
+    renewable_assessment_json: Mapped[str | None] = mapped_column(Text, nullable=True)
 
     facility = relationship("Facility", back_populates="assessments")

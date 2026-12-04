@@ -66,6 +66,7 @@ def estimate_energy(facility: dict[str, Any]) -> dict[str, Any]:
     if monthly_mwh is None:
         return {
             "available": False,
+            "requirement_interpretation": "unavailable",
             "method": "unavailable",
             "monthly_energy_mwh": None,
             "average_operating_power_mw": None,
@@ -99,6 +100,9 @@ def estimate_energy(facility: dict[str, Any]) -> dict[str, Any]:
 
     return {
         "available": True,
+        "requirement_interpretation": (
+            "zero_recorded_not_evaluated" if monthly_mwh == 0 else "energy_estimate_available"
+        ),
         "method": method,
         "monthly_energy_mwh": monthly_mwh,
         "average_operating_power_mw": average_mw,
@@ -138,7 +142,11 @@ def _monthly_from_user_energy(
                 if facility["known_monthly_energy"]
                 else 0,
             },
-            "explanation": "Monthly energy is taken from the user-provided monthly figure (priority 1).",
+            "explanation": (
+                "A zero monthly energy value was recorded. It is preserved as user input, but does not establish a meaningful operating energy requirement."
+                if mwh == 0
+                else "Monthly energy is taken from the user-provided monthly figure (priority 1)."
+            ),
             "benchmark": {"kind": "none", "note": "User energy used; no SEC benchmark applied."},
         }
 
@@ -161,7 +169,11 @@ def _monthly_from_user_energy(
                 "The facility's energy use is assumed evenly distributed across 12 months. This is an assumption, not a measurement."
             ],
             "limitations": ["Seasonal production would make this monthly figure misleading."],
-            "explanation": "Monthly energy is derived from user-provided annual energy divided by 12 (priority 1, annual path).",
+            "explanation": (
+                "A zero annual energy value was recorded and divided by 12. It is preserved as user input, but does not establish a meaningful operating energy requirement."
+                if monthly == 0
+                else "Monthly energy is derived from user-provided annual energy divided by 12 (priority 1, annual path)."
+            ),
             "benchmark": {"kind": "none", "note": "User energy used; no SEC benchmark applied."},
         }
     return None, {"explanation": "No monthly or annual energy figure was provided."}

@@ -2,15 +2,12 @@ import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import {
   ShieldCheck,
-  MapPin,
   Zap,
   FileText,
   AlertTriangle,
   CheckCircle2,
   HelpCircle,
-  Building2,
   Compass,
-  ArrowUpRight,
   ExternalLink,
   Cpu,
   Sun,
@@ -20,11 +17,21 @@ import {
   Info,
 } from 'lucide-react'
 import { FacilityMap } from '../components/FacilityMap'
+import { GridEvidenceScreeningPanel } from '../components/GridEvidenceScreeningPanel'
+import { InfrastructureSummary } from '../components/InfrastructureSummary'
+import { LandSuitabilityPanel } from '../components/LandSuitabilityPanel'
 import { StatusBanner } from '../components/StatusBanner'
-import { getAssessment, getReport } from '../services/api'
-import type { Assessment, InfraFeature } from '../types'
+import { UnifiedReportPanel } from '../components/UnifiedReportPanel'
+import { AssessmentResultsDashboard, DashboardSummaryAndIndicators, ExpandableAssessmentSection } from '../components/AssessmentResultsDashboard'
+import { getAssessment, getRegulatoryDiscoveryStatus, getUnifiedReport } from '../services/api'
+import { distanceBasisDescription, findNearestSubstation } from '../services/assessmentDisplay'
+import { deriveRegulatoryStatus, isEnergyResult } from '../services/assessmentResults'
+import type { Assessment, FeasibilityReport, InfraFeature, RegulatoryDiscoveryStatus } from '../types'
+import { getInfrastructureCategory, infrastructureCategoryLabel } from '../services/infrastructure'
+import { StatusPill } from '../components/AssessmentResultsDashboard'
 
-function getCeaVoltageGuideline(powerMw: number | null): {
+// These project-defined brackets are indicative placeholders, not verified CEA or utility rules.
+function getIndicativeVoltageBracket(powerMw: number | null): {
   voltage: string
   label: string
   note: string
@@ -33,7 +40,7 @@ function getCeaVoltageGuideline(powerMw: number | null): {
     return {
       voltage: 'Pending Load Determination',
       label: 'Unknown',
-      note: 'Requires verified peak demand (MW/kVA) or sanctioned contract demand.',
+      note: 'Requires user-provided peak demand or sanctioned contract demand. No bracket is shown from average power.',
     }
   }
   const kw = powerMw * 1000
@@ -41,299 +48,257 @@ function getCeaVoltageGuideline(powerMw: number | null): {
     return {
       voltage: '415 V (Low Tension, 3-Phase)',
       label: 'LT (< 50 kW)',
-      note: 'Standard CEA supply voltage guideline for loads under 50 kW.',
+      note: 'Project-defined indicative threshold only; verify supply voltage with the relevant utility.',
     }
   }
   if (kw <= 1500) {
     return {
       voltage: '11 kV (High Tension, 3-Phase)',
       label: 'HT (50 kW – 1.5 MW)',
-      note: 'Standard CEA supply voltage guideline for industrial loads from 50 kW to 1.5 MW.',
+      note: 'Project-defined indicative threshold only; verify supply voltage with the relevant utility.',
     }
   }
   if (kw <= 5000) {
     return {
       voltage: '33 kV (High Tension, 3-Phase)',
       label: 'HT (1.5 MW – 5.0 MW)',
-      note: 'Standard CEA supply voltage guideline for industrial loads from 1.5 MW to 5.0 MW.',
+      note: 'Project-defined indicative threshold only; verify supply voltage with the relevant utility.',
     }
   }
   return {
     voltage: '66 kV / 132 kV / 220 kV (Extra High Tension)',
     label: 'EHT (> 5.0 MW)',
-    note: 'Standard CEA supply voltage guideline for heavy industrial loads exceeding 5.0 MW.',
+    note: 'Project-defined indicative threshold only; verify supply voltage with the relevant utility.',
   }
 }
 
 export function AssessmentPage() {
   const { assessmentId } = useParams()
+  return <AssessmentPageContent key={assessmentId} assessmentId={assessmentId} />
+}
+
+function AssessmentPageContent({ assessmentId }: { assessmentId: string | undefined }) {
   const [data, setData] = useState<Assessment | null>(null)
   const [error, setError] = useState<string | null>(null)
-  const [tab, setTab] = useState<'summary' | 'map' | 'energy' | 'report'>('summary')
+  const [report, setReport] = useState<FeasibilityReport | null>(null)
+  const [reportLoading, setReportLoading] = useState(true)
+  const [reportError, setReportError] = useState<string | null>(null)
+  const [regulatoryStatus, setRegulatoryStatus] = useState<RegulatoryDiscoveryStatus | null>(null)
+  const [regulatoryStatusError, setRegulatoryStatusError] = useState(false)
 
   useEffect(() => {
     if (!assessmentId) return
+    let active = true
     getAssessment(assessmentId)
-      .then(setData)
-      .catch((err: unknown) => setError(err instanceof Error ? err.message : 'Failed to load'))
+      .then((result) => { if (active) setData(result) })
+      .catch((reason: unknown) => { if (active) setError(reason instanceof Error ? reason.message : 'Failed to load') })
+    getUnifiedReport(assessmentId)
+      .then((result) => { if (active) setReport(result) })
+      .catch((reason: unknown) => { if (active) setReportError(reason instanceof Error ? reason.message : 'The saved assessment report could not be loaded.') })
+      .finally(() => { if (active) setReportLoading(false) })
+    // This reads the local document corpus status and does not retrieve external documents.
+    getRegulatoryDiscoveryStatus()
+      .then((result) => { if (active) setRegulatoryStatus(result) })
+      .catch(() => { if (active) { setRegulatoryStatus(null); setRegulatoryStatusError(true) } })
+    return () => { active = false }
   }, [assessmentId])
 
   if (error) {
-    return (
-      <StatusBanner tone="error" title="Assessment unavailable">
-        {error}
-      </StatusBanner>
-    )
+    return <StatusBanner tone="error" title="Assessment unavailable">{error}</StatusBanner>
   }
   if (!data) {
-    return (
-      <div className="flex items-center justify-center py-20 text-sm text-slate-400">
-        <span className="mr-2 inline-block h-4 w-4 animate-spin rounded-full border-2 border-teal-400 border-t-transparent" />
-        Loading facility assessment…
-      </div>
-    )
+    return <div role="status" className="flex items-center justify-center py-20 text-sm text-slate-400"><span className="mr-2 inline-block h-4 w-4 animate-spin rounded-full border-2 border-teal-400 border-t-transparent" />Loading facility assessment…</div>
   }
 
-  const screening = data.screening
-  const energy = data.energy
-  const nearestFeature = data.infrastructure.features[0]
-  const nearestKm =
-    nearestFeature?.distance_m != null
-      ? `${(nearestFeature.distance_m / 1000).toFixed(2)} km`
-      : 'None in perimeter'
-
-  // Intermediate values
-  const intermediate = (energy.intermediate_values ?? {}) as Record<string, unknown>
-  const monthlyHours =
-    typeof intermediate.monthly_operating_hours === 'number'
-      ? intermediate.monthly_operating_hours
-      : null
+  const savedFacility = data.facility_snapshot?.status === 'not_recorded' || data.facility_snapshot?.status === 'unavailable'
+    ? null
+    : data.facility_snapshot?.profile ?? data.facility ?? null
+  const features = data.infrastructure?.features ?? []
+  const registeredGridAssets = Object.values(data.grid_proximity?.assets_by_category ?? {}).flat()
+  const regulatorySection = report?.sections.find((section) => section.section_id === 'regulatory_intelligence')
 
   return (
-    <div className="mx-auto max-w-7xl space-y-6">
-      {/* Header */}
-      <header className="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
-        <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
-          <div>
-            <div className="flex items-center gap-2">
-              <span className="text-xs font-semibold uppercase tracking-widest text-teal-400">
-                Site-Feasibility Assessment Result
-              </span>
-              <span className="rounded bg-slate-800 px-2 py-0.5 font-mono text-[11px] text-slate-400">
-                ID: {data.id.slice(0, 8)}
-              </span>
-            </div>
-            <h1 className="mt-1 text-2xl font-bold text-white sm:text-3xl">
-              {data.facility.name}
-            </h1>
-            <p className="mt-1 flex flex-wrap items-center gap-2 text-xs text-slate-400">
-              <span className="font-medium text-slate-300">
-                {data.facility.industrial_sector ?? data.facility.facility_type}
-              </span>
-              <span>•</span>
-              <span>{data.facility.city ? `${data.facility.city}, ` : ''}{data.facility.state ?? 'State unspecified'}</span>
-              <span>•</span>
-              <span className="font-mono">
-                {data.facility.latitude.toFixed(4)}°N, {data.facility.longitude.toFixed(4)}°E
-              </span>
-              <span>•</span>
-              <span>Assessed {new Date(data.created_at).toLocaleDateString()}</span>
-            </p>
-          </div>
+    <AssessmentResultsDashboard>
+      <DashboardSummaryAndIndicators assessment={data} report={report} regulatoryCorpusStatus={regulatoryStatus?.status} regulatoryCorpusUnavailable={regulatoryStatusError} />
 
-          <Link
-            to={`/facilities/${data.facility_id}`}
-            className="inline-flex items-center gap-1.5 self-start rounded-xl border border-slate-700 bg-slate-800 px-3.5 py-2 text-xs font-medium text-slate-200 transition-colors hover:bg-slate-700"
-          >
-            <Building2 className="h-4 w-4 text-teal-400" />
-            <span>Facility Record</span>
-            <ArrowUpRight className="h-3.5 w-3.5" />
-          </Link>
-        </div>
+      <div id="assessment-details" className="space-y-3 pt-2">
+        <div className="px-1"><p className="text-xs font-semibold uppercase tracking-[0.14em] text-teal-800">Explore the saved evidence</p><h2 className="mt-1 text-xl font-bold text-slate-950">Detailed assessments</h2></div>
 
-        {/* Top Key Metrics Banner with Honest Statuses & Explanations */}
-        <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4 border-t border-slate-800/80 pt-4">
-          {/* Card 1: Monthly Energy */}
-          <div className="rounded-xl bg-slate-950/60 p-3.5 border border-slate-800/70">
-            <span className="flex items-center gap-1 text-[11px] font-medium text-slate-400">
-              <Zap className="h-3.5 w-3.5 text-teal-400" />
-              Monthly Energy
-            </span>
-            <p className="mt-1 font-mono text-base font-bold text-teal-300">
-              {energy.monthly_energy_mwh != null
-                ? `${energy.monthly_energy_mwh.toFixed(1)} MWh`
-                : 'Unavailable'}
-            </p>
-            <p className="mt-1 text-[10.5px] leading-tight text-slate-400">
-              {energy.monthly_energy_mwh != null
-                ? `Calculated via: ${energy.method}`
-                : 'Requires monthly energy input OR (monthly production × specific energy consumption).'}
-            </p>
-          </div>
+        <ExpandableAssessmentSection id="detail-energy" title="Energy assessment" summary="Demand inputs, deterministic calculations, assumptions, and the separate academic ML forecast.">
+          {isEnergyResult(data.energy)
+            ? <EnergyPanel energy={data.energy} facility={savedFacility} />
+            : <StatusBanner tone="info" title={data.energy == null ? 'Energy information not recorded' : 'Energy information unavailable'}>
+              {data.energy == null ? 'This saved assessment does not contain an energy result.' : 'The saved energy result is incomplete or malformed. No energy values have been inferred.'}
+            </StatusBanner>}
+        </ExpandableAssessmentSection>
 
-          {/* Card 2: Avg Operating Power */}
-          <div className="rounded-xl bg-slate-950/60 p-3.5 border border-slate-800/70">
-            <span className="flex items-center gap-1 text-[11px] font-medium text-slate-400">
-              <Activity className="h-3.5 w-3.5 text-cyan-400" />
-              Avg Operating Power
-            </span>
-            <p className="mt-1 font-mono text-base font-bold text-cyan-300">
-              {energy.average_operating_power_mw != null
-                ? `${energy.average_operating_power_mw.toFixed(3)} MW`
-                : 'Unavailable'}
-            </p>
-            <p className="mt-1 text-[10.5px] leading-tight text-slate-400">
-              {energy.average_operating_power_mw != null
-                ? `Derived from ${monthlyHours ?? 'stated'} monthly operating hours`
-                : 'Requires operating hours/day × operating days/month to calculate operating hours.'}
-            </p>
-          </div>
+        <ExpandableAssessmentSection id="detail-grid" title="Grid and infrastructure" summary="Grid evidence coverage, registered assets, regional context, OSM observations, and screening rules.">
+          {data.grid_screening ? <GridEvidenceScreeningPanel data={data.grid_screening} /> : <StatusBanner tone="info" title="Grid assessment not recorded" />}
+          {data.infrastructure && <InfrastructureSummary data={data.infrastructure} />}
+          {data.infrastructure && <FeatureTable features={features} available={data.infrastructure.available} />}
+          {data.grid_screening && isEnergyResult(data.energy) && <details className="mt-4 rounded-xl border border-slate-300 bg-slate-50 p-3">
+            <summary className="cursor-pointer text-sm font-semibold text-slate-800">Screening rules and complete preliminary summary</summary>
+            <div className="mt-3"><Summary data={data} /></div>
+          </details>}
+        </ExpandableAssessmentSection>
 
-          {/* Card 3: Peak Demand */}
-          <div className="rounded-xl bg-slate-950/60 p-3.5 border border-slate-800/70">
-            <span className="flex items-center gap-1 text-[11px] font-medium text-slate-400">
-              <Cpu className="h-3.5 w-3.5 text-indigo-400" />
-              Peak Demand
-            </span>
-            <p className="mt-1 font-mono text-base font-bold text-indigo-300">
-              {energy.peak_demand_mw != null
-                ? `${energy.peak_demand_mw.toFixed(2)} MW`
-                : 'Unknown'}
-            </p>
-            <p className="mt-1 text-[10.5px] leading-tight text-slate-400">
-              {energy.peak_demand_mw != null
-                ? `Supplied peak load (${energy.peak.input_value ?? ''} ${energy.peak.input_unit ?? ''})`
-                : 'Requires measured interval peak demand or sanctioned contract load. Not inferred from average power.'}
-            </p>
-          </div>
+        <ExpandableAssessmentSection id="detail-regulatory" title="Regulatory requirements" summary="Document availability is exploratory and does not determine legal applicability or compliance.">
+          <RegulatoryAssessmentDetails section={regulatorySection} status={regulatoryStatus} statusUnavailable={regulatoryStatusError} loading={reportLoading} />
+        </ExpandableAssessmentSection>
 
-          {/* Card 4: Nearest Substation */}
-          <div className="rounded-xl bg-slate-950/60 p-3.5 border border-slate-800/70">
-            <span className="flex items-center gap-1 text-[11px] font-medium text-slate-400">
-              <Compass className="h-3.5 w-3.5 text-amber-400" />
-              Nearest Substation
-            </span>
-            <p className="mt-1 font-mono text-base font-bold text-amber-300">{nearestKm}</p>
-            <p className="mt-1 text-[10.5px] leading-tight text-slate-400">
-              Straight-line geodesic distance. Does not establish electrical connectivity or spare capacity.
-            </p>
-          </div>
-        </div>
-      </header>
+        <ExpandableAssessmentSection id="detail-cost" title="Infrastructure cost" summary="Saved component rates, estimate scope, assumptions, and missing cost inputs.">
+          <InfrastructureCostPanel data={data.infrastructure_cost ?? { schema_version: '1.0', status: 'not_recorded', available: false, missing_information: ['Cost assessment was not recorded.'], limitations: [] }} />
+        </ExpandableAssessmentSection>
 
-      {/* Main Status Category Callout */}
-      <StatusBanner
-        tone={screening.category_label.toLowerCase().includes('positive') ? 'ok' : 'warn'}
-        title={screening.category_label}
-      >
-        {screening.disclaimer}
-      </StatusBanner>
+        <ExpandableAssessmentSection id="detail-renewables" title="Renewable energy" summary="Rooftop solar screening inputs, illustrative calculations, and limitations.">
+          <RenewablePanel data={data.renewable_assessment ?? { schema_version: '1.0', status: 'not_recorded', available: false, rooftop_solar: {}, recommendations: [], missing_information: ['Renewable assessment was not recorded.'], limitations: [] }} />
+        </ExpandableAssessmentSection>
 
-      {/* Tab Controls with Icons */}
-      <div className="flex flex-wrap gap-2 border-b border-slate-800 pb-2">
-        <button
-          onClick={() => setTab('summary')}
-          className={`flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-medium transition-colors ${
-            tab === 'summary'
-              ? 'border border-teal-500/30 bg-teal-500/15 text-teal-300'
-              : 'bg-slate-900/60 text-slate-400 hover:bg-slate-800 hover:text-white'
-          }`}
-          type="button"
-        >
-          <ShieldCheck className="h-4 w-4" />
-          <span>Screening Rules & Summary</span>
-        </button>
+        <ExpandableAssessmentSection id="detail-location" title="Location and site information" summary="Assessment-time facility profile, map, and descriptive land indicators.">
+          <FacilitySnapshotDetails assessment={data} facility={savedFacility} />
+          {savedFacility ? <FacilityMap latitude={savedFacility.latitude} longitude={savedFacility.longitude} features={features} registeredAssets={registeredGridAssets} heightClass="h-[420px]" /> : <StatusBanner tone="info" title="Historical facility location unavailable">The original site coordinates were not saved. Current facility details are not substituted.</StatusBanner>}
+          <LandSuitabilityPanel data={data.land_suitability} />
+        </ExpandableAssessmentSection>
 
-        <button
-          onClick={() => setTab('map')}
-          className={`flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-medium transition-colors ${
-            tab === 'map'
-              ? 'border border-teal-500/30 bg-teal-500/15 text-teal-300'
-              : 'bg-slate-900/60 text-slate-400 hover:bg-slate-800 hover:text-white'
-          }`}
-          type="button"
-        >
-          <MapPin className="h-4 w-4" />
-          <span>Infrastructure Map ({data.infrastructure.features.length})</span>
-        </button>
-
-        <button
-          onClick={() => setTab('energy')}
-          className={`flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-medium transition-colors ${
-            tab === 'energy'
-              ? 'border border-teal-500/30 bg-teal-500/15 text-teal-300'
-              : 'bg-slate-900/60 text-slate-400 hover:bg-slate-800 hover:text-white'
-          }`}
-          type="button"
-        >
-          <Zap className="h-4 w-4" />
-          <span>Energy Formula Audit</span>
-        </button>
-
-        <button
-          onClick={() => setTab('report')}
-          className={`flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-medium transition-colors ${
-            tab === 'report'
-              ? 'border border-teal-500/30 bg-teal-500/15 text-teal-300'
-              : 'bg-slate-900/60 text-slate-400 hover:bg-slate-800 hover:text-white'
-          }`}
-          type="button"
-        >
-          <FileText className="h-4 w-4" />
-          <span>JSON Audit Report</span>
-        </button>
+        <ExpandableAssessmentSection id="detail-reports" title="Reports" summary="JSON audit report, evidence register, methodology, and PDF download.">
+          <UnifiedReportPanel id={data.id} initialReport={report} reportLoading={reportLoading} reportError={reportError} />
+        </ExpandableAssessmentSection>
       </div>
-
-      {tab === 'summary' ? <Summary data={data} /> : null}
-
-      {tab === 'map' ? (
-        <div className="space-y-4">
-          {!data.infrastructure.available ? (
-            <StatusBanner tone="warn" title="Mapped infrastructure unavailable">
-              {data.infrastructure.error ?? 'No features returned. Nothing was invented to fill the map.'}
-            </StatusBanner>
-          ) : (
-            <StatusBanner
-              tone="info"
-              title={`${data.infrastructure.features.length} mapped OpenStreetMap power features in radius`}
-            >
-              {data.infrastructure.license_attribution}
-            </StatusBanner>
-          )}
-
-          <FacilityMap
-            latitude={data.facility.latitude}
-            longitude={data.facility.longitude}
-            features={data.infrastructure.features}
-            heightClass="h-[500px]"
-          />
-
-          <FeatureTable features={data.infrastructure.features} />
-        </div>
-      ) : null}
-
-      {tab === 'energy' ? <EnergyPanel energy={data.energy} /> : null}
-
-      {tab === 'report' ? <ReportPanel id={data.id} /> : null}
-    </div>
+    </AssessmentResultsDashboard>
   )
 }
 
+function RegulatoryAssessmentDetails({
+  section,
+  status,
+  statusUnavailable,
+  loading,
+}: {
+  section: FeasibilityReport['sections'][number] | undefined
+  status: RegulatoryDiscoveryStatus | null
+  statusUnavailable: boolean
+  loading: boolean
+}) {
+  const displayStatus = deriveRegulatoryStatus(section?.coverage_status, status?.status ?? (statusUnavailable ? 'corpus_unavailable' : null))
+  return (
+    <section className="space-y-4 rounded-xl bg-slate-50 p-4 text-slate-800 ring-1 ring-slate-200">
+      <div className="flex flex-wrap items-center justify-between gap-3"><h3 className="font-semibold text-slate-950">Assessment-time regulatory coverage</h3><StatusPill status={displayStatus} /></div>
+      <p className="text-sm leading-relaxed">{section?.summary ?? (loading ? 'Loading the saved report coverage…' : 'Regulatory coverage was not recorded in the saved report.')}</p>
+      {section?.missing_information?.length ? <DetailBullets title="Missing information" items={section.missing_information} /> : null}
+      {section?.limitations?.length ? <DetailBullets title="Limitations" items={section.limitations} /> : null}
+      <div className="rounded-lg bg-white p-3 ring-1 ring-slate-200">
+        <h4 className="text-sm font-semibold text-slate-900">Current searchable document corpus</h4>
+        {loading ? <p className="mt-1 text-sm text-slate-600">Loading document availability…</p> : statusUnavailable ? <p className="mt-1 text-sm text-slate-600">Searchable regulatory document availability is unavailable.</p> : status ? (
+          <>
+            <p className="mt-1 text-sm text-slate-700">{status.status === 'available'
+              ? `${status.searchable_document_count} eligible searchable document(s) and ${status.searchable_clause_count} searchable clause(s) are available.`
+              : status.status === 'no_eligible_documents'
+                ? 'No eligible searchable documents are currently available.'
+                : 'The searchable regulatory document corpus is unavailable.'}</p>
+            {status.source_status_warnings.length > 0 && <DetailBullets title="Source warnings" items={status.source_status_warnings} />}
+            <p className="mt-2 text-xs leading-relaxed text-slate-600">{status.disclaimer}</p>
+          </>
+        ) : <p className="mt-1 text-sm text-slate-600">Searchable document status is unavailable.</p>}
+      </div>
+      <p className="text-xs leading-relaxed text-slate-600">Document discovery is not a legal applicability, compliance, tariff, or approval decision. Verify applicable requirements with a qualified professional.</p>
+      <Link to="/regulatory" className="inline-flex rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold text-teal-900 underline underline-offset-2 hover:bg-white focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-700">Open regulatory document discovery</Link>
+    </section>
+  )
+}
+
+function FacilitySnapshotDetails({ assessment, facility }: { assessment: Assessment; facility: Assessment['facility'] }) {
+  const snapshot = assessment.facility_snapshot
+  if (!facility) {
+    return <StatusBanner tone="info" title={snapshot?.status === 'unavailable' ? 'Facility snapshot unavailable' : 'Facility snapshot not recorded'}>
+      {snapshot?.message ?? 'No assessment-time facility profile is available. Current facility data is not used to fill historical fields.'}
+    </StatusBanner>
+  }
+  const entries: Array<[string, string]> = [
+    ['Facility', facility.name ?? 'Not recorded'],
+    ['Type / sector', facility.industrial_sector ?? facility.facility_type ?? 'Not recorded'],
+    ['Address', [facility.address, facility.city, facility.state, facility.country].filter(Boolean).join(', ') || 'Not recorded'],
+    ['Coordinates', Number.isFinite(facility.latitude) && Number.isFinite(facility.longitude) ? `${facility.latitude}, ${facility.longitude}` : 'Not recorded'],
+    ['Site area', facility.area_value != null ? `${facility.area_value} ${facility.area_unit ?? ''}`.trim() : 'Not recorded'],
+    ['Operating schedule', facility.operating_hours_per_day != null || facility.operating_days_per_month != null ? `${facility.operating_hours_per_day ?? 'Not recorded'} hours/day · ${facility.operating_days_per_month ?? 'Not recorded'} days/month` : 'Not recorded'],
+    ['Monthly production', facility.production_quantity != null ? `${facility.production_quantity} ${facility.production_unit ?? ''}`.trim() : 'Not recorded'],
+    ['Declared monthly energy', facility.known_monthly_energy != null ? `${facility.known_monthly_energy} ${facility.known_monthly_energy_unit ?? ''}`.trim() : 'Not recorded'],
+    ['Declared annual energy', facility.known_annual_energy != null ? `${facility.known_annual_energy} ${facility.known_annual_energy_unit ?? ''}`.trim() : 'Not recorded'],
+    ['Declared peak demand', facility.known_peak_power != null ? `${facility.known_peak_power} ${facility.known_peak_power_unit ?? ''}`.trim() : 'Not recorded'],
+  ]
+  return (
+    <section className="mb-4 rounded-xl bg-slate-50 p-4 ring-1 ring-slate-200">
+      <div className="flex flex-wrap items-center justify-between gap-2"><h3 className="font-semibold text-slate-950">Saved facility profile</h3><span className="text-xs text-slate-600">{snapshot?.status === 'recorded' ? `Captured ${snapshot.captured_at ?? 'date not recorded'}` : 'Assessment-time values'}</span></div>
+      <dl className="mt-3 grid gap-2 sm:grid-cols-2">{entries.map(([label, value]) => <div key={label} className="rounded-lg bg-white p-3 ring-1 ring-slate-200"><dt className="text-xs font-medium text-slate-500">{label}</dt><dd className="mt-1 break-words text-sm text-slate-900">{value}</dd></div>)}</dl>
+      {snapshot?.message && <p className="mt-3 text-xs text-amber-900">{snapshot.message}</p>}
+    </section>
+  )
+}
+
+function DetailBullets({ title, items }: { title: string; items: string[] }) {
+  if (!items.length) return null
+  return <div className="mt-3"><h5 className="text-xs font-semibold uppercase tracking-wide text-slate-600">{title}</h5><ul className="mt-1 space-y-1 text-sm text-slate-700">{items.map((item, index) => <li key={`${item}-${index}`}>• {item}</li>)}</ul></div>
+}
+
+function InfrastructureCostPanel({ data }: { data: Assessment['infrastructure_cost'] }) {
+  return <section className="rounded-2xl border border-slate-800 bg-slate-900/50 p-6 space-y-4" data-testid="infrastructure-cost-panel">
+    <h2 className="text-lg font-bold text-white">Preliminary Infrastructure Cost</h2>
+    <p className="text-sm text-amber-200">{data.uncertainty_explanation ?? 'No cost rates or quantities were supplied. Estimate unavailable.'}</p>
+    {data.total_estimated_cost_inr != null && <p className="text-2xl font-semibold text-white">₹{data.total_estimated_cost_inr.toLocaleString('en-IN')} <span className="text-sm">INR</span></p>}
+    {(data.component_costs ?? []).map((item, index) => <div key={`${item.component}-${index}`} className="rounded-lg bg-slate-950/60 p-3 text-sm text-slate-200">
+      <b>{String(item.component ?? 'Component')}</b>: {item.amount_inr == null ? '—' : `₹${item.amount_inr.toLocaleString('en-IN')}`} ({String(item.rate_basis ?? 'unspecified')})<br />
+      {String(item.source_name ?? '')}{item.source_url ? <> · <a className="underline" href={item.source_url} target="_blank" rel="noreferrer">Source</a></> : null}<br />
+      {String(item.source_document ?? '')}{item.publication_or_effective_date ? ` · ${item.publication_or_effective_date}` : ''}{item.geographic_applicability ? ` · ${item.geographic_applicability}` : ''}<br />
+      {String(item.formula ?? '')}
+    </div>)}
+    <BulletList title="Missing information" values={data.missing_information ?? []} />
+    <BulletList title="Assumptions" values={data.assumptions ?? []} />
+    <BulletList title="Limitations" values={data.limitations ?? []} />
+    <p className="text-xs text-slate-400">Not a utility quotation or confirmed project cost. OSM distance is not a construction route.</p>
+  </section>
+}
+
+function RenewablePanel({ data }: { data: Assessment['renewable_assessment'] }) {
+  const solar = data.rooftop_solar
+  return <section className="rounded-2xl border border-slate-800 bg-slate-900/50 p-6 space-y-4" data-testid="renewable-screening-panel">
+    <h2 className="text-lg font-bold text-white">Renewable Energy Screening</h2>
+    <p className="text-sm text-slate-300">Status: {data.status}. Capacity needs explicit usable roof area and capacity density; generation additionally needs a cited or labeled annual-yield assumption.</p>
+    {solar?.capacity_kwp != null && <div className="grid grid-cols-2 gap-3 text-sm text-white sm:grid-cols-4">
+      <Metric label="Indicative capacity" value={`${solar.capacity_kwp.toFixed(2)} kWp`} />
+      <Metric label="Monthly generation" value={`${solar.generation_monthly_kwh?.toLocaleString('en-IN') ?? '—'} kWh`} />
+      <Metric label="Annual generation" value={`${solar.generation_annual_kwh?.toLocaleString('en-IN') ?? '—'} kWh`} />
+      <Metric label="Demand offset" value={solar.demand_offset_percent == null ? 'Unavailable' : `${solar.demand_offset_percent.toFixed(1)}%`} />
+    </div>}
+    {(data.recommendations ?? []).map((item) => <div key={item.option} className="rounded-lg bg-slate-950/60 p-3 text-sm text-slate-200"><b>{item.option.replaceAll('_', ' ')} · {item.status}</b><p>{item.message}</p></div>)}
+    {solar?.resource_provenance && <pre className="overflow-auto rounded-lg bg-slate-950 p-3 text-xs text-slate-300">{JSON.stringify(solar.resource_provenance, null, 2)}</pre>}
+    <BulletList title="Assumptions" values={data.assumptions ?? []} />
+    <BulletList title="Missing information" values={data.missing_information ?? []} />
+    <BulletList title="Limitations" values={data.limitations ?? []} />
+  </section>
+}
+
+function BulletList({ title, values }: { title: string; values: string[] }) {
+  return values.length ? <div><h3 className="text-sm font-semibold text-slate-200">{title}</h3><ul className="mt-1 list-disc space-y-1 pl-5 text-xs text-slate-400">{values.map((value) => <li key={value}>{value}</li>)}</ul></div> : null
+}
+
+function Metric({ label, value }: { label: string; value: string }) {
+  return <div className="rounded-xl bg-slate-950/60 p-3"><p className="text-xs text-slate-400">{label}</p><p className="mt-1 font-semibold">{value}</p></div>
+}
 function Summary({ data }: { data: Assessment }) {
   const s = data.screening
   const f = data.facility
   const e = data.energy
-  const nearestFeature = data.infrastructure.features[0]
+  const nearestFeature = findNearestSubstation(data.infrastructure.features)
   const nearestKm =
     nearestFeature?.distance_m != null
       ? `${(nearestFeature.distance_m / 1000).toFixed(2)} km`
-      : 'None in perimeter'
+      : data.infrastructure.available ? 'No mapped substation returned' : 'Unavailable'
 
-  const powerForGuideline = e.peak_demand_mw ?? e.average_operating_power_mw
-  const ceaGuideline = getCeaVoltageGuideline(powerForGuideline)
+  const indicativeBracket = getIndicativeVoltageBracket(e.peak_demand_mw)
 
   return (
     <div className="space-y-6">
+      <GridEvidenceScreeningPanel data={data.grid_screening} />
+
       {/* Primary Engineering Guardrail Alert */}
       <div className="rounded-2xl border border-amber-900/60 bg-amber-950/30 p-5 text-xs leading-relaxed text-amber-200">
         <div className="flex items-start gap-3">
@@ -343,7 +308,9 @@ function Summary({ data }: { data: Assessment }) {
               Engineering Boundary Guardrail & Assessment Basis:
             </p>
             <p className="mt-1 text-slate-300 leading-relaxed">{s.category_reason}</p>
-            <p className="mt-1.5 font-mono text-amber-300/90">{s.site_specific_capacity.message}</p>
+            {s.site_specific_capacity?.message && (
+              <p className="mt-1.5 font-mono text-amber-300/90">{s.site_specific_capacity.message}</p>
+            )}
             <p className="mt-1 text-slate-400 font-mono text-[11px]">{s.distance_type_note}</p>
           </div>
         </div>
@@ -351,17 +318,17 @@ function Summary({ data }: { data: Assessment }) {
 
       {/* 4 Core Feasibility Pillars */}
       <div className="grid gap-6 lg:grid-cols-2">
-        {/* Pillar 1: Verified Inputs & Supported Findings */}
+        {/* Pillar 1: Submitted Inputs & Retrieved Data */}
         <div className="rounded-2xl border border-slate-800 bg-slate-900/50 p-6 space-y-4">
-          <h3 className="flex items-center gap-2 text-base font-semibold text-white">
+            <h3 className="flex items-center gap-2 text-base font-semibold text-white">
             <CheckCircle2 className="h-4 w-4 text-emerald-400" />
-            1. Verified Inputs & Supported Findings
+            1. Submitted Inputs & Retrieved Data
           </h3>
           <p className="text-xs text-slate-400 leading-relaxed">
-            Data points verified directly from submitted facility profile or authoritative external records:
+            Facility values are user-submitted. External map features are retrieved from OpenStreetMap and are not independently verified.
           </p>
 
-          <div className="space-y-2 text-xs">
+          {f ? <div className="space-y-2 text-xs">
             <div className="rounded-xl border border-slate-800 bg-slate-950/60 p-3">
               <span className="text-slate-400 font-medium">Facility Profile:</span>
               <p className="mt-1 text-slate-200 font-semibold">{f.name}</p>
@@ -399,9 +366,9 @@ function Summary({ data }: { data: Assessment }) {
             <div className="rounded-xl border border-slate-800 bg-slate-950/60 p-3">
               <span className="text-slate-400 font-medium">Energy Input Basis:</span>
               <p className="mt-1 text-slate-300">
-                {f.known_monthly_energy
+                {f.known_monthly_energy != null
                   ? `Direct user-provided consumption: ${f.known_monthly_energy} ${f.known_monthly_energy_unit ?? 'MWh'}`
-                  : f.user_sec_value
+                  : f.user_sec_value != null
                     ? `Specific energy consumption: ${f.user_sec_value} (${f.user_sec_basis ?? 'User SEC'})`
                     : 'No direct monthly energy consumption or SEC value provided'}
               </p>
@@ -409,7 +376,11 @@ function Summary({ data }: { data: Assessment }) {
                 Mapped Assets in Radius: <span className="font-mono text-teal-300">{data.infrastructure.features.length}</span> recorded power assets via OpenStreetMap.
               </p>
             </div>
-          </div>
+          </div> : (
+            <StatusBanner tone="info" title="Facility profile not recorded">
+              This historical assessment has no saved facility profile. Current facility values are not used to reconstruct it.
+            </StatusBanner>
+          )}
         </div>
 
         {/* Pillar 2: Preliminary Engineering & Geographic Indicators */}
@@ -429,8 +400,9 @@ function Summary({ data }: { data: Assessment }) {
                 <span className="font-mono font-bold text-amber-300">{nearestKm}</span>
               </div>
               <p className="mt-1 text-slate-400 text-[11px]">
-                Asset: {nearestFeature?.name ?? 'Unnamed mapped substation'} ({nearestFeature?.voltage_raw ?? 'Voltage unspecified'}).
-                Straight-line geodesic distance; physical route length will exceed this.
+                {nearestFeature
+                  ? <>Asset: {nearestFeature.name ?? 'Unnamed mapped substation'} ({nearestFeature.voltage_raw ?? 'Voltage unspecified'}). Straight-line geodesic distance; not electrical connectivity.</>
+                  : 'No mapped substation with a computable distance is available.'}
               </p>
             </div>
 
@@ -438,22 +410,22 @@ function Summary({ data }: { data: Assessment }) {
               <div className="flex items-center justify-between">
                 <span className="text-slate-400 font-medium">Preliminary Supply Voltage Bracket:</span>
                 <span className="rounded bg-teal-500/20 px-2 py-0.5 font-semibold text-teal-300 text-[11px]">
-                  {ceaGuideline.label}
+                  {indicativeBracket.label}
                 </span>
               </div>
-              <p className="mt-1 font-semibold text-slate-200">{ceaGuideline.voltage}</p>
-              <p className="mt-0.5 text-slate-400 text-[11px]">{ceaGuideline.note}</p>
+              <p className="mt-1 font-semibold text-slate-200">{indicativeBracket.voltage}</p>
+              <p className="mt-0.5 text-slate-400 text-[11px]">{indicativeBracket.note} Thresholds are project-defined screening assumptions, not official standards.</p>
             </div>
 
             {s.positive_indicators.length > 0 && (
-              <div className="rounded-xl border border-emerald-900/40 bg-emerald-950/20 p-3">
-                <span className="font-semibold text-emerald-400 text-[11px] uppercase tracking-wider">
-                  Supported Positive Indicators ({s.positive_indicators.length}):
+              <div className="rounded-xl border border-sky-900/50 bg-sky-950/20 p-3">
+                <span className="font-semibold text-sky-200 text-[11px] uppercase tracking-wider">
+                  Inputs that passed preliminary checks ({s.positive_indicators.length}):
                 </span>
                 <ul className="mt-1.5 space-y-1 text-slate-300">
                   {s.positive_indicators.map((ind, idx) => (
                     <li key={idx} className="flex items-start gap-1.5">
-                      <span className="text-emerald-400">✔</span>
+                      <span className="text-sky-300">•</span>
                       <span>{ind}</span>
                     </li>
                   ))}
@@ -474,7 +446,7 @@ function Summary({ data }: { data: Assessment }) {
           </p>
 
           <ul className="space-y-2 text-xs">
-            {s.missing_information.map((item, idx) => (
+            {(s.missing_information ?? []).map((item, idx) => (
               <li
                 key={idx}
                 className="flex items-start gap-2 rounded-xl border border-amber-900/40 bg-amber-950/20 p-3 text-slate-300"
@@ -511,7 +483,7 @@ function Summary({ data }: { data: Assessment }) {
           </p>
 
           <ul className="space-y-2 text-xs text-slate-300">
-            {s.recommended_next_steps.map((step, idx) => (
+            {(s.recommended_next_steps ?? []).map((step, idx) => (
               <li
                 key={idx}
                 className="flex items-start gap-2.5 rounded-xl border border-slate-800/80 bg-slate-950/60 p-3"
@@ -546,10 +518,10 @@ function Summary({ data }: { data: Assessment }) {
               </span>
             </div>
             <p className="text-xs text-slate-300">
-              Nearest mapped substation at <strong className="text-amber-300">{nearestKm}</strong> straight-line.
+              Nearest mapped substation: <strong className="text-amber-300">{nearestKm}</strong>{nearestFeature ? ' straight-line.' : '.'}
             </p>
             <p className="text-[11px] text-slate-400 leading-relaxed">
-              Standard CEA Interconnection Guideline: <strong className="text-slate-200">{ceaGuideline.label}</strong>. Requires DISCOM load sanction and feeder allocation.
+              Project-defined indicative voltage bracket: <strong className="text-slate-200">{indicativeBracket.label}</strong>. This does not determine the applicable supply voltage or establish connection availability; consult the relevant utility.
             </p>
           </div>
 
@@ -566,11 +538,11 @@ function Summary({ data }: { data: Assessment }) {
             </div>
             <p className="text-xs text-slate-300">
               {e.peak_demand_mw
-                ? `Provisional Sizing: ~${((e.peak_demand_mw * 1000) / 0.85).toFixed(0)} kVA (at 0.85 PF baseline)`
+                ? `Illustrative arithmetic only: ${(e.peak_demand_mw * 1000 / 0.85).toFixed(0)} kVA using a project-assumed 0.85 power factor`
                 : 'Transformer rating requires measured peak demand'}
             </p>
             <p className="text-[11px] text-slate-400 leading-relaxed">
-              Final transformer rating depends on inductive motor starting inrush currents and utility standard sizes (e.g. 500 kVA, 1000 kVA, 1600 kVA).
+              This is not a transformer selection or rating. Actual equipment sizing requires engineering design and utility requirements; the 0.85 power factor is an unverified project assumption.
             </p>
           </div>
 
@@ -610,7 +582,7 @@ function Summary({ data }: { data: Assessment }) {
               Requires structural roof survey & shadow-free area (m²)
             </p>
             <p className="text-[11px] text-slate-400 leading-relaxed">
-              Industrial rooftops typically offset 15–25% of daytime baseload subject to GHI solar irradiance and net/gross-metering regulations.
+              Rooftop solar screening results, when available, appear in the Renewable Energy section. A roof survey and independently verified site inputs are still required for engineering design.
             </p>
           </div>
         </div>
@@ -621,11 +593,10 @@ function Summary({ data }: { data: Assessment }) {
         <div className="rounded-2xl border border-slate-800 bg-slate-900/50 p-6 space-y-3">
           <h4 className="flex items-center gap-2 text-sm font-semibold text-white">
             <Activity className="h-4 w-4 text-teal-400" />
-            Regional Grid Context (POSOCO / NLDC)
+            Regional Grid Context (Energy Atlas)
           </h4>
           <p className="text-xs text-slate-300 leading-relaxed">
-            The national grid operates within the IEGC statutory frequency band (49.90 Hz – 50.05 Hz).
-            Regional grid telemetry reflects national generation-demand equilibrium.
+            Optional Energy Atlas demand and frequency data provide regional context only. Regulatory frequency limits are not independently verified or applied by this assessment.
           </p>
           <div className="rounded-xl border border-slate-800 bg-slate-950/50 p-3 text-xs text-slate-400">
             <span className="font-semibold text-slate-300">Engineering Distinction:</span> Macro-level regional grid stability is not a substitute for local distribution feeder spare capacity or thermal line ratings.
@@ -638,7 +609,7 @@ function Summary({ data }: { data: Assessment }) {
             Regulatory Intelligence Status (Roadmap)
           </h4>
           <p className="text-xs text-slate-300 leading-relaxed">
-            Automated analysis of CEA Grid Connectivity Regulations, State ERC Open Access Rules, and Power Purchase Agreement (PPA) terms is part of the Phase 2 regulatory RAG pipeline.
+            Exploratory document discovery is available separately. This assessment does not determine which rules apply to the facility or whether requirements are met.
           </p>
           <div className="rounded-xl border border-slate-800 bg-slate-950/50 p-3 text-xs text-slate-400">
             <span className="font-semibold text-slate-300">Integrity Standard:</span> No automated legal clearance or statutory environmental clearance is claimed without verified regulatory filing artifacts.
@@ -664,8 +635,8 @@ function Summary({ data }: { data: Assessment }) {
               statusUpper.includes('ALIGNED') ||
               statusUpper.includes('COMPATIBLE')
             const isFail = statusUpper.includes('FAIL') || statusUpper.includes('EXCEEDED')
-            const badgeClass = isPass
-              ? 'border-emerald-500/30 bg-emerald-500/10 text-emerald-300'
+          const badgeClass = isPass
+              ? 'border-sky-500/30 bg-sky-500/10 text-sky-200'
               : isFail
                 ? 'border-red-500/30 bg-red-500/10 text-red-300'
                 : 'border-amber-500/30 bg-amber-500/10 text-amber-300'
@@ -695,9 +666,15 @@ function Summary({ data }: { data: Assessment }) {
   )
 }
 
-function FeatureTable({ features }: { features: InfraFeature[] }) {
+function FeatureTable({ features, available }: { features: InfraFeature[]; available: boolean }) {
   if (!features.length) {
-    return <p className="text-sm text-slate-400">No mapped electricity features recorded in the perimeter.</p>
+    return (
+      <p className="text-sm text-slate-400">
+        {available
+          ? 'Lookup succeeded; no matching mapped electricity features were returned in the perimeter.'
+          : 'Feature details are unavailable because the infrastructure lookup did not succeed.'}
+      </p>
+    )
   }
   return (
     <div className="overflow-x-auto rounded-2xl border border-slate-800 bg-slate-900/50">
@@ -705,9 +682,9 @@ function FeatureTable({ features }: { features: InfraFeature[] }) {
         <thead className="border-b border-slate-800 bg-slate-950/80 text-slate-400">
           <tr>
             <th className="p-3">Feature Name</th>
-            <th className="p-3">Infrastructure Type</th>
+            <th className="p-3">Category / OSM power tag</th>
             <th className="p-3">Voltage</th>
-            <th className="p-3">Distance (Geodesic)</th>
+            <th className="p-3">Straight-line geodesic distance</th>
             <th className="p-3">Status</th>
             <th className="p-3">OSM Identifier</th>
           </tr>
@@ -718,8 +695,9 @@ function FeatureTable({ features }: { features: InfraFeature[] }) {
               <td className="p-3 font-medium text-white">{f.name ?? 'Unnamed mapped asset'}</td>
               <td className="p-3 text-slate-300 font-mono">
                 <span className="rounded bg-slate-800 px-2 py-0.5 text-[11px]">
-                  {f.power_tag ?? 'unspecified'}
+                  {infrastructureCategoryLabel(getInfrastructureCategory(f))}
                 </span>
+                <span className="ml-2 text-[10px] text-slate-500">{f.power_tag ?? 'untagged'}</span>
               </td>
               <td className="p-3 text-slate-300">
                 {f.voltage_kv && f.voltage_kv.length > 0
@@ -727,7 +705,10 @@ function FeatureTable({ features }: { features: InfraFeature[] }) {
                   : f.voltage_raw ?? 'Unspecified'}
               </td>
               <td className="p-3 text-teal-300 font-mono">
-                {f.distance_m != null ? `${(f.distance_m / 1000).toFixed(2)} km` : '—'}
+                <>
+                  {f.distance_m != null ? `${(f.distance_m / 1000).toFixed(2)} km` : 'Unavailable'}
+                  <span className="mt-1 block max-w-[220px] whitespace-normal text-[10px] text-slate-500">{distanceBasisDescription(f)}</span>
+                </>
               </td>
               <td className="p-3">
                 <span className="rounded bg-amber-500/10 border border-amber-500/20 px-1.5 py-0.5 text-[10px] text-amber-300">
@@ -753,11 +734,12 @@ function FeatureTable({ features }: { features: InfraFeature[] }) {
   )
 }
 
-function EnergyPanel({ energy }: { energy: Assessment['energy'] }) {
+function EnergyPanel({ energy, facility }: { energy: Assessment['energy']; facility: Assessment['facility'] }) {
   const intermediate = (energy.intermediate_values ?? {}) as Record<string, unknown>
+  const averagePower = (energy.average_power ?? {}) as Record<string, unknown>
   const monthlyHours =
-    typeof intermediate.monthly_operating_hours === 'number'
-      ? intermediate.monthly_operating_hours
+    typeof averagePower.monthly_operating_hours === 'number'
+      ? averagePower.monthly_operating_hours
       : null
   const annualEnergy =
     typeof intermediate.annual_energy_mwh === 'number'
@@ -766,6 +748,7 @@ function EnergyPanel({ energy }: { energy: Assessment['energy'] }) {
 
   return (
     <div className="space-y-6">
+      {energy.ml_forecast && <MLForecastPanel forecast={energy.ml_forecast} facility={facility} />}
       <div className="rounded-2xl border border-slate-800 bg-slate-900/50 p-6 space-y-4">
         <div className="flex items-center justify-between">
           <h3 className="flex items-center gap-2 text-base font-semibold text-white">
@@ -811,7 +794,9 @@ function EnergyPanel({ energy }: { energy: Assessment['energy'] }) {
           </div>
 
           <div className="rounded-xl border border-slate-800 bg-slate-950/60 p-4">
-            <span className="text-xs text-slate-400">Annual Energy Demand</span>
+            <span className="text-xs text-slate-400">
+              {annualEnergy != null ? 'Annual Energy Demand (User-Provided)' : 'Estimated Annualized Energy'}
+            </span>
             <p className="mt-1 font-mono text-xl font-bold text-cyan-300">
               {annualEnergy != null
                 ? `${annualEnergy.toFixed(1)} MWh`
@@ -820,9 +805,11 @@ function EnergyPanel({ energy }: { energy: Assessment['energy'] }) {
                   : 'Unavailable'}
             </p>
             <p className="mt-1 text-[10px] text-slate-500">
-              {annualEnergy != null || energy.monthly_energy_mwh != null
-                ? 'Annualized 12-month baseline'
-                : 'Requires monthly energy or production quantity with SEC'}
+              {annualEnergy != null
+                ? 'User-provided annual consumption'
+                : energy.monthly_energy_mwh != null
+                  ? 'Estimated annualized energy (simple extrapolation: monthly energy × 12, not user-provided)'
+                  : 'Requires monthly energy or production quantity with SEC'}
             </p>
           </div>
 
@@ -845,14 +832,13 @@ function EnergyPanel({ energy }: { energy: Assessment['energy'] }) {
         <div className="rounded-xl border border-slate-800 bg-slate-950/60 p-4 space-y-1.5 text-xs">
           <div className="flex items-center gap-1.5 font-semibold text-slate-200">
             <Info className="h-4 w-4 text-teal-400" />
-            <span>Peak Demand Determination Standard:</span>
+            <span>Peak Demand Input:</span>
           </div>
           <p className="text-slate-400 leading-relaxed">
-            Peak demand is the maximum power (kVA / MW) recorded during standard 15-minute integration periods.
-            In InfraSense AI, peak demand is <strong className="text-slate-200">never inferred from average operating power</strong> because industrial load factors vary widely (0.25 to 0.85). Inferring peak demand without interval load curves creates critical transformer undersizing and breaker-tripping hazards.
+            Peak demand must be supplied from an appropriate meter record or other site-specific source. Measurement intervals and contract-demand conventions can vary. InfraSense AI <strong className="text-slate-200">does not infer peak demand from average operating power</strong>.
           </p>
           <p className="text-slate-300 font-mono text-[11px]">
-            Peak Status: {energy.peak_demand_mw != null ? `${energy.peak_demand_mw.toFixed(2)} MW (Supplied)` : 'Unknown — Interval meter or sanctioned demand needed.'}
+            Peak Status: {energy.peak_demand_mw != null ? `${energy.peak_demand_mw.toFixed(2)} MW (Supplied)` : 'Unknown — provide site-specific peak demand information.'}
           </p>
         </div>
 
@@ -882,37 +868,107 @@ function EnergyPanel({ energy }: { energy: Assessment['energy'] }) {
   )
 }
 
-function ReportPanel({ id }: { id: string }) {
-  const [report, setReport] = useState<any>(null)
-  const [loading, setLoading] = useState(true)
-
-  useEffect(() => {
-    getReport(id)
-      .then((res) => {
-        setReport(res)
-        setLoading(false)
-      })
-      .catch(() => setLoading(false))
-  }, [id])
-
-  if (loading) return <p className="text-xs text-slate-400">Generating report payload…</p>
-  if (!report) return <p className="text-xs text-red-400">Report unavailable</p>
+function MLForecastPanel({
+  forecast,
+  facility,
+}: {
+  forecast: NonNullable<Assessment['energy']['ml_forecast']>
+  facility: Assessment['facility']
+}) {
+  const model = forecast.model
+  const metrics = model?.heldout_metrics
+  const apiMetrics = model?.heldout_api_average_metrics
+  const apiBaselines = model?.heldout_api_average_baselines
+  const completeDiagnostic = model?.heldout_all_complete_average_diagnostic
+  const diagnosticModelMae = completeDiagnostic?.model?.mae_kwh_per_month
+  const diagnosticGlobalMae = completeDiagnostic?.baselines?.training_global_mean?.mae_kwh_per_month
+  const diagnosticCategoryMae = completeDiagnostic?.baselines?.training_category_mean?.mae_kwh_per_month
+  const dataset = model?.training_dataset
+  const facilityType = forecast.facility_type ?? facility?.facility_type
+  const areaValue = forecast.floor_area_value ?? facility?.area_value
+  const areaUnit = forecast.floor_area_unit ?? facility?.area_unit
+  const areaSqm = forecast.floor_area_sqm
 
   return (
-    <div className="space-y-4">
-      <div className="rounded-2xl border border-slate-800 bg-slate-900/50 p-6">
-        <h3 className="flex items-center gap-2 text-base font-semibold text-white">
-          <FileText className="h-4 w-4 text-teal-400" />
-          Machine-Readable JSON Audit Report
-        </h3>
-        <p className="mt-1 text-xs text-slate-400">
-          Format: {report.report_format} • Standardized for audit compliance and deterministic reproducibility.
-        </p>
-
-        <pre className="mt-4 max-h-[500px] overflow-auto rounded-xl border border-slate-800 bg-slate-950 p-4 font-mono text-xs text-teal-300">
-          {JSON.stringify(report, null, 2)}
-        </pre>
+    <section
+      data-testid="ml-energy-forecast"
+      className="rounded-2xl border border-violet-500/40 bg-violet-950/20 p-6 space-y-3"
+    >
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <h3 className="text-base font-semibold text-violet-100">ML Energy Forecast · Academic Prototype</h3>
+        <span className="rounded bg-violet-950 px-2 py-1 font-mono text-xs text-violet-200">
+          {forecast.available ? 'Trained model' : 'Unavailable'}
+        </span>
       </div>
-    </div>
+      <div className="grid gap-2 text-xs text-slate-300 sm:grid-cols-3">
+        <p>Facility category: <strong>{facilityType ?? 'Not recorded'}</strong></p>
+        <p>Building floor area: <strong>{areaValue != null && areaUnit ? `${areaValue.toLocaleString()} ${areaUnit === 'sqm' ? 'm²' : areaUnit === 'sqft' ? 'ft²' : areaUnit}` : 'Not recorded'}</strong></p>
+        {areaSqm != null && <p>Model input after conversion: <strong>{areaSqm.toLocaleString(undefined, { maximumFractionDigits: 2 })} m²</strong></p>}
+      </div>
+      {forecast.available && forecast.prediction_kwh_per_month != null ? (
+        <>
+          <p className="font-mono text-2xl font-bold text-violet-200">
+            {forecast.prediction_kwh_per_month.toLocaleString(undefined, { maximumFractionDigits: 1 })} {forecast.unit}
+          </p>
+          <p className="text-xs text-slate-300">{forecast.target_definition}</p>
+          <p className="text-xs text-slate-300">
+            {model?.model_name} v{model?.model_version} · trained {model?.trained_at} · {dataset?.dataset_name} ({dataset?.dataset_version})
+          </p>
+          {dataset?.dataset_license && (
+            <p className="break-words text-xs text-slate-400">
+              Dataset license: {dataset.dataset_license}{dataset.source_sha256 ? ` · source SHA-256 ${dataset.source_sha256}` : ''}
+            </p>
+          )}
+          {metrics && (
+            <p className="text-xs text-slate-300">
+              Held-out building-month rows (months clustered within buildings): MAE {metrics.mae_kwh_per_month?.toLocaleString(undefined, { maximumFractionDigits: 1 })} kWh/month ·
+              RMSE {metrics.rmse_kwh_per_month?.toLocaleString(undefined, { maximumFractionDigits: 1 })} kWh/month ·
+              R² {metrics.r2?.toFixed(3)}
+            </p>
+          )}
+          {apiMetrics && apiMetrics.independent_building_count != null && apiMetrics.heldout_building_count != null && apiMetrics.unavailable_outside_training_support_count != null && apiMetrics.unavailable_actual_incomplete_count != null && (
+            <p className="text-xs text-slate-300">
+              API-aligned average-month evaluation ({apiMetrics.independent_building_count} of {apiMetrics.heldout_building_count} held-out buildings with complete actuals and supported areas; {apiMetrics.unavailable_outside_training_support_count} out of area, {apiMetrics.unavailable_actual_incomplete_count} missing a complete actual year): MAE {apiMetrics.mae_kwh_per_month?.toLocaleString(undefined, { maximumFractionDigits: 1 })} kWh/month ·
+              RMSE {apiMetrics.rmse_kwh_per_month?.toLocaleString(undefined, { maximumFractionDigits: 1 })} kWh/month ·
+              R² {apiMetrics.r2?.toFixed(3)}
+            </p>
+          )}
+          {apiBaselines?.training_global_mean && apiBaselines.training_category_mean && (
+            <p className="text-xs text-slate-300">
+              Same held-out API-supported buildings: training global-mean baseline MAE {apiBaselines.training_global_mean.mae_kwh_per_month?.toLocaleString(undefined, { maximumFractionDigits: 1 })} kWh/month ·
+              category-mean baseline MAE {apiBaselines.training_category_mean.mae_kwh_per_month?.toLocaleString(undefined, { maximumFractionDigits: 1 })} kWh/month.
+            </p>
+          )}
+          {completeDiagnostic?.model && diagnosticModelMae != null && diagnosticGlobalMae != null && diagnosticCategoryMae != null && (
+            <p className="text-xs text-amber-200">
+              Diagnostic only: raw average-model comparison on {completeDiagnostic.complete_actual_building_count} held-out buildings with complete twelve-month actuals (includes out-of-range values that the API does not serve): model MAE {diagnosticModelMae.toLocaleString(undefined, { maximumFractionDigits: 1 })} kWh/month ·
+              training global-mean MAE {diagnosticGlobalMae.toLocaleString(undefined, { maximumFractionDigits: 1 })} ·
+              training category-mean MAE {diagnosticCategoryMae.toLocaleString(undefined, { maximumFractionDigits: 1 })}.
+            </p>
+          )}
+          {model?.feature_importance && (
+            <p className="text-xs text-slate-300">
+              Influential model inputs (global sensitivity, not causation): {Object.entries(model.feature_importance)
+                .sort((a, b) => b[1] - a[1])
+                .map(([name]) => name)
+                .join(', ')}.
+            </p>
+          )}
+        </>
+      ) : (
+        <p className="text-sm text-slate-300">{forecast.reason ?? 'A trained model could not produce a forecast for these inputs.'} The deterministic estimate below is a separate calculation and is not an ML prediction.</p>
+      )}
+      <p className="text-xs text-amber-300">
+        This machine-learning estimate is limited to the model’s supported training data and is not an India-validated or utility-approved demand estimate.
+      </p>
+      <p className="text-xs font-semibold text-amber-300">
+        Preliminary academic prototype; not validated for Indian industrial sites, site-specific utility demand, peak load, grid capacity, or feasibility.
+      </p>
+      {forecast.limitations?.length > 0 && (
+        <ul className="space-y-1 text-xs text-slate-400">
+          {forecast.limitations.map((limitation) => <li key={limitation}>• {limitation}</li>)}
+        </ul>
+      )}
+    </section>
   )
 }

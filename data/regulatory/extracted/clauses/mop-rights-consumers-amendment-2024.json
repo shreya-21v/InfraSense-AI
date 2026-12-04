@@ -1,0 +1,1037 @@
+{
+  "candidate_for_english_clause_search": false,
+  "document_id": "mop-rights-consumers-amendment-2024",
+  "excluded_from_active_clause_retrieval": true,
+  "language": "und",
+  "language_specific": false,
+  "retrieval_eligibility": {
+    "excluded_from_active_clause_retrieval": true,
+    "reasons": [
+      "The linked principal regulation is not among the acquired corpus documents."
+    ],
+    "state": "principal_missing"
+  },
+  "schema_version": "phase9.1.1-v1",
+  "source_pdf_sha256": "98b7ad109a12b59815ad974f290bd9b106f5faf3fb98b9eafe0068bc99a20314",
+  "units": [
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:unstructured_page_text:1-1:92848a7713966c26",
+      "clause_number": null,
+      "confidence": "low",
+      "content_sha256": "92848a7713966c265d1dd361b2630b54f168d12dcfbfd5255b836918a8dac058",
+      "extraction_status": "unstructured",
+      "heading": null,
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 1,
+      "page_start": 1,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "No confident legal structure marker was found for this text block."
+      ],
+      "source_page_numbers": [
+        1
+      ],
+      "text": "1212  GI/2024 (1) \nरजिस्ट्री सं. डी.एल.- 33004/99 REGD. No. D. L.-33004/99 \n \n \n \nxxxGIDHxxx \nxxxGIDExxx \nअसाधारण  \nEXTRAORDINARY \nभाग II—खण् ड 3—उप-खण् ड (i)  \nPART II—Section 3—Sub-section (i) \nप्राजधकार  से प्रकाजित  \nPUBLISHED BY AUTHORITY \n \nजिद्युत मंत्रालय  \nअजधसूचना  \nनई दिल्ली, 22 फरिरी , 2024 \nसा.का.जन. 125(अ).—क ें द्रीय सरकार , जिद्युत अजधजनयम , 2003 (2003 का 36) की धारा 176 की  \nउप धारा (1) , उपधा रा (2) क े  खंड (य) द्वारा प्रित्त िजियों का प्रयोग करते हुए , जिद्युत (उपभोिा अजधकार)  \nजनयम, 2020 का , और संिोधन करने क े  जलए जनम्नजलजखत जनयम बनाती है , अर्ाात् - \n",
+      "unit_type": "unstructured_page_text"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:1-1:b097a74f0182da9a",
+      "clause_number": "1",
+      "confidence": "medium",
+      "content_sha256": "b097a74f0182da9a1b458f3822afabe900c27d520b0bb1429ecfc0e8b8621e76",
+      "extraction_status": "identified",
+      "heading": "(1) इन जनयमों का संजिप्त नाम जिद्युत (उपभोिा अजधकार) संिोधन जनयम , 2024 है।",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 1,
+      "page_start": 1,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        1
+      ],
+      "text": "1. (1) इन जनयमों का संजिप्त नाम जिद्युत (उपभोिा अजधकार) संिोधन जनयम , 2024 है। \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:subclause:1-1:2b97dd95c026e57b",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "2b97dd95c026e57b9c836cd9ae820a327e0cff2b6851850795d42e9382ffd0e2",
+      "extraction_status": "identified",
+      "heading": "ये रािपत्र  में इनक े  प्रकािन की तारीख से प्रितत्त होंगे।",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 1,
+      "page_start": 1,
+      "parent_clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:1-1:b097a74f0182da9a",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        1
+      ],
+      "text": " (2) ये रािपत्र  में इनक े  प्रकािन की तारीख से प्रितत्त होंगे।  \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:1-1:98359d89613f9e41",
+      "clause_number": "2",
+      "confidence": "medium",
+      "content_sha256": "98359d89613f9e411959b94aca7a95cd171ebda84e89b63ae1764898c73d7c31",
+      "extraction_status": "identified",
+      "heading": "जिद्युत (उपभोिा अजधकार) जनयम , 2020 (जिसे इसमें इसक े  पश्चात मूल जनयम कहा गया है) ,क े  जनयम 2 क े,",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 1,
+      "page_start": 1,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        1
+      ],
+      "text": "2.  जिद्युत (उपभोिा अजधकार) जनयम , 2020 (जिसे इसमें इसक े  पश्चात मूल जनयम कहा गया है) ,क े  जनयम 2 क े, \nउपजनयम (1) में,- \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:ambiguous_item:1-1:a52bbb96b786f4e0",
+      "clause_number": "(i)",
+      "confidence": "low",
+      "content_sha256": "a52bbb96b786f4e0aaefa090b6dd8523333300448951e09e7cbb1edf8931582d",
+      "extraction_status": "ambiguous",
+      "heading": "खंड (ट) क े पश्चात, जनम्नजलजखत खंड अंत:स्ट्र्ाजपत दकया िाएगा , अर्ाात्: -",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 1,
+      "page_start": 1,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "Ambiguous Roman/alphabetic item; hierarchy intentionally not assigned."
+      ],
+      "source_page_numbers": [
+        1
+      ],
+      "text": " (i) खंड (ट) क े पश्चात, जनम्नजलजखत खंड अंत:स्ट्र्ाजपत दकया िाएगा , अर्ाात्: - \n'(टक) \"स्ट्िामी\" से िह व्यजि अजभप्रेत है जिसक े  पास संपजत्त पर पूणा अजधकार है और पि स्ट्िामी क े  अंतगात जिजधक \nिाररस आता है ; \n",
+      "unit_type": "ambiguous_item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:ambiguous_item:1-2:96188d7a3d0d98d7",
+      "clause_number": "(ii)",
+      "confidence": "low",
+      "content_sha256": "96188d7a3d0d98d75bd10daf21cda8642fc599d70303ef6d1c7261ecaed57656",
+      "extraction_status": "ambiguous",
+      "heading": "खंड (डख) क े  पश्चात,जनम्नजलजखत खंड अंत:स्ट्र्ाजपत दकया िाएगा , अर्ाात्: -",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 2,
+      "page_start": 1,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "Ambiguous Roman/alphabetic item; hierarchy intentionally not assigned."
+      ],
+      "source_page_numbers": [
+        1,
+        2
+      ],
+      "text": "      (ii) खंड (डख) क े  पश्चात,जनम्नजलजखत खंड अंत:स्ट्र्ाजपत दकया िाएगा , अर्ाात्: - \nसं.   114] नई दिल्ली, बतहस्ट् पजत िार , फरिरी  22, 2024/फाल् गुन 3, 1945  \nNo. 114] NEW DELHI, THURSDAY, FEBRUARY 22, 2024/PHALGUNA 3, 1945  \nसी.जी.-डी.एल.-अ.-22022024-252303\nCG-DL-E-22022024-252303\nसी.जी.-डी.एल.-अ.-22022024-252303\nCG-DL-E-22022024-2523032  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART II—SEC. 3(i)] \n \n\"(डग) 'रेजिडेंट िेलफ े यर एसोजसएिन' (जिसे इसमें इसक े  पश्चात एसोजसएिन कहा गया  है) से सहकारी समूह \nआिासीय सोसायटी , बहुमंजिला इमारत , आिासीय कॉलोनी या राज्य सरकार क े सार् रजिस्ट्रीक त त समान जनकाय \nमें आने िाले सभी संपजत्त क े  स्ट्िाजमयों का एक एसोजसएिन, अजभप्रेत है।\"  \n",
+      "unit_type": "ambiguous_item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:2-2:22b6d494c080fa88",
+      "clause_number": "3",
+      "confidence": "medium",
+      "content_sha256": "22b6d494c080fa88a5b90eadd7a0a4f8886c41aa9f73dc00dc23aae4b069fecf",
+      "extraction_status": "identified",
+      "heading": "मूल जनयम क े, जनयम 4 में,-",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 2,
+      "page_start": 2,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        2
+      ],
+      "text": "3.   मूल जनयम क े, जनयम 4 में,- \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:ambiguous_item:2-2:272e060350351da5",
+      "clause_number": "(i)",
+      "confidence": "low",
+      "content_sha256": "272e060350351da5b1085532fa732ba1ac99054fc7c0d6b197bd23c1bb9326f6",
+      "extraction_status": "ambiguous",
+      "heading": "उप-जनयम (11) क े  स्ट्र्ान पर जनम्नजलजखत उप-जनयम रखा िाएगा , अर्ाात्: -",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 2,
+      "page_start": 2,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "Ambiguous Roman/alphabetic item; hierarchy intentionally not assigned."
+      ],
+      "source_page_numbers": [
+        2
+      ],
+      "text": "(i) उप-जनयम (11) क े  स्ट्र्ान पर जनम्नजलजखत उप-जनयम रखा िाएगा , अर्ाात्: -  \n \"(11) सभी प्रकार से पूणा आिेिन को िमा करने क े  पश्चात , जितरण अनुज्ञजप्तधारी द्वारा नए कनेक्िन उपलब्ध \nकराने या मौिूिा कनेक्िन में संिोधन की अजधकतम अिजध आयोग द्वारा जिजनर्िाष्ट की िाएगी िो मेरोपोजलटन \nिेत्रों में तीन दिन , अन्य नगरपाजलका िेत्रों में सात दिन और ग्रामीण िेत्रों में पन्द्रह दिन से अजधक नहीं होगी:  \n परंतु यह दक पहाडी इलाकों िाले राज्यों और संघ राज्य िेत्रों क े  ग्रामीण िेत्रों क े  जलए , सभी प्रकार से पूणा आिेिन \nप्रस्ट्तुत करने क े  पश्चात्, नए कनेक्िन याजिद्यमान कने क्िन क े  संिोधन क े  जलए अजधकतम समय अिजध तीस दिन \nसे अजधक नहीं होगी: \n परंतु यह और दक िहां ऐसी आपूर्ता क े  जलए जितरण मेन क े  जिस्ट्तार , या नए उप -स्ट्टेिनों को िुरू करने की \nआिश्यकता हो , जितरण अनुज्ञजप्तधारी ऐसे जिस्ट्तार या िुरुआत क े  तुरंत पश्चात् नब्बे दिनों की अिजध क े  भीतर \nऐसे पररसरों में जिद्युत की आपूर्ता करेगा।  \n स्ट्पष्टीकरण: इस जनयम क े  प्रयोिनों क े  जलए, 'पहाडी इलाक े  िाले राज्य और संघ राज्य िेत्रों ' से अरुणाचल प्रिेि, \nजहमाचल प्रिेि, मजणपुर , मेघालय , जमिोरम, नागालैंड , जसदिम, जत्रपुरा , उत्तराखंड , िम्मू-कश्मीर संघ राज्य िेत्र \nऔर लद्दाख संघ राज्य िेत्र ’अजभप्रेत है। '' \n",
+      "unit_type": "ambiguous_item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:ambiguous_item:2-2:4fc168c31bfe9560",
+      "clause_number": "(ii)",
+      "confidence": "low",
+      "content_sha256": "4fc168c31bfe9560e45d7287ed66832064ad3917f8c0a036c15d9f176db69d27",
+      "extraction_status": "ambiguous",
+      "heading": "उप-जनयम 13 क े  पश्चाजिम्नजलजखत उप-जनयम अंत:स्ट्र्ाजपत दकए िाएंगे , अर्ाात्: -",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 2,
+      "page_start": 2,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "Ambiguous Roman/alphabetic item; hierarchy intentionally not assigned."
+      ],
+      "source_page_numbers": [
+        2
+      ],
+      "text": "   (ii) उप-जनयम 13 क े  पश्चाजिम्नजलजखत उप-जनयम अंत:स्ट्र्ाजपत दकए िाएंगे , अर्ाात्: - \n“(14) एसोजसएिन क े  अधीन आने िाले िेत्र क े  भीतर: \n(क) जितरण अनुज्ञजप्तधारी ऐसे एसोजसएिन में अजधकांि घर या फ्लैट क े  स्ट्िाजमयों की पसंि क े  आधार पर या तो \nएसोजसएिन क े  जलए एकल बबंिु कनेक्िन या प्रत्येक स्ट्िामी क े  जलए अलग कनेक्िन िेगा तर्ा जिकल्प का \nअजभजनश्चय जितरण अनुज्ञजप्तधारी द्वारा आयोजित दकए िाने िाले पारििी मतिान क े  माध्यम से दकया िाएगा ; \nपरंतु यह दक यदि पचास प्रजतित से अजध क स्ट्िामीव्यजिगत कनेक्िन पसंि करते हैं तो प्रत्येक स्ट्िामी को \nव्यजिगत कनेक्िन दिया िाएगा।  \n(ख) मीटररंग , जबबलंग और संग्रहण जनम्न क े जलए पतर्क रूप से की िाएगी :- \n",
+      "unit_type": "ambiguous_item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:ambiguous_item:2-2:884ffcb58d546964",
+      "clause_number": "(i)",
+      "confidence": "low",
+      "content_sha256": "884ffcb58d5469642f7310b33023761f79845d8881ad118e1ad168215de27e17",
+      "extraction_status": "ambiguous",
+      "heading": "जितरण अनुज्ञजप्तधारी से प्राप्त व्यजिगत जिद्युत की खपत ,",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 2,
+      "page_start": 2,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "Ambiguous Roman/alphabetic item; hierarchy intentionally not assigned."
+      ],
+      "source_page_numbers": [
+        2
+      ],
+      "text": "(i) जितरण अनुज्ञजप्तधारी से प्राप्त व्यजिगत जिद्युत की खपत , \n",
+      "unit_type": "ambiguous_item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:ambiguous_item:2-2:d30f994bff110250",
+      "clause_number": "(ii)",
+      "confidence": "low",
+      "content_sha256": "d30f994bff1102509e52692ea2c757a77c37b3d74927ac3a15c06443c66ecf4f",
+      "extraction_status": "ambiguous",
+      "heading": "एसोजसएिन द्वारा आपूर्ता की गई बैकअप जिद्युत की व्यजिगत खपत ; और",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 2,
+      "page_start": 2,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "Ambiguous Roman/alphabetic item; hierarchy intentionally not assigned."
+      ],
+      "source_page_numbers": [
+        2
+      ],
+      "text": "(ii) एसोजसएिन द्वारा आपूर्ता की गई बैकअप जिद्युत की व्यजिगत खपत ; और  \n(iii) ऐसे एसोजसएिन क े  सामान्य िेत्र क े  जलए जिद्युत की खपत िो जितरण अनुज्ञजप्तधारी से प्राप्त होती है।  \n(ग) एकल बबंिु कनेक्िन की ििा में मीटररंग ,जबबलंग और संग्रहण क े  जलए एसोजसएिन  उत्तरिायी होगा तर्ा \nव्यजिगत कनेक्िनों क े  जलए, ये उत्तरिाजयत्ि जितरण अनुज्ञजप्तधारी को जनजहत होंगे।  \n(घ) एकल बबंिु कनेक्िन की ििा में: \n",
+      "unit_type": "ambiguous_item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:ambiguous_item:2-3:cf70151d16907f4d",
+      "clause_number": "(i)",
+      "confidence": "low",
+      "content_sha256": "cf70151d16907f4dfe554e18f74cc603a915d059c0772b0ab66a90f17a034218",
+      "extraction_status": "ambiguous",
+      "heading": "व्यजिगत जिद्युत की खपत क े जलए एसोजसएिन द्वारा प्री -पेमेंट मीटर क े माध्यम से काटे गए प्रभार या",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 3,
+      "page_start": 2,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "Ambiguous Roman/alphabetic item; hierarchy intentionally not assigned."
+      ],
+      "source_page_numbers": [
+        2,
+        3
+      ],
+      "text": "(i) व्यजिगत जिद्युत की खपत क े जलए एसोजसएिन द्वारा प्री -पेमेंट मीटर क े माध्यम से काटे गए प्रभार या \nबनाए गए जबल , जबना लाभ -हाजन क े  आधार पर होंगे।  [भाग II—खण् ड 3(i)] भारत का रािपत्र : असाधारण  3 \n \n",
+      "unit_type": "ambiguous_item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:ambiguous_item:3-3:77fe36d135306607",
+      "clause_number": "(ii)",
+      "confidence": "low",
+      "content_sha256": "77fe36d135306607ccb8559e82ffe6a81586f5624ee4cdeb8b464f140d6416d8",
+      "extraction_status": "ambiguous",
+      "heading": "एसोजसएिन को एकल बबंिु कनेक्िन िेने क े  जलए जितरण अनुज्ञजप्तधारी का टैररफ , लो टेंिन घरेलू प्रिगा",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 3,
+      "page_start": 3,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "Ambiguous Roman/alphabetic item; hierarchy intentionally not assigned."
+      ],
+      "source_page_numbers": [
+        3
+      ],
+      "text": "(ii) एसोजसएिन को एकल बबंिु कनेक्िन िेने क े  जलए जितरण अनुज्ञजप्तधारी का टैररफ , लो टेंिन घरेलू प्रिगा \nहेतु औसत जबबलंग िर से अजधक नहीं होगा।  \n(iii) जितरण अनुज्ञजप्तधारी द्वारा आपूर्ता की गई जिद्युत क े  जलए एसोजसएिन द्वारा की गई क ु ल जबबलंग \nजितरण अनुज्ञजप्तधारी को संित्त क ु ल टैररफ से अजधक नहीं होगी । \n",
+      "unit_type": "ambiguous_item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:ambiguous_item:3-3:32bd75670ef801e1",
+      "clause_number": "(iv)",
+      "confidence": "low",
+      "content_sha256": "32bd75670ef801e13c66cd70920d9ae7d6681ad51c32456f1811f06f4ef90431",
+      "extraction_status": "ambiguous",
+      "heading": "व्यजिगत उपभोिा क े पररसर तक जिद्युत उपलब्ध कराने क े  जलए उपगत उप -जितरण नेटिक ा लागत हेतु",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 3,
+      "page_start": 3,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "Ambiguous Roman/alphabetic item; hierarchy intentionally not assigned."
+      ],
+      "source_page_numbers": [
+        3
+      ],
+      "text": "(iv) व्यजिगत उपभोिा क े पररसर तक जिद्युत उपलब्ध कराने क े  जलए उपगत उप -जितरण नेटिक ा लागत हेतु  \nसमुजचत आयोग द्वारा जिजहत अजतररि रकम प्रभाररत की िा सकती है।  \n",
+      "unit_type": "ambiguous_item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:subclause:3-3:66268f8da308ca8f",
+      "clause_number": "(15)",
+      "confidence": "medium",
+      "content_sha256": "66268f8da308ca8ff0fef9fa0cbbcee0b146d836118504996c2c187b09a7a6c4",
+      "extraction_status": "identified",
+      "heading": "दकसी एसोजसएिन या दकसी एसोजसएिन में फ्लैट या घर क े  स्ट्िामी या दकसी अन्य उपभोिा क े  अनुरोध पर ,",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 3,
+      "page_start": 3,
+      "parent_clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:2-2:22b6d494c080fa88",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        3
+      ],
+      "text": "(15) दकसी एसोजसएिन या दकसी एसोजसएिन में फ्लैट या घर क े  स्ट्िामी या दकसी अन्य उपभोिा क े  अनुरोध पर , \nजित रण अनुज्ञजप्तधारी इलेजक्रक िाहन चार्ििंग प्रणाली क े जलए जिद्युत की आपूर्ता हेतु एक अलग कनेक्िन प्रिान \nकरेगा ; \nस्ट्पष्टीकरण.- इस उप-जनयम क े प्रयोिनों क े  जलए, यह स्ट्पष्ट दकया िाता है दक इस कनेक्िन को प्रिान करने की समय-सीमा \nजनयम 4 क े  उप-जनयम 11 क े अनुसरण में होगी। \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:3-3:c42624d04dd1296e",
+      "clause_number": "4",
+      "confidence": "medium",
+      "content_sha256": "c42624d04dd1296ed34439572161b257fb5a20472b719fa3914498f0aeef3ebf",
+      "extraction_status": "identified",
+      "heading": "मूल जनयमों क े, जनयम 5 में उप-जनयम (7) क े  स्ट्र्ान पर जनम्नजलजखत उप-जनयम रखा िाएगा , अर्ाात्: -",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 3,
+      "page_start": 3,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        3
+      ],
+      "text": "4.  मूल जनयमों क े, जनयम 5 में उप-जनयम (7) क े  स्ट्र्ान पर जनम्नजलजखत उप-जनयम रखा िाएगा , अर्ाात्: - \n“(7) जितरण अनुज्ञजप्तधारी द्वारा मीटरों का परीिण , उपभोिा से उसकी मीटर रीबडंग जिद्युत की खपत क े अनुरूप \nनहीं होने, मीटर क े  रुकने, सील क े  िजतग्रस्ट्त होने, मीटर क े  िलने या िजतग्रस्ट्त होने और ऐसी दकसी घटनाओं क े \nबारे में जिकायत प्राप्त होने क े  तीस दिनों क े  भीतर दकया िाएगा:  \n  परंतु यह दक दकसी उपभोिा द्वारा मीटर रीबडंग उसकी जिद्युत की खपत क े  अनुरूप नहीं होने क े  संबंध में जिकायत \nकी ििा में , जितरण अनुज्ञजप्तधारी जि कायत प्राप्त होने की तारीख से पांच दिनों क े  भीतर , खपत को सत्याजपत \nकरने क े जलए, तीन महीने की न्यूनतम अिजध हेतु एक अजतररि मीटर संस्ट्र्ाजपत करेगा।\"  \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:3-3:5c878dafc3afca5b",
+      "clause_number": "5",
+      "confidence": "medium",
+      "content_sha256": "5c878dafc3afca5b8b185dd8277ecf400298aedd2b61f1fcd59e3799d71a1aee",
+      "extraction_status": "identified",
+      "heading": "मूल जनयमों क े,जनयम 11 में,-",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 3,
+      "page_start": 3,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        3
+      ],
+      "text": "5.   मूल जनयमों क े,जनयम 11 में,- \n        (।) उप-जनयम (7) क े  स्ट्र्ान पर जनम्नजलजखत उप-जनयम रखा िाएगा , अर्ाात्: - \n“(7)रूफटॉप सोलर फोटो िोजल्टक प्रणाली की संस्ट्र्ापना क े  जलए, तकनीकी व्यिहायाता का अध्ययन पंद्रह दिन की \nअिजध क े भीतर पूरा दकया िाएगा और अध्ययन का पररणाम आिेिक को सूजचत दकया िाएगा , ऐसा न हो सकने \nपर यह माना िाएगा दक प्रस्ट्ताि तकनीकी रूप से व्यिहाया है।  \n(7 क)10 दकलोिाट िमता तक की रूफटॉप सोलर फोटो िोजल्टकप्रणाजलयों क े जलए सभी प्रकार से पूणा आिेिनों \nको तकनीकी व्यिहायाता अध्ययन की आिश्यकता क े  जबना स्ट्िीकार दकया गया माना िाएगा और उपभोिा क े \nस्ट्िीक त त भार में कोई भी आनुपाजतक ितजि , िो भी आिश्यक हो, जितरण अनुज्ञजप्तधारी  द्वारा की िाएगी।\" ; \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:ambiguous_item:3-3:88bf3c87d86e3aa0",
+      "clause_number": "(ii)",
+      "confidence": "low",
+      "content_sha256": "88bf3c87d86e3aa0115ddd608a9805b4c45fe9b3deb803fa0a0a22377a89de44",
+      "extraction_status": "ambiguous",
+      "heading": "उप-जनयम (8) क े स्ट्र्ान पर जनम्नजलजखत उप-जनयम प्रजतस्ट्र्ाजपत दकया िाएगा ,अर्ाात्: -",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 3,
+      "page_start": 3,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "Ambiguous Roman/alphabetic item; hierarchy intentionally not assigned."
+      ],
+      "source_page_numbers": [
+        3
+      ],
+      "text": "(ii) उप-जनयम (8) क े स्ट्र्ान पर जनम्नजलजखत उप-जनयम प्रजतस्ट्र्ाजपत दकया िाएगा ,अर्ाात्: - \n",
+      "unit_type": "ambiguous_item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:subclause:3-4:4bdb1be54522e0c5",
+      "clause_number": "(8)",
+      "confidence": "medium",
+      "content_sha256": "4bdb1be54522e0c5ea646405ce912dcdec46a6a9a76a57cb6179dc690eda411e",
+      "extraction_status": "identified",
+      "heading": "उप-जनयम (7क) क े अध्यधीन, व्यिहायाता संबंधी अध्ययन या आिेिन की माजनत स्ट्िीक त जत से लेकर संस्ट्र्ापना",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 4,
+      "page_start": 3,
+      "parent_clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:3-3:5c878dafc3afca5b",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        3,
+        4
+      ],
+      "text": " (8) उप-जनयम (7क) क े अध्यधीन, व्यिहायाता संबंधी अध्ययन या आिेिन की माजनत स्ट्िीक त जत से लेकर संस्ट्र्ापना \nक े  पूरा होने तक की समय अिजध क े  िौरान ,यदिसोलर फोटो िोजल्टक प्रणाली की आिश्यक िमता की संस्ट्र्ापना \nक े  जलए जितरण अिसंरचना क े  उन्नयन , िैसे, सेिा लाइन , जितरण रांसफामार िमता और इस प्रकार की \nअिसंरचना में यदि ितजि की कोई आिश्यकता हैतो ,यर्ाजस्ट्र्जत , इसे जितरण अनुज्ञजप्तधारी या उपभोिा द्वारा \nदकया िाएगा:  \nपरंतु यह दक 5 दकलोिाट की िमता तक या राज्य आयोग द्वारा जिजहत उच्चतर िमता तक रूफटॉप \nसोलर फोटो िोजल्टक प्रणाजलयों की संस्ट्र्ापना को सुकर बनाने क े  जलए आिश्यकतानुसार , जितरण रांसफामार \nसजहत , जितरण अिसंरचना को सुितढ़ करने की लागत ,जितरण अनुज्ञजप्तधारी की रािस्ट्ि आिश्यकता  में िाजमल \nकी िाएगी।  4  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART II—SEC. 3(i)] \n \n(iii) उप-जनयम (9) क े  स्ट्र्ान पर जनम्नजलजखत उप-जनयम रखा िाएगा ,अर्ाात्: - \n“(9) सोलर फोटो िोजल्टक प्रणाली की संस्ट्र्ापना क े पश्चात , उपभोिा ऐसे जितरण अनुज्ञजप्तधारी को संस्ट्र्ापना \nप्रमाण पत्र िमा करेगा और ऐसा जितरण अनुज्ञजप्तधारीसंस्ट्र्ापना प्रमा णपत्र िमा होने की तारीख से पंद्रह दिनों क े \nभीतर कनेक्िन करार पर हस्ट्तािर , मीटर की संस्ट्र्ापना और रूफटॉप सोलर फोटो िोजल्टक प्रणाली की सफल \nिुरुआत को पूरा करेगा।  \n(9क) कनेक्िन करार और संस्ट्र्ापना प्रमाण  पत्र क े  प्रारूपों को जितरण अनुज्ञजप्तधारी क े िेब -पोटाल पर रखा  \nिाएगा।  \n[फा . सं. 23/05/2020-आरएंडआर ] \nश्रीकांत नागुलापल्ली , अपर सजचि \nरटप्पणी : मूल जनयम भारत क े  रािपत्र , असाधारण , भाग II, खंड 3, उप-खंड ( i) में संख्याक  सा.का.जन. 818(अ) ,  \nतारीख  31 दिसंबर , 2020 द्वारा प्रकाजित दकए गए र्े तर्ा संख्याक सा.का.जन.  437 (अ), तारीख 14 िून, \n2023 द्वारा अंजतम बार संिोजधत दकए गए र्े।  \n \nMINISTRY OF POWER \nNOTIFICATION \nNew Delhi,  the 22nd February, 2024 \nG.S.R. 125(E)..—In exercise of the powers conferred by sub -section (1), clause (z) of sub -section (2) of \nsection 176 of the Electricity Act,  2003 (36 of 2003), the Central Government hereby makes the following rules, \nfurther to amend the Electricity (Rights of Consumers) Rules, 2020, namely:- \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:4-4:d52d6ee20a29108c",
+      "clause_number": "1",
+      "confidence": "medium",
+      "content_sha256": "d52d6ee20a29108ce7c3555d2f2c0cf7bb4e1404e39c9d2e84a7c58512828b31",
+      "extraction_status": "identified",
+      "heading": "(1) These rules may be called the Electricity (Rights of Consumers) Amendment Rules, 2024.",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 4,
+      "page_start": 4,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        4
+      ],
+      "text": "1. (1) These rules may be called the Electricity (Rights of Consumers) Amendment Rules, 2024. \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:subclause:4-4:1c6ac96d60f711e5",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "1c6ac96d60f711e5ab4a5ebc3c6f18705ab6db63d73c789457b266df72f0f1bc",
+      "extraction_status": "identified",
+      "heading": "They shall come into force on the date of their publication in the Official Gazette.",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 4,
+      "page_start": 4,
+      "parent_clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:4-4:d52d6ee20a29108c",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        4
+      ],
+      "text": "(2) They shall come into force on the date of their publication in the Official Gazette.  \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:4-4:6a02955f7440b4f1",
+      "clause_number": "2",
+      "confidence": "medium",
+      "content_sha256": "6a02955f7440b4f1e91f163b4f4387cf9a66b51b1a4053596644d44440923c23",
+      "extraction_status": "identified",
+      "heading": "In the Electricity (Rights of Consumers) rules, 2020 (here  in after referred to as the principal rules), in rule 2, in",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 4,
+      "page_start": 4,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        4
+      ],
+      "text": "2. In the Electricity (Rights of Consumers) rules, 2020 (here  in after referred to as the principal rules), in rule 2, in \nsub-rule (1),- \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:ambiguous_item:4-4:2ea385fcb003576c",
+      "clause_number": "(i)",
+      "confidence": "low",
+      "content_sha256": "2ea385fcb003576c18b0638ca79fb2e1ee6655e209fa202ccb09ebf4689d6f6e",
+      "extraction_status": "ambiguous",
+      "heading": "after clause (k), the following clause shall be inserted, namely:-",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 4,
+      "page_start": 4,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "Ambiguous Roman/alphabetic item; hierarchy intentionally not assigned."
+      ],
+      "source_page_numbers": [
+        4
+      ],
+      "text": "(i) after clause (k), the following clause shall be inserted, namely:- \n'(ka) \"owner\" means the person who is having absolute right over the property and the expression owner includes the \nlegal heirs'; \n",
+      "unit_type": "ambiguous_item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:ambiguous_item:4-4:c4f2e5eeb9bdbf79",
+      "clause_number": "(ii)",
+      "confidence": "low",
+      "content_sha256": "c4f2e5eeb9bdbf79bd1b49319554aada816b0f1202062405e8fc277528df5a56",
+      "extraction_status": "ambiguous",
+      "heading": "after clause (mb), the following clause shall be inserted, namely:-",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 4,
+      "page_start": 4,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "Ambiguous Roman/alphabetic item; hierarchy intentionally not assigned."
+      ],
+      "source_page_numbers": [
+        4
+      ],
+      "text": " (ii) after clause (mb), the following clause shall be inserted, namely:- \n“(mc) 'Resident Welfare Association' (here in after referred to as the Association) means an  association comprising all \nthe property owners within a Co -operative Group Housing Society, Multi storied Building,Residential Colony, or a \nsimilar body registered with the State Government.” \n",
+      "unit_type": "ambiguous_item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:4-4:b12712d39377f560",
+      "clause_number": "3",
+      "confidence": "medium",
+      "content_sha256": "b12712d39377f56024814c0f6f3fc5af9039ec95b0e61d14de227134f1a76960",
+      "extraction_status": "identified",
+      "heading": "In the principal rules, in rule 4,-",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 4,
+      "page_start": 4,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        4
+      ],
+      "text": "3. In the principal rules, in rule 4,- \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:ambiguous_item:4-4:e76a5f2824ee04e1",
+      "clause_number": "(i)",
+      "confidence": "low",
+      "content_sha256": "e76a5f2824ee04e1be4c852807fe3e021124726a813caefc1ecacd2c6d81e7e4",
+      "extraction_status": "ambiguous",
+      "heading": "for sub-rule (11), the following sub-rule shall be substituted, namely:-",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 4,
+      "page_start": 4,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "Ambiguous Roman/alphabetic item; hierarchy intentionally not assigned."
+      ],
+      "source_page_numbers": [
+        4
+      ],
+      "text": "(i) for sub-rule (11), the following sub-rule shall be substituted, namely:- \n “(11)The Commission shall specify the maximum time period, after submission of application  complete \nin all respects, not exceeding three  days in metropolitan areas, seven days in other municipal areas and fifte en days in \nrural areas, within which the distribution licensee shall provide new connection or modify an existing connection:  \n",
+      "unit_type": "ambiguous_item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:proviso:4-4:749062a17aa34c6e",
+      "clause_number": "Provided that",
+      "confidence": "high",
+      "content_sha256": "749062a17aa34c6efd6448a47624319669cd67907e58b8bdd77e05861e1cce62",
+      "extraction_status": "identified",
+      "heading": "for rural areas of States and Union Territories having hilly terrain, the maximum time",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 4,
+      "page_start": 4,
+      "parent_clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:4-4:b12712d39377f560",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        4
+      ],
+      "text": " Provided that for rural areas of States and Union Territories having hilly terrain, the maximum time \nperiod for new connection or  modification of an existing connection, after submission of application,  complete in all \nrespects, shall not exceed thirty days: \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:proviso:4-5:7bbe28a1db69fbca",
+      "clause_number": "Provided further that",
+      "confidence": "high",
+      "content_sha256": "7bbe28a1db69fbcad34497608b0860b1770d635859d48527805b69559112b9b1",
+      "extraction_status": "identified",
+      "heading": "where such supply requires extension of distribution mains, or commissioning of new sub -",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 4,
+      "parent_clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:4-4:b12712d39377f560",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        4,
+        5
+      ],
+      "text": "Provided further that where such supply requires extension of distribution mains, or commissioning of new sub -\nstations, the di stribution licensee shall supply the electricity to such premises immediately after such extension or \ncommissioning within a period not exceeding ninety days. \n [भाग II—खण् ड 3(i)] भारत का रािपत्र : असाधारण  5 \n \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:explanation:5-5:c297db8a91747864",
+      "clause_number": "Explanation",
+      "confidence": "high",
+      "content_sha256": "c297db8a917478643fd05eb1719b7eb9d284b83955e13cb23ecfa13a0ef277c2",
+      "extraction_status": "identified",
+      "heading": "For the purposes of this rule, the term ‘ States and Union Territories having hilly terrain’ means the",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:4-4:b12712d39377f560",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "Explanation: For the purposes of this rule, the term ‘ States and Union Territories having hilly terrain’ means the \nStates of Arunachal Pradesh, Himachal Pradesh, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, \nTripura,Uttarakhand,Union Territory of Jammu & Kashmir and Union Territory of Ladakh.”  \n",
+      "unit_type": "explanation"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:ambiguous_item:5-5:0ae4520bf011329d",
+      "clause_number": "(ii)",
+      "confidence": "low",
+      "content_sha256": "0ae4520bf011329d71bbc3a367008ae404f1761303a01a0f235be4aaf0fe2548",
+      "extraction_status": "ambiguous",
+      "heading": "after sub-rule 13, the following sub-rules shall be inserted, namely:-",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "Ambiguous Roman/alphabetic item; hierarchy intentionally not assigned."
+      ],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "(ii) after sub-rule 13, the following sub-rules shall be inserted, namely:- \n“(14) Within the area covered under an Association: \n",
+      "unit_type": "ambiguous_item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:item:5-5:3b8cfd0aba93d868",
+      "clause_number": "(a)",
+      "confidence": "medium",
+      "content_sha256": "3b8cfd0aba93d868c284ceaf5c778ea4bb9e732b704a75fa27c4caf0e135a508",
+      "extraction_status": "identified",
+      "heading": "The distribution licensee shall provide either a single point connection for the Association or individual",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:4-4:b12712d39377f560",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "(a) The distribution licensee shall provide either a single point connection for the Association or individual \nconnections for each and every owner, on the basis of choice of the majori ty of the houseor flat owners in such \nAssociation and the choice shall be ascertained by means of a transparent ballot to be held by the distribution \nlicensee; \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:proviso:5-5:5edd440091ab260b",
+      "clause_number": "Provided that",
+      "confidence": "high",
+      "content_sha256": "5edd440091ab260b44c0d36561f8aadfa6d6de0734b387e938ba3e1da26f8ba6",
+      "extraction_status": "identified",
+      "heading": "if more than fifty percent of the owners prefer individual connection then individ ual connection shall be",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": "mop-rights-consumers-amendment-2024:item:5-5:3b8cfd0aba93d868",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "Provided that if more than fifty percent of the owners prefer individual connection then individ ual connection shall be \ngiven to each owner. \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:item:5-5:b6877dbfbca71c9e",
+      "clause_number": "(b)",
+      "confidence": "medium",
+      "content_sha256": "b6877dbfbca71c9e43ed2908fc5b0f5313051e98785fd3e4a898f80a5a1f7012",
+      "extraction_status": "identified",
+      "heading": "the metering, billing, and collection shall be done separately for",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:4-4:b12712d39377f560",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "(b) the metering, billing, and collection shall be done separately for \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:subitem:5-5:beaa841911863368",
+      "clause_number": "(i)",
+      "confidence": "medium",
+      "content_sha256": "beaa841911863368b498558ba8a91c95866303d0b9b413b971c5ee87b1c0e033",
+      "extraction_status": "identified",
+      "heading": "individual electricity consumption sourced from the distribution licensee;",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": "mop-rights-consumers-amendment-2024:item:5-5:b6877dbfbca71c9e",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "(i) individual electricity consumption sourced from the distribution licensee; \n",
+      "unit_type": "subitem"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:subitem:5-5:6f2146fc442c5fcd",
+      "clause_number": "(ii)",
+      "confidence": "medium",
+      "content_sha256": "6f2146fc442c5fcdc2846ad153cc8d26252f407df2b8b1648770f369fc2ba5dc",
+      "extraction_status": "identified",
+      "heading": "individual consumption of back up power supplied by the Association; and",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": "mop-rights-consumers-amendment-2024:item:5-5:b6877dbfbca71c9e",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "(ii) individual consumption of back up power supplied by the Association; and  \n(iii) electricity consumption for common area of such Association sourced from the distribution licensee.  \n",
+      "unit_type": "subitem"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:item:5-5:a79d500b13faf6d4",
+      "clause_number": "(c)",
+      "confidence": "medium",
+      "content_sha256": "a79d500b13faf6d4377e265e58a589ce483a54f1d7d9426b26ab6801b895c9a8",
+      "extraction_status": "identified",
+      "heading": "In the case of a single point connection, the  Association shall be responsible for metering, billing, and collection",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:4-4:b12712d39377f560",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "(c) In the case of a single point connection, the  Association shall be responsible for metering, billing, and collection \nand for individual connections, these responsibilities shall vest with the distribution licensee.  \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:item:5-5:915b6bd83a9f591c",
+      "clause_number": "(d)",
+      "confidence": "medium",
+      "content_sha256": "915b6bd83a9f591c1cbed4630d02ba807fa51093a77fbb6c03353fea97d004ac",
+      "extraction_status": "identified",
+      "heading": "In the case of a single point connection:",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:4-4:b12712d39377f560",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "(d) In the case of a single point connection: \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:subitem:5-5:7097b0246b33e332",
+      "clause_number": "(i)",
+      "confidence": "medium",
+      "content_sha256": "7097b0246b33e332e1997d822add251902814d194227105356a6d4e7caa9b6cb",
+      "extraction_status": "identified",
+      "heading": "the charges deducted through pre -payment meters or bills raised by theAssociation for individual electricity",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": "mop-rights-consumers-amendment-2024:item:5-5:915b6bd83a9f591c",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "(i) the charges deducted through pre -payment meters or bills raised by theAssociation for individual electricity \nconsumption shall be on no-profit-no-loss basis. \n",
+      "unit_type": "subitem"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:subitem:5-5:f393f8929796626a",
+      "clause_number": "(ii)",
+      "confidence": "medium",
+      "content_sha256": "f393f8929796626a1bb584b67874478f1e0c51c6ab4b00e25c7c5b601c0aa5ed",
+      "extraction_status": "identified",
+      "heading": "the distribution licensee’s tariff for single point connection to Associations shall not exceed the average billing",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": "mop-rights-consumers-amendment-2024:item:5-5:915b6bd83a9f591c",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "(ii) the distribution licensee’s tariff for single point connection to Associations shall not exceed the average billing \nrate for low tension domestic category. \n(iii) the total billing done by  Association for the elec tricity supplied by the distribution licensee shall not exceed the \noverall tariff paid to the distribution licensee. \n",
+      "unit_type": "subitem"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:subitem:5-5:f683bf649c2e7d1e",
+      "clause_number": "(iv)",
+      "confidence": "medium",
+      "content_sha256": "f683bf649c2e7d1e541934d873c672f0f3fbf35a9afb4ce9170375b5682b160c",
+      "extraction_status": "identified",
+      "heading": "an additional amount as prescribed by the Appropriate Commission may be charged towards the sub -distribution",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": "mop-rights-consumers-amendment-2024:item:5-5:915b6bd83a9f591c",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "(iv) an additional amount as prescribed by the Appropriate Commission may be charged towards the sub -distribution \nnetwork cost incurred for providing electricity up to the premises of the individual consumer.” \n",
+      "unit_type": "subitem"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:subclause:5-5:047585dcbf39a12d",
+      "clause_number": "(15)",
+      "confidence": "medium",
+      "content_sha256": "047585dcbf39a12d23172f2c3603afcab77d3860b111b42218567a3f4fe3c41b",
+      "extraction_status": "identified",
+      "heading": "On the request of an Association or an owner  of the flat or house in an Association or any other consumer,",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:4-4:b12712d39377f560",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "(15) On the request of an Association or an owner  of the flat or house in an Association or any other consumer, \nthe distribution licensee shall provide a separate connection for supply of electricity for Electric Vehicle  charging \nsystem; \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:explanation:5-5:a28f9e0739d36cac",
+      "clause_number": "Explanation",
+      "confidence": "high",
+      "content_sha256": "a28f9e0739d36cac93d8eba444cfeadbf5c9f6e763d347b8fd3b0f2b9c52ff09",
+      "extraction_status": "identified",
+      "heading": "For the purposes of this sub -rule, it is clarified that the time  line for providing this connection shall be",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": "mop-rights-consumers-amendment-2024:subclause:5-5:047585dcbf39a12d",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "Explanation.- For the purposes of this sub -rule, it is clarified that the time  line for providing this connection shall be \nin accordance with the sub-rule 11 of Rule 4.”. \n",
+      "unit_type": "explanation"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:5-5:eec84909e7199041",
+      "clause_number": "4",
+      "confidence": "medium",
+      "content_sha256": "eec84909e7199041d67f7868f5cf33c742ad590198e93eabd4002bc0c6020412",
+      "extraction_status": "identified",
+      "heading": "In the principal rules, in rule 5, for sub-rule (7), the following sub-rule shall be substituted, namely:-",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "4. In the principal rules, in rule 5, for sub-rule (7), the following sub-rule shall be substituted, namely:- \n“(7)  The testing of meters shall be done by the distribution licensee within thirty days of receipt of the complaint \nfrom the consumer about their meter readings not being commensu rate with his consumption of electricity, stoppage \nof meter, damage to the seal, burning or damage of the meter, and the like:  \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:proviso:5-5:b840f7347b6b440d",
+      "clause_number": "Provided that",
+      "confidence": "high",
+      "content_sha256": "b840f7347b6b440d7163e18b5853eeb287395f1b209a9ede1a90d648b8098b72",
+      "extraction_status": "identified",
+      "heading": "in case of complaint by a consumer regarding meter reading not being commensurate with his",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:5-5:eec84909e7199041",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "Provided that in case of complaint by a consumer regarding meter reading not being commensurate with his \nconsumption of electrici ty, distribution licensee shall install an additional meter within five days from the date of \nreceipt of the complaint, to verify the consumption, for a minimum period of  three months.” \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:5-5:ad29378fe15435f5",
+      "clause_number": "5",
+      "confidence": "medium",
+      "content_sha256": "ad29378fe15435f5b1de7719bc5d03201b345bbe42d68f80b65b0ce08284836e",
+      "extraction_status": "identified",
+      "heading": "In the principal rules, in rule 11,-",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "5.  In the principal rules, in rule 11,- \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:ambiguous_item:5-5:67ebd11328f8297b",
+      "clause_number": "(i)",
+      "confidence": "low",
+      "content_sha256": "67ebd11328f8297b2e1342695d3ccb989df98bcd7a6f5d991e1dc9e8b81829f0",
+      "extraction_status": "ambiguous",
+      "heading": "for sub-rule (7), the following sub-rule shall be substituted, namely:-",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "Ambiguous Roman/alphabetic item; hierarchy intentionally not assigned."
+      ],
+      "source_page_numbers": [
+        5
+      ],
+      "text": "(i) for sub-rule (7), the following sub-rule shall be substituted, namely:- \n“(7) For installation of roof top solar photo voltaic systems, the technical feasibility study shall be completed within a \nperiod of fifteen days and the outcome of the study shall be intimated to the applicant, fail ing which it shall be \npresumed that the proposal is technically feasible. \n(7A) The applications for roof top solar photo voltaic systems upto 10 kW capacity, complete in all respects shall be \ndeemed to have been accepted without requiring technical feasibil ity study and any commensurate enhancement of \nthe sanctioned load of the consumer, as may be required, shall be carried out by the distribution licensee.”;  \n",
+      "unit_type": "ambiguous_item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:ambiguous_item:5-5:63cd65d8e95e0271",
+      "clause_number": "(ii)",
+      "confidence": "low",
+      "content_sha256": "63cd65d8e95e0271618cde1fb80a36df56c2db96041f44c5cd5b08600341734d",
+      "extraction_status": "ambiguous",
+      "heading": "for sub-rule (8), the following sub-rule shall be substituted, namely:-",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 5,
+      "page_start": 5,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "Ambiguous Roman/alphabetic item; hierarchy intentionally not assigned."
+      ],
+      "source_page_numbers": [
+        5
+      ],
+      "text": " (ii) for sub-rule (8), the following sub-rule shall be substituted, namely:- \n",
+      "unit_type": "ambiguous_item"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:subclause:5-6:c44d6c35b0ce1547",
+      "clause_number": "(8)",
+      "confidence": "medium",
+      "content_sha256": "c44d6c35b0ce1547b1bfc6e2919ad04dd12ba3a81945de710497a8ca49e7be9d",
+      "extraction_status": "identified",
+      "heading": "subject to sub-rule (7A), during the time period from the feasibility study  or deemed acceptance of the application",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 6,
+      "page_start": 5,
+      "parent_clause_id": "mop-rights-consumers-amendment-2024:numbered_clause:5-5:ad29378fe15435f5",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        5,
+        6
+      ],
+      "text": "(8) subject to sub-rule (7A), during the time period from the feasibility study  or deemed acceptance of the application \ntill the completion of installation, in case, there is any requirement of upgradation of distribution in  frastructure like 6  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART II—SEC. 3(i)] \n \naugmentation of service line, distri bution transformer capacity, and the like for installation of the required capacity of \nroof top solar photo voltaic system, the same shall be carried out by the distribution licensee or consumer, as the case \nmay be: \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": false,
+      "clause_id": "mop-rights-consumers-amendment-2024:proviso:6-6:1d0672e156da0d29",
+      "clause_number": "Provided that",
+      "confidence": "high",
+      "content_sha256": "1d0672e156da0d29ab80f05376cd40d69e6f80078ee6d1f13006224b773a1af4",
+      "extraction_status": "identified",
+      "heading": "the cost of strengthening  the distribution infrastructure, including distribution transformer, as",
+      "language": "und",
+      "language_extraction_status": "unclassified",
+      "page_end": 6,
+      "page_start": 6,
+      "parent_clause_id": "mop-rights-consumers-amendment-2024:subclause:5-6:c44d6c35b0ce1547",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        6
+      ],
+      "text": " Provided that the cost of strengthening  the distribution infrastructure, including distribution transformer, as \nnecessary, to facilitate the installation of roof top solar photovoltaic systems up to a capacity of 5 kW or a higher \ncapacity as prescribed by the State Commission, shall be included in the revenue requirement of the distribution \nlicensee. \n (iii) for sub-rule (9), the following sub-rule shall be substituted, namely:- \n“(9) After installation of roof  top solar photovoltaic system, the consumer shall submit the installation certificate to  \nsuch distribution licensee  and such distribution licensee shall complete signing of connection agreement, installation \nof meter and successful commissioning of the roof  top solar photovoltaic system within fifteendays from the date of \nsubmission of the installation certificate.   \n(9A)The Formats of connection agreement and installation certificate shall be placed on web -portal of the distribution \nlicensee.” \n[F. No. 23/05/2020-R&R] \n SRIKANT NAGULAPALLI, Addl. Secy. \nNote :  The principal rules were published  in the Gazette of India, Extraordinary, Part II, Section 3, Sub -section (i) \nvide number G.S.R. 818(E), dated the 31 st December, 2020 and was last amended vide number G.S.R. 437 (E), \ndated 14thJune, 2023. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nUploaded by Dte. of Printing at Government of India Press, Ring Road, Mayapuri, New Delhi-110064 \nand Published by the Controller of Publications, Delhi-110054.  ",
+      "unit_type": "proviso"
+    }
+  ]
+}

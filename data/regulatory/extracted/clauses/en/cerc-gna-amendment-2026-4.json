@@ -1,0 +1,3423 @@
+{
+  "candidate_for_active_clause_retrieval": false,
+  "document_id": "cerc-gna-amendment-2026-4",
+  "language": "en",
+  "language_extraction_status": "clean_text_verified",
+  "limitations": [
+    "English page extraction only; no legal translation or bilingual equivalence is claimed."
+  ],
+  "page_ranges": [
+    {
+      "evidence": "Audited bilingual Gazette page range; legacy Hindi font mapping is unreliable.",
+      "extraction_status": "legacy_font_unreliable",
+      "language": "hi",
+      "page_end": 11,
+      "page_start": 1
+    },
+    {
+      "evidence": "Audited English page range; text extraction was inspected as clean.",
+      "extraction_status": "clean_text_verified",
+      "language": "en",
+      "page_end": 28,
+      "page_start": 12
+    }
+  ],
+  "retrieval_eligibility": {
+    "excluded_from_active_clause_retrieval": true,
+    "reasons": [
+      "One or more pages are empty or have extraction quality warnings."
+    ],
+    "state": "extraction_incomplete"
+  },
+  "schema_version": "phase9.1.1-v1",
+  "source_page_numbers_preserved": true,
+  "source_pdf_sha256": "844d77fbe39d9e10bb711cbb670354d7b156fcfceb4baa9f16f82c76b18204e9",
+  "units": [
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:unstructured_page_text:12-12:c0375e7a04b2524c",
+      "clause_number": null,
+      "confidence": "low",
+      "content_sha256": "c0375e7a04b2524ca360cc29c79a3c577aec47196a9e7ca8975969bd9841ac12",
+      "extraction_status": "unstructured",
+      "heading": null,
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 12,
+      "page_start": 12,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "No confident legal structure marker was found for this text block."
+      ],
+      "source_page_numbers": [
+        12
+      ],
+      "text": "12  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART III—SEC.4] \nCENTRAL ELECTRICITY REGULATORY COMMISSION \nNOTIFICATION \nNew Delhi, the 11th November, 2026 \n No. L-1/261/2021/CERC.— In exercise of the powers conferred by sub-section (1) \nof Section 178 and clause (ze) of sub-section (2) of Section 178 read with clause \n",
+      "unit_type": "unstructured_page_text"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:subclause:12-12:86cb2811c10533a1",
+      "clause_number": "(47)",
+      "confidence": "medium",
+      "content_sha256": "86cb2811c10533a1d736b94632747e004421c0c3ae6565af5ab244b87453b949",
+      "extraction_status": "identified",
+      "heading": "of Section 2, clause (d) of sub-section (2) of Section 38, clause (c) of Section",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 12,
+      "page_start": 12,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        12
+      ],
+      "text": "(47) of Section 2, clause (d) of sub-section (2) of Section 38, clause (c) of Section \n40 and clause (c) of sub-section (1) of Section 79 of the Electricity Act, 2003 and \nall other powers enabling it in this behalf and after previous publication, the \nCentral Electricity Regulatory Commission hereby makes the following \nregulations to amend the Central Electricity Regulatory Commission \n(Connectivity and General Network Access to the inter -State Transmission \nSystem) Regulations, 2022 (hereinafter referred to as “the Principal Regulations”) \nnamely:  \n  \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:12-12:b1c18bc45317be95",
+      "clause_number": "1",
+      "confidence": "medium",
+      "content_sha256": "b1c18bc45317be95fcf68ba6a7784031ce39a4e4f4ba1ef990c1eed60b5312ab",
+      "extraction_status": "identified",
+      "heading": "Short Title and Commencement",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 12,
+      "page_start": 12,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        12
+      ],
+      "text": "1. Short Title and Commencement  \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:12-12:5b29334507d534c8",
+      "clause_number": "1.1",
+      "confidence": "medium",
+      "content_sha256": "5b29334507d534c8bef8948cb660dc5eb523a2c01132742d0b8138a6655a519a",
+      "extraction_status": "identified",
+      "heading": "These regulations may be called the Central Elec tricity Regulatory",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 12,
+      "page_start": 12,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        12
+      ],
+      "text": "1.1. These regulations may be called the Central Elec tricity Regulatory \nCommission (Connectivity and General Network Access to the inter-State \nTransmission System) (Fourth Amendment) Regulations, 202 6 or ‘fourth \namendment regulations’. \n \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:12-12:27a6cabec905bdd4",
+      "clause_number": "1.2",
+      "confidence": "medium",
+      "content_sha256": "27a6cabec905bdd485cbc02bc8e04e9de509cf71b70431bfb4817490c1a0e005",
+      "extraction_status": "identified",
+      "heading": "These regulations shall come into force with effect from the date of their",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 12,
+      "page_start": 12,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        12
+      ],
+      "text": "1.2. These regulations shall come into force with effect from the date of their \npublication in the Official Gazette.  \n  \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:12-12:159c00e6e6d20d14",
+      "clause_number": "2",
+      "confidence": "medium",
+      "content_sha256": "159c00e6e6d20d14ae9ad94e42e2b3d9381d8845edf76be0d80c2e4dbebff690",
+      "extraction_status": "identified",
+      "heading": "New Definition in Regulation 2.1",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 12,
+      "page_start": 12,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        12
+      ],
+      "text": "2. New Definition in Regulation 2.1  \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:12-12:6028d95b01133f65",
+      "clause_number": "2.1",
+      "confidence": "medium",
+      "content_sha256": "6028d95b01133f65e56b9175154b976aadb086f58408d76009d73cfef38b5501",
+      "extraction_status": "identified",
+      "heading": "A new clause, namely , clause (b -i) shall be inserted after clause (b) in",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 12,
+      "page_start": 12,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        12
+      ],
+      "text": "2.1. A new clause, namely , clause (b -i) shall be inserted after clause (b) in \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:section:12-12:9d1186e2b2c566f0",
+      "clause_number": "Regulation 2",
+      "confidence": "high",
+      "content_sha256": "9d1186e2b2c566f0aaf05926c28c160fa5dd7074895fe44e8a22abf9ba91eadb",
+      "extraction_status": "identified",
+      "heading": "1 of the Principal Regulations, as under:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 12,
+      "page_start": 12,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        12
+      ],
+      "text": "Regulation 2.1 of the Principal Regulations, as under: \n“(b-i) \"Authority\" shall have the same meaning as defined in sub-section \n6 of Section 2 of the Act;” \n \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:12-12:c8056bdf853da76c",
+      "clause_number": "2.2",
+      "confidence": "medium",
+      "content_sha256": "c8056bdf853da76cf24129072f2d3c03cb3ee522e78d3b66cd2c8acfbc3f281d",
+      "extraction_status": "identified",
+      "heading": "Four new clauses, namely, clause  (w-i), clause (w -ii), clause (w -iii) and",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 12,
+      "page_start": 12,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        12
+      ],
+      "text": "2.2. Four new clauses, namely, clause  (w-i), clause (w -ii), clause (w -iii) and \nclause (w-iv) shall be inserted after clause (w) in Regulat ion 2.1 of the \nPrincipal Regulations, as under: \n \n“(w-i) “Land BG” means Bank Guarantee furnished under clause (vii)(c) \nor clause (xi)(c) of Regulation 5.8 of these regulations; \n \n(w-ii) “Land BG route” means route covered under clause (xi)(c) of \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:section:12-12:7ad93298a1358db6",
+      "clause_number": "Regulation 5",
+      "confidence": "high",
+      "content_sha256": "7ad93298a1358db6442ab5cac76a22912b8baa02b5220d5cc1554c2a6254f8ee",
+      "extraction_status": "identified",
+      "heading": "8 of these regulations;",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 12,
+      "page_start": 12,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        12
+      ],
+      "text": "Regulation 5.8 of these regulations; \n \n(w-iii) “Land route” means route covered under clause (xi)(b) of \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:section:12-13:9af3d6b79779f5a6",
+      "clause_number": "Regulation 5",
+      "confidence": "high",
+      "content_sha256": "9af3d6b79779f5a673e29b0f3bd7fdfd8a8af8f7d64db9efb8d43f0cbcbaa068",
+      "extraction_status": "identified",
+      "heading": "8 of these regulations;",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 13,
+      "page_start": 12,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        12,
+        13
+      ],
+      "text": "Regulation 5.8 of these regulations; \n \n(w-iv) “LoA route” or “PPA route” means route covered under clause \n(xi)(a) of Regulation 5.8 of these regulations;” \n [भाग III—खण् ड 4] भारत का रािपत्र : असाधारण   13 \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:13-13:9b6e975d2121e435",
+      "clause_number": "3",
+      "confidence": "medium",
+      "content_sha256": "9b6e975d2121e4355b1150f03e1438a36a06b1f0cc3193e46a99d8593b7157c4",
+      "extraction_status": "identified",
+      "heading": "New Regulation 3.10",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 13,
+      "page_start": 13,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        13
+      ],
+      "text": "3. New Regulation 3.10 \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:13-13:bcca6336fdcc1314",
+      "clause_number": "3.1",
+      "confidence": "medium",
+      "content_sha256": "bcca6336fdcc131455966bdce4a26bd35701f84a75d2310e95207e832963bfc4",
+      "extraction_status": "identified",
+      "heading": "A new Regulation, namely, Regulation 3.10 , shall be added after",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 13,
+      "page_start": 13,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        13
+      ],
+      "text": "3.1. A new Regulation, namely, Regulation 3.10 , shall be added after \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:section:13-13:35990e377f80ac72",
+      "clause_number": "Regulation 3",
+      "confidence": "high",
+      "content_sha256": "35990e377f80ac729b0990e479f5fab8f21895aa4fcc1f12771c242ba9d48390",
+      "extraction_status": "identified",
+      "heading": "9 of the Principal Regulations, as under:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 13,
+      "page_start": 13,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        13
+      ],
+      "text": "Regulation 3.9 of the Principal Regulations, as under: \n“3.10 Notwithstanding anything contained in Regulations 3.7 to 3.9 of \nthese Regulations, an entity shall be eligible to seek withdrawal \nof full Connectivity quantum (no partial withdrawal shall be \npermitted), subject to the following: \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:13-13:7ac80cf3d2527144",
+      "clause_number": "(a)",
+      "confidence": "medium",
+      "content_sha256": "7ac80cf3d2527144743f473b82acb31aac5c842057b4e3e1504e3f938695a453",
+      "extraction_status": "identified",
+      "heading": "For cases where final grant of Connectivity has been issued",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 13,
+      "page_start": 13,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:section:13-13:35990e377f80ac72",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        13
+      ],
+      "text": "(a) For cases where final grant of Connectivity has been issued \nand the time period is two years or more; \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:subitem:13-13:863d8d7fd5736816",
+      "clause_number": "(i)",
+      "confidence": "medium",
+      "content_sha256": "863d8d7fd573681696a4836112aa8b6d08503348e685eb113a5761174973f0de",
+      "extraction_status": "identified",
+      "heading": "between the date of intimation of in -principle grant of",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 13,
+      "page_start": 13,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:item:13-13:7ac80cf3d2527144",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        13
+      ],
+      "text": "(i)  between the date of intimation of in -principle grant of \nConnectivity and the date of intimation of the final grant of \nConnectivity; or \n",
+      "unit_type": "subitem"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:subitem:13-13:cedb9e4930ce4c5f",
+      "clause_number": "(ii)",
+      "confidence": "medium",
+      "content_sha256": "cedb9e4930ce4c5f9bf4c6b844fba3a79427f99b8d55919dee0fecfca0dae4b9",
+      "extraction_status": "identified",
+      "heading": "between ‘likely start date of connectivity’ intimated in in -",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 13,
+      "page_start": 13,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:item:13-13:7ac80cf3d2527144",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        13
+      ],
+      "text": "(ii) between ‘likely start date of connectivity’ intimated in in -\nprinciple grant of Co nnectivity and start date of \nConnectivity intimated in final grant of Connectivity \n(tentative or firm); \nAnd \nthe request for withdrawal is made to the Nodal Agency within a \nperiod of 45 days from intimation of final grant of Connectivity.  \n \n",
+      "unit_type": "subitem"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:13-13:05cde448f1a6df88",
+      "clause_number": "(b)",
+      "confidence": "medium",
+      "content_sha256": "05cde448f1a6df88766502118421cce082001a81a96fc39ca2abdb0b8e12defe",
+      "extraction_status": "identified",
+      "heading": "For cases wh ere final grant of Connectivity has not been",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 13,
+      "page_start": 13,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:section:13-13:35990e377f80ac72",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        13
+      ],
+      "text": "(b)  For cases wh ere final grant of Connectivity has not been \nissued even after lapse of two years from the date of \nintimation of in-principle grant of Connectivity, such entity \nmay also seek withdraw al of full quantum of Connectivity \nunder this Regulation, within a period of 45 days from lapse \nof two years from intimation of in -principle grant of \nConnectivity.   \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:13-13:1d668e1153e1009c",
+      "clause_number": "(c)",
+      "confidence": "medium",
+      "content_sha256": "1d668e1153e1009c9b00e1a309b1d81c5b52c8ebde58b8fc58a3cb93780fc6d7",
+      "extraction_status": "identified",
+      "heading": "The withdrawal s hall be processed by the Nodal Agency",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 13,
+      "page_start": 13,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:section:13-13:35990e377f80ac72",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        13
+      ],
+      "text": "(c)  The withdrawal s hall be processed by the Nodal Agency \nwithin a period of 15 days from the date of the withdrawal \napplication, with intimation to the Applicant.  \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:13-13:771ee12290dd0ea6",
+      "clause_number": "(d)",
+      "confidence": "medium",
+      "content_sha256": "771ee12290dd0ea6120a11f30ba5586f75a5b3a01a6d80283f80a0e87a10841c",
+      "extraction_status": "identified",
+      "heading": "In case the withdrawal application is accepted by the Nodal",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 13,
+      "page_start": 13,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:section:13-13:35990e377f80ac72",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        13
+      ],
+      "text": "(d)  In case the withdrawal application is accepted by the Nodal \nAgency, all BGs (Conn -BGs and Land BG, as applicable) \nshall be returned.  \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:13-13:f91715c497290a1b",
+      "clause_number": "(e)",
+      "confidence": "medium",
+      "content_sha256": "f91715c497290a1b766aa3d410b1fd1543a0400b645d02a571dcac6e623dc208",
+      "extraction_status": "identified",
+      "heading": "Application fee shall be forfeited on withdrawal of the",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 13,
+      "page_start": 13,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:section:13-13:35990e377f80ac72",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        13
+      ],
+      "text": "(e)  Application fee shall be forfeited on withdrawal of the \nConnectivity.” \n \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:13-13:7ddcd3daf03bde56",
+      "clause_number": "4",
+      "confidence": "medium",
+      "content_sha256": "7ddcd3daf03bde568b0ea6b8c81d1814dbd6869626b29f1d24846f5f8bad403a",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulation 4.1 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 13,
+      "page_start": 13,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        13
+      ],
+      "text": "4. Amendment to Regulation 4.1 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:13-14:09580282f0eba4cf",
+      "clause_number": "4.1",
+      "confidence": "medium",
+      "content_sha256": "09580282f0eba4cf7b5f08ac9b59f8b041b693b9fc6cf4a5e5bf061f307d19d3",
+      "extraction_status": "identified",
+      "heading": "The words “, with a minimum energy capacity (in MWh) as twice the Power",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 14,
+      "page_start": 13,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        13,
+        14
+      ],
+      "text": "4.1. The words “, with a minimum energy capacity (in MWh) as twice the Power \ncapacity (in MW)  or as notified by the Authority as per system \nrequirement.” shall be added at the end of clause (c) of  Regulation 4.1 of \nthe Principal Regulations. \n \n \n \n 14  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART III—SEC.4] \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:14-14:cadeb038c5dbfa0d",
+      "clause_number": "5",
+      "confidence": "medium",
+      "content_sha256": "cadeb038c5dbfa0d95c1ac350c6d0636ba9d267da5fbb785c13c274635bd1e71",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulation 4.2 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 14,
+      "page_start": 14,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        14
+      ],
+      "text": "5. Amendment to Regulation 4.2 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:14-14:eadb8e88e44ababd",
+      "clause_number": "5.1",
+      "confidence": "medium",
+      "content_sha256": "eadb8e88e44ababdb58089274a63dc9346a68cb72c74e0f154a4f26f140e50f0",
+      "extraction_status": "identified",
+      "heading": "The words “and Reg ulation 5.11 of these regulations ” shall be inserted",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 14,
+      "page_start": 14,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        14
+      ],
+      "text": "5.1. The words “and Reg ulation 5.11 of these regulations ” shall be inserted \nafter the words “Regulation 4.1” in Regulation 4.2 of the Principal \nRegulations. \n \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:14-14:beded24fd87d1d3f",
+      "clause_number": "6",
+      "confidence": "medium",
+      "content_sha256": "beded24fd87d1d3f4cce3feba16f78e3a9ccf12c3dbe0054ef719828137d5c64",
+      "extraction_status": "identified",
+      "heading": "New Regulations 4.7 and 4.8",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 14,
+      "page_start": 14,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        14
+      ],
+      "text": "6. New Regulations 4.7 and 4.8 \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:14-14:e4b186bdb7f5415b",
+      "clause_number": "6.1",
+      "confidence": "medium",
+      "content_sha256": "e4b186bdb7f5415bd0bf78462b465d07e33255e571d6282d8b17124a8e6478f0",
+      "extraction_status": "identified",
+      "heading": "New Regulation s, namely, Regulation 4. 7 and Regulation 4.8, shall be",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 14,
+      "page_start": 14,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        14
+      ],
+      "text": "6.1. New Regulation s, namely, Regulation 4. 7 and Regulation 4.8, shall be \nadded after Regulation 4.6 of the Principal Regulations, as under: \n“4.7 An REGS or ESS with an installed capacity of 50 MW and above \nindividually or with an aggregate installed capacity of 50 MW and \nabove through a Lead Generator or a Lead ESS, as the case may be, \nmay seek Connectivity for non-solar hour access at substations other \nthan those covered under Regulation 4.5(a) of these regulations. The \napplication shall be processed as per clause 2A of Annexure -IV of \nthese regulations. CTUIL shall publish a list of such substations along \nwith the margin available for non-solar hours access and shall update \nthe same on a monthly basis. \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:hierarchical_clause:14-14:8eaf86226e4f83b5",
+      "clause_number": "4.8",
+      "confidence": "medium",
+      "content_sha256": "8eaf86226e4f83b5cbba2036dfd7b7d06ea81b241a9f018046659547e5a2c890",
+      "extraction_status": "identified",
+      "heading": "An application for grant of Connectivity with full day access under",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 14,
+      "page_start": 14,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:numbered_clause:14-14:e4b186bdb7f5415b",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        14
+      ],
+      "text": "4.8 An application for grant of Connectivity with full day access under \n",
+      "unit_type": "hierarchical_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:section:14-14:259394bd04a0b571",
+      "clause_number": "Regulation 4",
+      "confidence": "high",
+      "content_sha256": "259394bd04a0b571a1e00995bed6c41e978ae89c9b6a5a74ab0d6c05c4f9b2f8",
+      "extraction_status": "identified",
+      "heading": "1 of these regulations, may be converted to an",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 14,
+      "page_start": 14,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        14
+      ],
+      "text": "Regulation 4.1 of these regulations, may be converted to an \napplication for ‘solar hours access’ or ‘non-solar hours access’ under \nthese regulations based on the availability of margin declared during \nthe consultation meeting. In such cases, once the applicant furnishes \nits written consent, the Nodal Agency shall process such application \nin terms of the applicable provisions for gr ant of Connectivity with \nsolar hour access or non -solar hour access, as the case may be.  The \nvice versa shall also be applicable.” \n \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:14-14:0bb4b01f1f330af5",
+      "clause_number": "7",
+      "confidence": "medium",
+      "content_sha256": "0bb4b01f1f330af5ee58ea9f8976bb73fbf6274a235707c83a2846a79e2e2df0",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulation 5.1 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 14,
+      "page_start": 14,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        14
+      ],
+      "text": "7. Amendment to Regulation 5.1 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:14-14:cbf0c401b7b7fead",
+      "clause_number": "7.1",
+      "confidence": "medium",
+      "content_sha256": "cbf0c401b7b7fead8ea4c9bf96f27b9cb4277ce521656fd053788d0df20a0097",
+      "extraction_status": "identified",
+      "heading": "A new proviso shall be added after the second proviso to Regulation 5.1 of",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 14,
+      "page_start": 14,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        14
+      ],
+      "text": "7.1. A new proviso shall be added after the second proviso to Regulation 5.1 of \nthe Principal Regulations, as under: \n“Provided also that the capacity for meeting technical compliances at \nthe Point of Injection (POI) (as confirmed by the Nodal Agency after \nstudies) shall not be counted under installed capacity for the purpose \nof seeking Connectivity at ISTS.” \n \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:14-14:e67ab932a110d774",
+      "clause_number": "8",
+      "confidence": "medium",
+      "content_sha256": "e67ab932a110d7744a9081fad2898359cee818900c753d25f1373be15c9528a8",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulation 5.2 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 14,
+      "page_start": 14,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        14
+      ],
+      "text": "8. Amendment to Regulation 5.2 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:14-14:bae223849c2063de",
+      "clause_number": "8.1",
+      "confidence": "medium",
+      "content_sha256": "bae223849c2063dea227267470477bd34601313068306c622f4febfa86b3ff74",
+      "extraction_status": "identified",
+      "heading": "The words “(along  with application fees of Rs. 5 lakh for the capacity",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 14,
+      "page_start": 14,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        14
+      ],
+      "text": "8.1. The words “(along  with application fees of Rs. 5 lakh for the capacity \n50MW and above, and Rs. 1 lakh for the capacity less than 50MW , with \napplicable tax es)” shall be inserted after the words “shall make an \napplication” in clause (a) of Regulation 5.2 of the Principal Regulations. \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:14-15:a46f83e267ac20d1",
+      "clause_number": "8.2",
+      "confidence": "medium",
+      "content_sha256": "a46f83e267ac20d118f4e3f7d9d5875de1b3e063a5bca5464e270d2f2f7db618",
+      "extraction_status": "identified",
+      "heading": "The words “(in case of L and BG, it may be furnished by the existing",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 15,
+      "page_start": 14,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        14,
+        15
+      ],
+      "text": "8.2. The words “(in case of L and BG, it may be furnished by the existing \nConnectivity grantee or the entity installing the additional capacity)” shall \nbe added at the end of clause (h) of Regulation 5.2 of the Principal \nRegulations. [भाग III—खण् ड 4] भारत का रािपत्र : असाधारण   15 \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:15-15:324909a598d5e9f9",
+      "clause_number": "8.3",
+      "confidence": "medium",
+      "content_sha256": "324909a598d5e9f95565de6e668a5162d2604d2728c8234092c9029d53c12dea",
+      "extraction_status": "identified",
+      "heading": "Four new clauses, namely, clause (l), clause (m), clause (n) and clause (o),",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 15,
+      "page_start": 15,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        15
+      ],
+      "text": "8.3. Four new clauses, namely, clause (l), clause (m), clause (n) and clause (o), \nshall be added after clause (k) under Regulation 5.2 of the Prin cipal \nRegulations, as under: \n“(l)  In case additional capacity is an ESS, such ESS may install REGS \nfor the purpose of charging such ESS only. The installed capacity \nof such REGS shall be indicated in the application and the \nrequirement of documents under Regulation 5.8 or Regulation 11A \nfor Land or Financial Closure shall not be applicable  for such \nREGS. \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:15-15:b4736fcd2bd30b5b",
+      "clause_number": "(m)",
+      "confidence": "medium",
+      "content_sha256": "b4736fcd2bd30b5b727a79ad89eddb28132b895dc6391df52679ad069f18cb68",
+      "extraction_status": "identified",
+      "heading": "In case the existing Connectivity Grantee  relinquishes the",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 15,
+      "page_start": 15,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:numbered_clause:15-15:324909a598d5e9f9",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        15
+      ],
+      "text": "(m)  In case the existing Connectivity Grantee  relinquishes the \nConnectivity or its Connectivity is revoked, for the full quantum of \nConnectivity, the connectivity of capacity under Regulation 5.2  of \nthese regulations  shall also stand relinquished or revoked . \nHowever, if   the existing   Connectivity grantee relinquishes a part \nquantum of Connectivity or its partial Connectivity is revoked, the \nConnectivity of capacity under Regulation 5.2 of these regulations \nshall be restricted to the balance Connectivity quantum  and the \nremaining quantum, if any, shall be revoked. \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:15-15:6458fa00036a7663",
+      "clause_number": "(n)",
+      "confidence": "medium",
+      "content_sha256": "6458fa00036a7663a076d0535d67963fb7e17b63cb03e323fe9b413e362dcfd3",
+      "extraction_status": "identified",
+      "heading": "In case additional capacity is for meeting technical compliance",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 15,
+      "page_start": 15,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:numbered_clause:15-15:324909a598d5e9f9",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        15
+      ],
+      "text": "(n)  In case additional capacity is for meeting technical compliance \nclauses (e), (g), (h), (i) of this Regulation shall not be applicable for \nsuch capacity. \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:15-15:cf0c6bb27e6c5100",
+      "clause_number": "(o)",
+      "confidence": "medium",
+      "content_sha256": "cf0c6bb27e6c5100318bf403185a5eb982f66a8ddc86844ea354b84f7b005f63",
+      "extraction_status": "identified",
+      "heading": "In case the additional capacity which is not co vered under clause",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 15,
+      "page_start": 15,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:numbered_clause:15-15:324909a598d5e9f9",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        15
+      ],
+      "text": "(o) In case the additional capacity which is not co vered under clause \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:15-15:8728eaeb4d410e42",
+      "clause_number": "(n)",
+      "confidence": "medium",
+      "content_sha256": "8728eaeb4d410e42527db185e94c0237d1b6dd7d6ca2885e804f184006ff7e2e",
+      "extraction_status": "identified",
+      "heading": "of this Regulation and which does not result in additional solar",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 15,
+      "page_start": 15,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:numbered_clause:15-15:324909a598d5e9f9",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        15
+      ],
+      "text": "(n) of this Regulation and which does not result in additional solar \nhour access or non-solar hour access, clauses (e), (h) and (i) of this \nRegulation shall not be applicable for such capacity:  \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:proviso:15-15:26e3c001b8cdb9e3",
+      "clause_number": "Provided that",
+      "confidence": "high",
+      "content_sha256": "26e3c001b8cdb9e36117b935aee4c25ec3bf09fee4bfbe8c16bf67f4212373e9",
+      "extraction_status": "identified",
+      "heading": "clause (i) shall be applicab le to the extent of",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 15,
+      "page_start": 15,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:item:15-15:8728eaeb4d410e42",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        15
+      ],
+      "text": "Provided that clause (i) shall be applicab le to the extent of \nachieving the CoD of such additional capacity in terms of \nRegulation 24 of these regulations.” \n \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:15-15:a4fd0d9a4071eb10",
+      "clause_number": "9",
+      "confidence": "medium",
+      "content_sha256": "a4fd0d9a4071eb106622aeccd762dd84328d07cc008c1a902c7c9efe30ab99f0",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulation 5.6 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 15,
+      "page_start": 15,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        15
+      ],
+      "text": "9. Amendment to Regulation 5.6 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:15-15:92a418b427377aeb",
+      "clause_number": "9.1",
+      "confidence": "medium",
+      "content_sha256": "92a418b427377aeb23840931853a0fb0185b256e28a2637f99a7a4a82307016e",
+      "extraction_status": "identified",
+      "heading": "The words “[application under Regulation 4.1(e)] ” in the main paragraph",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 15,
+      "page_start": 15,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        15
+      ],
+      "text": "9.1. The words “[application under Regulation 4.1(e)] ” in the main paragraph \nof Regulation 5.6 of the Principal Regulations shall be deleted. \n \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:15-15:7a7a849c704a88e2",
+      "clause_number": "10",
+      "confidence": "medium",
+      "content_sha256": "7a7a849c704a88e2a330f823aa1cf6b7644079d748f61d1d2aa7ba7edf786ddc",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulation 5.8 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 15,
+      "page_start": 15,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        15
+      ],
+      "text": "10. Amendment to Regulation 5.8 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:15-16:39d869544e8bf7cb",
+      "clause_number": "10.1",
+      "confidence": "medium",
+      "content_sha256": "39d869544e8bf7cb984e020d488e87e362e3f60ac6864562902d242baeefa110",
+      "extraction_status": "identified",
+      "heading": "The words “ or sub -lease documents (where lease permits sub -lease),”",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 16,
+      "page_start": 15,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        15,
+        16
+      ],
+      "text": "10.1. The words “ or sub -lease documents (where lease permits sub -lease),” \nshall be inserted after the words “ land use rights” , and the following \nproviso shall be added after the first proviso, in sub-clause (b) of clause \n(vii) of Regulation 5.8 of the Principal Regulations: \n“Provided further that such sub-lease documents shall be permitted \nonly (i) between Parent and subsidiary(ies) and vice versa or \nbetween subsidiary(ies) of the same Parent or (ii) in the case where 16  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART III—SEC.4] \nleased Government land is sub -leased to other entity under \nGovernment policy.” \n \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:16-16:3cdc37cf7d1a6fa1",
+      "clause_number": "10.2",
+      "confidence": "medium",
+      "content_sha256": "3cdc37cf7d1a6fa1825a8f0d3a9ed403e9071256a8f619dcdbe8a647a97804f6",
+      "extraction_status": "identified",
+      "heading": "Proviso (ii) and (iii) to clause (xi)(a) of Regulation 5.8 of the Principal",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 16,
+      "page_start": 16,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        16
+      ],
+      "text": "10.2. Proviso (ii) and (iii) to clause (xi)(a) of Regulation 5.8 of the Principal \nRegulations shall be substituted as under: \n“(ii) In case of the Applicant being multi -located REGS, where single \nLOA or PPA provides for establishment of projects at multiple \nlocations, the applicant shall be eligible  to obtain Connectivity \nbased on such LoA or PPA, at one or more location s, upto the \nquantum for which LoA has been awarded or PPA has been \nexecuted or Installed capacity provided in the LOA or PPA at such \nlocation, whichever is lower. In case Connectivity is sought using \npart quantum of LOA or PPA and part quantum of Land or Land \nBG at any of the locations (under sub -clause (iii) of this Proviso), \nthe quantum of LOA or PPA to be used at such location shall be \nexhausted first upto the Connectivity quantum, before the balance \nquantum of LoA or PPA, if any, can be utilised for another location.  \nFor the balance capacity, if any, at any such location where the \nbalance quantum of LOA or PPA falls short of the installed capacity \nat such location and for capacity at other locations provided in the \nLOA or PPA, the applicant shall be eligible to seek the additional \nConnectivity under Regulation 5.8(xi)(b) or Regulation 5.8(xi)(c) of \nthese regulations. \nNote: Multi-located REGS shall mean REGS located in one or more \nStates, and connected at different substations. \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:explanation:16-16:59b9bb1969481f36",
+      "clause_number": "Illustration",
+      "confidence": "high",
+      "content_sha256": "59b9bb1969481f36d954cc4f61a6a35234f53bf8185a59ebef27027aa810cae1",
+      "extraction_status": "identified",
+      "heading": null,
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 16,
+      "page_start": 16,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:numbered_clause:16-16:3cdc37cf7d1a6fa1",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        16
+      ],
+      "text": "Illustration: \nAn entity got an LOA for 1000 MW contracted capacity with the \nfollowing configuration: \n \nLocation \nNumber  \nInstalled \nCapacity \nand \nsource \nLocation  Eligibility Remarks \n",
+      "unit_type": "explanation"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:16-17:ce1bc1a0b866dfab",
+      "clause_number": "1",
+      "confidence": "medium",
+      "content_sha256": "ce1bc1a0b866dfabd880e4187f6292175ca21602fa87a15bf05b6d61b434b907",
+      "extraction_status": "identified",
+      "heading": "600 MW",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 17,
+      "page_start": 16,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        16,
+        17
+      ],
+      "text": "1. 600 MW \nSolar  \nRajasthan 600 MW \nconnectivity \ncan be taken \nat location \nno. 1 using \nLOA \nEntity shall not be \neligible to seek \nConnectivity for <600 \nMW using LOA in case it \nwishes to seek \nconnectivity for a total of \n600 MW at this location \nusing land or land BG \nfor part quantum \n2 500 MW \nWind \nAP 400 MW \nconnectivity \ncan be taken \nusing LOA, \nand for 100 \nMW, land or \nEntity shall not be \neligible to seek \nConnectivity for <400 \nMW (LOA quantum – \nconnectivity sought at \nLocation No.1) using \nLOA in case it wishes to [भाग III—खण् ड 4] भारत का रािपत्र : असाधारण   17 \nLand BG to \nbe furnished  \nseek connectivity for a \ntotal of 400 MW or \nabove at this location \nusing land or land BG \nfor part quantum \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:17-17:11e71d5c02e30761",
+      "clause_number": "3",
+      "confidence": "medium",
+      "content_sha256": "11e71d5c02e30761c9669305eec7db640deee91fbc543954f1777a4c14632ae7",
+      "extraction_status": "identified",
+      "heading": "200 MW",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 17,
+      "page_start": 17,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        17
+      ],
+      "text": "3. 200 MW \nSolar \nTelangana  Land or \nLand BG  \n \n \n(iii) For an Applicant covered under sub -clauses (i ) and (ii) of this \nclause, where LOA or PPA quantum is less than Installed capacity \nmentioned in the LoA at the location at which Connectivity has \nbeen sought based on such LoA and the entity wishes to seek \nConnectivity for a quantum more than LOA or PPA q uantum at \nsuch location, it may apply through a single application with LOA \nor PPA for part quantum and with documents based on clause (b) \nor clause (c) of Regulation 5.8(xi) of these regulations for the \nbalance quantum of Connectivity for such location. T he Nodal \nAgency shall process the grant of such Connectivity at such \nlocation, treating the full quantum of Connectivity sought as a \nsingle generating station, where SCOD for such generating station \nshall be considered based on LOA or PPA at such location.   The \ncompliance of the land documents under Regulation 11A of these \nregulations shall be met for the quantum of Connectivity covered \nunder clauses (b) or (c) of Regulation 5.8(xi). The SCOD for such a \ngenerating station at any such location, for the purpo se of \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:section:17-17:87d53d567035b4b6",
+      "clause_number": "Regulation 24",
+      "confidence": "high",
+      "content_sha256": "87d53d567035b4b6aab1842d44d9909432ccb90831107268778dced17e3610d2",
+      "extraction_status": "identified",
+      "heading": "6(1)(a) of these regulations shall be that of LOA or",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 17,
+      "page_start": 17,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        17
+      ],
+      "text": "Regulation 24.6(1)(a) of these regulations shall be that of LOA or \nPPA.” \n \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:17-17:b9b6bcc9f11cbd17",
+      "clause_number": "10.3",
+      "confidence": "medium",
+      "content_sha256": "b9b6bcc9f11cbd17cbecbe1cf784856e265262b101735f425a786384a386120c",
+      "extraction_status": "identified",
+      "heading": "The words “or sub -lease documents (where lease permits sub -lease),”",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 17,
+      "page_start": 17,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        17
+      ],
+      "text": "10.3. The words “or sub -lease documents (where lease permits sub -lease),” \nshall be inserted after the words “land use rights”, and  the following \nproviso shall be added after the first proviso in sub-clause (b) of clause \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:ambiguous_item:17-17:5a12377883c28d93",
+      "clause_number": "(xi)",
+      "confidence": "low",
+      "content_sha256": "5a12377883c28d9302a36ddff46038f81ddb006104dc4c8bedf778d066823d77",
+      "extraction_status": "ambiguous",
+      "heading": "of Regulation 5.8 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 17,
+      "page_start": 17,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "Ambiguous Roman/alphabetic item; hierarchy intentionally not assigned."
+      ],
+      "source_page_numbers": [
+        17
+      ],
+      "text": "(xi) of Regulation 5.8 of the Principal Regulations: \n“Provided further that such sub-lease documents shall be permitted \nonly (i) between Parent and subsidiary(ies) and vi ce versa or \nsubsidiary(ies) of the same Parent or (ii) in the case where leased \nGovernment land is sub -leased to other entity under Government \npolicy.” \n",
+      "unit_type": "ambiguous_item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:17-17:e15bba209b06861e",
+      "clause_number": "10.4",
+      "confidence": "medium",
+      "content_sha256": "e15bba209b06861e2f84cc9eeb8bd820aa9dea23c2326eda88c11f096ffe49c2",
+      "extraction_status": "identified",
+      "heading": "A new proviso shall be added to clause (xi)(c) of Regulation 5.8 of the",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 17,
+      "page_start": 17,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        17
+      ],
+      "text": "10.4. A new proviso shall be added to clause (xi)(c) of Regulation 5.8 of the \nPrincipal Regulations, as under: \n“Provided that in case the Applicant is an ESS (excluding Pumped \nStorage Plant (PSP)), the Bank Guarantee shall be Rs. 5 lakh/MW.” \n \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:17-18:f0a8b05d174290da",
+      "clause_number": "10.5",
+      "confidence": "medium",
+      "content_sha256": "f0a8b05d174290da214576bea45d531ee02d7169a8a935f022728c8999286e18",
+      "extraction_status": "identified",
+      "heading": "The words “or Renewable Power Park Developer,” shall be inserted after",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 18,
+      "page_start": 17,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        17,
+        18
+      ],
+      "text": "10.5. The words “or Renewable Power Park Developer,” shall be inserted after \nthe words “ESS (excluding Pump ed Storage Plant (PSP))” in the main \nparagraph of clause (xii) of Regulation 5.8 of the Principal Regulations. \n 18  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART III—SEC.4] \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:18-18:3a2d70f7124612d0",
+      "clause_number": "11",
+      "confidence": "medium",
+      "content_sha256": "3a2d70f7124612d0df4a1dc33cf1c24a013e6c2ae49a8dfbef672546aad22a7c",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulation 5.10 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 18,
+      "page_start": 18,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        18
+      ],
+      "text": "11. Amendment to Regulation 5.10 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:18-18:953e096308d2bd22",
+      "clause_number": "11.1",
+      "confidence": "medium",
+      "content_sha256": "953e096308d2bd223bb19f4e4ce53cf91df299f2b74619c98e0cfc3e10ed2a34",
+      "extraction_status": "identified",
+      "heading": "A proviso shall be added in clause (f) of regulation 5 .10 of the Principal",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 18,
+      "page_start": 18,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        18
+      ],
+      "text": "11.1. A proviso shall be added in clause (f) of regulation 5 .10 of the Principal \nRegulations, as under: \n“Provided that a second change of land parcels shall be permitted in \nterms of Regulation 9.3.5 of these regulations.” \n \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:18-18:d17edcd74a2edfee",
+      "clause_number": "12",
+      "confidence": "medium",
+      "content_sha256": "d17edcd74a2edfeee42a528657ee8eb98b79a2e8d920870e5a8ac8041e12d72a",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulation 5.11 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 18,
+      "page_start": 18,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        18
+      ],
+      "text": "12. Amendment to Regulation 5.11 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:18-18:a017c91331f46648",
+      "clause_number": "12.1",
+      "confidence": "medium",
+      "content_sha256": "a017c91331f46648617f264f36648cc6f14d11adf2e7242b038ffeca1a4f1ccc",
+      "extraction_status": "identified",
+      "heading": "The words “(400MWh)” shall be inserted after the words “ESS- 200MW” in",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 18,
+      "page_start": 18,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        18
+      ],
+      "text": "12.1. The words “(400MWh)” shall be inserted after the words “ESS- 200MW” in \nExample, and following proviso shall be added  under clause (c) of \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:section:18-18:41ea2cba25c16efb",
+      "clause_number": "Regulation 5",
+      "confidence": "high",
+      "content_sha256": "41ea2cba25c16efb53e433d43b9bd5f54abd4fb459986c3d56de5ad337069f51",
+      "extraction_status": "identified",
+      "heading": "11 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 18,
+      "page_start": 18,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        18
+      ],
+      "text": "Regulation 5.11 of the Principal Regulations: \n“Provided that ESS with such REGS shall have minimum energy \ncapacity (in MWh) as twice of its Power capacity (in MW) or as notified \nby the Authority as per system requirement, failing which such REGS \nshall not have injection scheduling right s under GNA for ESS during \nnon-solar hours.” \n \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:18-18:78df7fa354366686",
+      "clause_number": "13",
+      "confidence": "medium",
+      "content_sha256": "78df7fa354366686cef94ab129397983c4864d8bc0d1f7165d9f54bb841fa0ec",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulation 6.3 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 18,
+      "page_start": 18,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        18
+      ],
+      "text": "13. Amendment to Regulation 6.3 of the Principal Regulations: \n \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:18-18:1fb1aa676813ae38",
+      "clause_number": "13.1",
+      "confidence": "medium",
+      "content_sha256": "1fb1aa676813ae388687ce93ee0b4a3909131b67f2c668b0edd869a09d2a9cc0",
+      "extraction_status": "identified",
+      "heading": "Regulation 6.3 of the Principal Regulations shall be substituted as under:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 18,
+      "page_start": 18,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        18
+      ],
+      "text": "13.1. Regulation 6.3 of the Principal Regulations shall be substituted as under: \n“6.3 The Nodal Agency shall close the application(s) and return all the \nBank Guarantees furnished, if any, along with full application fee \nin the following conditions:  \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:18-18:fcb86745ad2684d5",
+      "clause_number": "(a)",
+      "confidence": "medium",
+      "content_sha256": "fcb86745ad2684d52eec8345fbdce79a6deb6da15a8110d29324a4417ba0f5f5",
+      "extraction_status": "identified",
+      "heading": "Nodal Agency is unable to carry out the interconnection study",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 18,
+      "page_start": 18,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:numbered_clause:18-18:1fb1aa676813ae38",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        18
+      ],
+      "text": "(a) Nodal Agency is unable to carry out the interconnection study \nto identify the requirement of augmentation to the existing \nISTS, if any, on account of Load Generation Balance or other \nassociated issues for enabling transfer of power over ISTS \nunder General Network Access.  \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:18-18:2243c74928e7bc00",
+      "clause_number": "(b)",
+      "confidence": "medium",
+      "content_sha256": "2243c74928e7bc00a32341bd412d8506dc6d53d7345f7aa04e5f33d6c65ecbe2",
+      "extraction_status": "identified",
+      "heading": "The identified au gmentation (with or without ATS) is not",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 18,
+      "page_start": 18,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:numbered_clause:18-18:1fb1aa676813ae38",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        18
+      ],
+      "text": "(b) The identified au gmentation (with or without ATS) is not \napproved by the authority competent to approve such \naugmentation.  \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:18-18:f869153bd5647efd",
+      "clause_number": "(c)",
+      "confidence": "medium",
+      "content_sha256": "f869153bd5647efda5e3b089cd61e34857a04c98bd1d420add9fbc2ac85b75cd",
+      "extraction_status": "identified",
+      "heading": "The closure of the application shall be in accordance with the",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 18,
+      "page_start": 18,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:numbered_clause:18-18:1fb1aa676813ae38",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        18
+      ],
+      "text": "(c) The closure of the application shall be in accordance with the \nDetailed Procedure to be formulated by the Nodal Agency in \nconsultation with the relevant stakeholders.” \n \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:18-18:b5c255fd58175e58",
+      "clause_number": "14",
+      "confidence": "medium",
+      "content_sha256": "b5c255fd58175e58504810c43c429e5961dd1b5d9c7000a0d7a847d4a8d0d20e",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulation 7.2 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 18,
+      "page_start": 18,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        18
+      ],
+      "text": "14. Amendment to Regulation 7.2 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:18-18:f855a722c3e04c90",
+      "clause_number": "14.1",
+      "confidence": "medium",
+      "content_sha256": "f855a722c3e04c903d49d8758633de6e3fa2a5beb5db01a7cbb79afccc5e20a8",
+      "extraction_status": "identified",
+      "heading": "The words “, or within 30 days from the a pproval of the identified",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 18,
+      "page_start": 18,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        18
+      ],
+      "text": "14.1. The words “, or within 30 days from the a pproval of the identified \naugmentation by the authority competent to approve such augmentation, \nwhichever is later ” shall be added at the end of the main paragraph of \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:section:18-18:1f13caed07d7fd5a",
+      "clause_number": "Regulation 7",
+      "confidence": "high",
+      "content_sha256": "1f13caed07d7fd5aa6158163483ea1e211500ef8d6ddfef92174f633a21abf72",
+      "extraction_status": "identified",
+      "heading": "2 of the Principal Regulations.",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 18,
+      "page_start": 18,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        18
+      ],
+      "text": "Regulation 7.2 of the Principal Regulations. \n \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:18-18:d54fffd57de99b74",
+      "clause_number": "15",
+      "confidence": "medium",
+      "content_sha256": "d54fffd57de99b746d408fb4ad31b1fd8fc4e4929f6424a774032a5349745920",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulation 9.3 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 18,
+      "page_start": 18,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        18
+      ],
+      "text": "15. Amendment to Regulation 9.3 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:18-19:3ffb9ca4380788c9",
+      "clause_number": "15.1",
+      "confidence": "medium",
+      "content_sha256": "3ffb9ca4380788c9c1061f1255b191b07de552a4284a9808eed9b6da32fab869",
+      "extraction_status": "identified",
+      "heading": "The words “18 months prior to the firm start date of Connectivity ” shall",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 19,
+      "page_start": 18,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        18,
+        19
+      ],
+      "text": "15.1. The words “18 months prior to the firm start date of Connectivity ” shall \nbe substituted with the wo rds “6 months prior to  the firm start date of [भाग III—खण् ड 4] भारत का रािपत्र : असाधारण   19 \nConnectivity” in sub Regulation 9.3.1 of Regulation 9.3 of the Principal \nRegulations. \n \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:19-19:cd7a75e9bfe135b5",
+      "clause_number": "15.2",
+      "confidence": "medium",
+      "content_sha256": "cd7a75e9bfe135b5552a10a3238b50d76d0fd9373919f3dc3038b068807fe36f",
+      "extraction_status": "identified",
+      "heading": "The f ollowing provisos shall be added under sub Regulation 9.3.5 of",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 19,
+      "page_start": 19,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        19
+      ],
+      "text": "15.2. The f ollowing provisos shall be added under sub Regulation 9.3.5 of \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:section:19-19:25f966f58377ceee",
+      "clause_number": "Regulation 9",
+      "confidence": "high",
+      "content_sha256": "25f966f58377ceee03d26e2ed002ffb16f277cb1bbd1b02bc51299280c48c599",
+      "extraction_status": "identified",
+      "heading": "3 of the Principal Regulations, as under:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 19,
+      "page_start": 19,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        19
+      ],
+      "text": "Regulation 9.3 of the Principal Regulations, as under: \n“Provided that a second source change shall be permitted with a fee of \nRs 20,000/MW (for the gross change of capacity of source) or Rs. 10 \nlakhs per application, whichever is higher: \n \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:proviso:19-19:347cf8598ced6b31",
+      "clause_number": "Provided further that",
+      "confidence": "high",
+      "content_sha256": "347cf8598ced6b31ac995f6ace2c3b355fbd612081f5312968152a3123827e60",
+      "extraction_status": "identified",
+      "heading": "in case the second source change requires change",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 19,
+      "page_start": 19,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:section:19-19:25f966f58377ceee",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        19
+      ],
+      "text": "Provided further that in case the second source change requires change \nof land parcel and one change of land parcel (as permitted in terms of \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:section:19-19:a18c58970ee378ed",
+      "clause_number": "Regulation 5",
+      "confidence": "high",
+      "content_sha256": "a18c58970ee378ed0c276a4ecd77ae2fe2605d324bd5328d932b017debe0a7ae",
+      "extraction_status": "identified",
+      "heading": "10) is already exhausted, the second change in land",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 19,
+      "page_start": 19,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        19
+      ],
+      "text": "Regulation 5.10) is already exhausted, the second change in land \nparcels shall be permitted with a combined fee of Rs. 25,000/MW (for \nthe gross change of capacity of source) or Rs. 10 lakhs per application, \nwhichever is higher:  \n \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:proviso:19-19:a6d80c84325673f0",
+      "clause_number": "Provided also",
+      "confidence": "high",
+      "content_sha256": "a6d80c84325673f0518eedf6df6aeebe8efd9d8311775d3bc9fe6b08e4082b3b",
+      "extraction_status": "identified",
+      "heading": "that the applicable fee shall be intimated by the Nodal",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 19,
+      "page_start": 19,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:section:19-19:a18c58970ee378ed",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        19
+      ],
+      "text": "Provided also that the applicable fee shall be intimated by the Nodal \nAgency along with the permission for source change, which shall be \nfurnished by the entity within fifteen (15) days of the date of such  \nintimation, failing which permission for change of source shall stand \nrevoked. \n \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:explanation:19-20:36be2ca9bacbab65",
+      "clause_number": "Illustration",
+      "confidence": "high",
+      "content_sha256": "36be2ca9bacbab6564614f964effe46554f4835e1947c58eba87ee5872f31e2d",
+      "extraction_status": "identified",
+      "heading": "Suppose an entity has been granted Connectivity for 400",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 20,
+      "page_start": 19,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:section:19-19:a18c58970ee378ed",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        19,
+        20
+      ],
+      "text": "Illustration: Suppose an entity has been granted Connectivity for 400 \nMW under clause (xi)(a) of Regulation 5.8 and has the Installed \ncapacity as 300 MW: Solar, 300 MW: Wind.  \nSuppose the entity seeks a first source change as 400 MW: Solar, \n200MW: Wind and 50MW: ESS. A fter the first source change, the \nentity shall have connectivity of 400MW with injection scheduling \nright for 400MW in solar hours and for 250MW during non-solar hours \n(considering 200 MW Wind and 50 MW ESS).  \nCase-1: Suppose the second change of source is  sought as: Installed \nCapacity: 500 MW Solar, 100 MW Wind and ESS 100 MW. In such \ncase the, gross change in source is 200 MW (|400-500| + |200-100| \n= 200 MW) and, the applicable fee shall be Rs 40 lakhs (200 X Rs \n20000) for such change. In case solar hour access shall be 400 MW \nand non- solar access shall be 200 MW, considering addition of 50 \nMW ESS \nCase-2 : Where both, i.e., land parcels change and source change, are \nrequired-  \nIn the above example, the applicable fee shall be Rs 50 lakhs (200 X \nRs 25000) for such a change.  \nNote: Approval of land parcel changes and source change shall be \nprocessed in terms of Regulation 5.10 and Regulation 9.3, \nrespectively.” \n 20  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART III—SEC.4] \n",
+      "unit_type": "explanation"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:20-20:79bed8ae03081131",
+      "clause_number": "16",
+      "confidence": "medium",
+      "content_sha256": "79bed8ae03081131473d1185b15e032e4fe593c1f6cadec8c3c69a08f8fa2fb3",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulations 11A of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 20,
+      "page_start": 20,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        20
+      ],
+      "text": "16. Amendment to Regulations 11A of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:20-20:cee075a3f390a116",
+      "clause_number": "16.1",
+      "confidence": "medium",
+      "content_sha256": "cee075a3f390a116ade122b369af10d07ac1400e916b53e1938872b0440443f0",
+      "extraction_status": "identified",
+      "heading": "The words “in-principle grant of Connectivity or” shall be inserted before",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 20,
+      "page_start": 20,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        20
+      ],
+      "text": "16.1. The words “in-principle grant of Connectivity or” shall be inserted before \nthe words “final grant of connectivity  has been intimated at an ISTS \nsubstation” in the first proviso to clause (1) of  Regulation 11A  of the \nPrincipal Regulations.  \n \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:20-20:d54f38cbd4565f28",
+      "clause_number": "16.2",
+      "confidence": "medium",
+      "content_sha256": "d54f38cbd4565f280be052ebab9cd86e1e6f6ffb62db2d98d763a115dc477d90",
+      "extraction_status": "identified",
+      "heading": "A new Clause, namely, clause  (1A) shall  be inserted after Clause (1) of",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 20,
+      "page_start": 20,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        20
+      ],
+      "text": "16.2. A new Clause, namely, clause  (1A) shall  be inserted after Clause (1) of \nRegulation 11A of the Principal Regulations, as under: \n“(1A) A  Connectivity Grantee  which is REGS (other than Hydro \ngenerating station) or ESS (excluding PSP) covered under clause \n(xi)(a) of Regulation 5.8 shall submit documents for land in terms \nof sub -clause (b) of clause (xi) of Regulation 5.8 of these \nregulations, within 60 days of the effective date of GNA , if not \nfurnished already in terms of sub -clause (iv) of clause (xi) (a) of \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:section:20-20:d1f0466c0f486e4c",
+      "clause_number": "Regulation 5",
+      "confidence": "high",
+      "content_sha256": "d1f0466c0f486e4ca8efe5fed9ce1ed35a972a906912209b971c18096b966e5d",
+      "extraction_status": "identified",
+      "heading": "8 of these regulations.”",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 20,
+      "page_start": 20,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        20
+      ],
+      "text": "Regulation 5.8 of these regulations.” \n \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:20-20:709d7598373f94a0",
+      "clause_number": "16.3",
+      "confidence": "medium",
+      "content_sha256": "709d7598373f94a03ba9a4e2710b496dec1609f06e970e25aca8ed0e497a9729",
+      "extraction_status": "identified",
+      "heading": "Clause (2) of Regulation 11A  of the Principal Regulation s shall be",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 20,
+      "page_start": 20,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        20
+      ],
+      "text": "16.3. Clause (2) of Regulation 11A  of the Principal Regulation s shall be \nsubstituted as under: \n“(2) A Connectivity Grantee  which is REGS (other than Hydro \ngenerating station), ESS (excluding PSP) or Renewable power park \ndeveloper shall  furnish the financial closure documents (copy of \nloan sanction letter or proof of first disbursal of loan amount or \ncopy of Board resolution, if internal funding is planned for 100% \nof the project cost, along with net  worth and other details as per \nthe Detailed Procedure to be issued by the Nodal Agency ) for the \ncapacity of such Connectivity, within 30 days of the effective date \nof GNA: \n \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:proviso:20-20:4414b90b0082700f",
+      "clause_number": "Provided that",
+      "confidence": "high",
+      "content_sha256": "4414b90b0082700f56e27212b16a019b3453a3f283c914d84ec732b8c27143c8",
+      "extraction_status": "identified",
+      "heading": "if the entity has already achieved the CoD of the full",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 20,
+      "page_start": 20,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:numbered_clause:20-20:709d7598373f94a0",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        20
+      ],
+      "text": "Provided that if the entity has already achieved the CoD of the full \ncapacity as on the last date of furnishing financial closure \ndocuments in terms of this Clause , such entity shall not be \nrequired to furnish the financial closure documents.” \n \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:20-20:7b213dcd22923b5e",
+      "clause_number": "16.4",
+      "confidence": "medium",
+      "content_sha256": "7b213dcd22923b5e3168adfa5bf35129f92c2effe5dcdf33bd91a37414a43ee5",
+      "extraction_status": "identified",
+      "heading": "The main paragraph of clause (4) of Regulation 11A  of the Principal",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 20,
+      "page_start": 20,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        20
+      ],
+      "text": "16.4. The main paragraph of clause (4) of Regulation 11A  of the Principal \nRegulations shall be substituted as under: \n“(4)  An entity, which has applied for Connectivity under clause (xi)(b) or \nclause (xi)(c) of Regulation 5.8 and has been issued in-principle or \nfinal grant of Connectivity, furnishes a PPA, as eligible under clause \n(xi)(a) of Regulation 5.8, ( entered into by itself or its subsidiary \ncompany or its Parent company or any other subsidiary of the \nParent company of such entity, as the case may be), either for part \ncapacity or full capacity, may apply to the Nodal Agency for \nconversion of its Connectivity under clause (xi)(b) or clause (xi)(c) of \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:section:20-21:42b2e6f8d531e2b5",
+      "clause_number": "Regulation 5",
+      "confidence": "high",
+      "content_sha256": "42b2e6f8d531e2b564948e2adbfbc71ff7fb3b2ec3f2c9e99d2c4c623153dc20",
+      "extraction_status": "identified",
+      "heading": "8 to clause (xi)(a) of Regulation 5.8, subject to the",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 21,
+      "page_start": 20,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        20,
+        21
+      ],
+      "text": "Regulation 5.8 to clause (xi)(a) of Regulation 5.8, subject to the \nfollowing:” \n [भाग III—खण् ड 4] भारत का रािपत्र : असाधारण   21 \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:21-21:65b0d3d73d1d86ea",
+      "clause_number": "16.5",
+      "confidence": "medium",
+      "content_sha256": "65b0d3d73d1d86eac66e842171a834b0958885817e37c673fe57e31c9a966d68",
+      "extraction_status": "identified",
+      "heading": "The words “LOA or” in the main paragraph of sub-clause (a) of clause (4)",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 21,
+      "page_start": 21,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        21
+      ],
+      "text": "16.5. The words “LOA or” in the main paragraph of sub-clause (a) of clause (4) \nof Regulation 11A of the Principal Regulations shall be deleted. \n \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:21-21:aaa6507648185e5f",
+      "clause_number": "16.6",
+      "confidence": "medium",
+      "content_sha256": "aaa6507648185e5f0bcfaf71ee080389ef7f51b349bc2e20765cb9a5ed3f9039",
+      "extraction_status": "identified",
+      "heading": "A new sub-clause (v) shall be added after sub -clause (iv) under clause",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 21,
+      "page_start": 21,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        21
+      ],
+      "text": "16.6. A new sub-clause (v) shall be added after sub -clause (iv) under clause \n(4)(c) of Regulation 11A of the Principal Regulations, as under: \n \n“(v) If Connectivity quantum remaining under Land route or Land BG \nroute after conversion to PPA route is less than 50 MW , such \nremaining quantum shall be treated as relinquished with return of \nConn-BG3 and Land BG, if any, for such relinquished quantum and \nConn-BG1 and Conn-BG2, as applicable, shall be retained against \nthe converted quantum of Connectivity.” \n \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:21-21:77367c509d138582",
+      "clause_number": "16.7",
+      "confidence": "medium",
+      "content_sha256": "77367c509d1385822a15e155e6a3c804358b1e2abdac790e05960187dd4f9b64",
+      "extraction_status": "identified",
+      "heading": "Two new sub-clauses, namely, sub-clause (h) and sub-clause (i) shall be",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 21,
+      "page_start": 21,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        21
+      ],
+      "text": "16.7. Two new sub-clauses, namely, sub-clause (h) and sub-clause (i) shall be \ninserted after sub -clause (g) under clause (4) of Regulation 11A of the \nPrincipal Regulations, as under: \n \n“(h) The conversion from Land route or Land BG route, to PPA route, shall \nbe in accordance with the provisions of clause (xi)(a) of Regulation \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:hierarchical_clause:21-21:b05a95c5d0d524d3",
+      "clause_number": "5.8",
+      "confidence": "medium",
+      "content_sha256": "b05a95c5d0d524d3ba288751559138e04a9400b05a8fcbe0fd0ccd830c83e1c1",
+      "extraction_status": "identified",
+      "heading": "including the provisions under clauses (i) to (iii) of the proviso to",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 21,
+      "page_start": 21,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:numbered_clause:21-21:77367c509d138582",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        21
+      ],
+      "text": "5.8 including the provisions under clauses (i) to (iii) of the proviso to \nclause (xi)(a) of Regulation 5.8 of these regulations. \n \n",
+      "unit_type": "hierarchical_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:ambiguous_item:21-21:733eae563641142f",
+      "clause_number": "(i)",
+      "confidence": "low",
+      "content_sha256": "733eae563641142f2671bd5afc29651847d88587dbfe9260283749666a516e96",
+      "extraction_status": "ambiguous",
+      "heading": "An entity may seek conversion of route of multiple applications under",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 21,
+      "page_start": 21,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "Ambiguous Roman/alphabetic item; hierarchy intentionally not assigned."
+      ],
+      "source_page_numbers": [
+        21
+      ],
+      "text": "(i) An entity may seek conversion of route of multiple applications under \nLand BG route or Land route (including enhancement application) as \nan application under PPA route, where such multiple applications \nhave been granted at the same terminal bay  or same substation . \nSuch conversion shall be in terms of clause (ii) of Proviso to clause \n(xi)(a) of Regulation 5.8 and clause (4) of Regulation 11A of these \nregulations.” \n \n",
+      "unit_type": "ambiguous_item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:21-22:0eb077aea3af5a8f",
+      "clause_number": "16.8",
+      "confidence": "medium",
+      "content_sha256": "0eb077aea3af5a8f1bfc0b1c4d8476eabfb9b43537815931cf5503197de838c6",
+      "extraction_status": "identified",
+      "heading": "Clause (5) of Regulation 11A of the Principal Regulations shall be",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 22,
+      "page_start": 21,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        21,
+        22
+      ],
+      "text": "16.8. Clause (5) of Regulation 11A of the Principal Regulations shall be \nsubstituted as under: \n \n“(5) The conditions subsequent to the intimation of in-principle grant \nof Connectivity or final grant of Connectivity, required to be \ncompleted under Regulation 11A and achieving COD shall be met, \neither by the entity to which the in -principle or final grant of \nConnectivity is issued, or by its Parent company or its subsidiary \ncompany(ies) or by any other subsidiary company(ies) of the Parent \ncompany of such entity, as the case may be. All the responsibilities \nunder these regulations shall continue to be with the entity to \nwhich in -principle or  final grant of Connectivity  is issued , \nincluding submission of documents inter -alia for PPA or Land or \nFinancial closure as applicable. The documents required to be \nsubmitted t o the Nodal Agency shall include an authorisation \nissued by the entity in whose name the documents of PPA or Land \nor Financial Closure or COD are furnished, enabling the entity \nwhich is issued in-principle or final grant of Connectivity to furnish \nthe same to the Nodal Agency.” 22  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART III—SEC.4] \n \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:22-22:2e54c96e995e399b",
+      "clause_number": "16.9",
+      "confidence": "medium",
+      "content_sha256": "2e54c96e995e399b0b9048fa41caec756ffc44636cce96789b51486b72dce842",
+      "extraction_status": "identified",
+      "heading": "Following words shall be inserted after the words “Clause (1) of Regulation",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 22,
+      "page_start": 22,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        22
+      ],
+      "text": "16.9. Following words shall be inserted after the words “Clause (1) of Regulation \n11A of these regulations,” in Clause (1) of Regulation 11B of the Principal \nRegulations: \n“or an entity covered under clause (xi (a)) of Regulation 5.8 , fails to \nsubmit the documents in accordance with clause (1A) of Regulation 11A \nof these regulations,” \n \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:22-22:cb89cedf6d4f83a4",
+      "clause_number": "17",
+      "confidence": "medium",
+      "content_sha256": "cb89cedf6d4f83a43d54695fa2aba38e54262ac6ff6785bdc0b38e9e2bfc10bd",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulations 15.1 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 22,
+      "page_start": 22,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        22
+      ],
+      "text": "17. Amendment to Regulations 15.1 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:22-22:75c057fd0e26d240",
+      "clause_number": "17.1",
+      "confidence": "medium",
+      "content_sha256": "75c057fd0e26d2407cbe30861edb8b9f6bf02795e85a5410560c2c595b18320c",
+      "extraction_status": "identified",
+      "heading": "The words “and 15.3” shall be substituted with the words “to 15.5” in the",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 22,
+      "page_start": 22,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        22
+      ],
+      "text": "17.1. The words “and 15.3” shall be substituted with the words “to 15.5” in the \nmain paragraph of Regulation 15.1 of the Principal Regulations. \n \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:22-22:7bda78abe3bbad5d",
+      "clause_number": "18",
+      "confidence": "medium",
+      "content_sha256": "7bda78abe3bbad5dbdb860530a93faa05bd9e2ac9166420909e7d457fe9efbf8",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulations 15.3 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 22,
+      "page_start": 22,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        22
+      ],
+      "text": "18. Amendment to Regulations 15.3 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:22-22:a2498ebd5a9e9dbb",
+      "clause_number": "18.1",
+      "confidence": "medium",
+      "content_sha256": "a2498ebd5a9e9dbb74b270f7edecbcbee05366c93d1f9f9c5ea73612f526b04a",
+      "extraction_status": "identified",
+      "heading": "The words “implementing the REGS (whose documents were furnished by",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 22,
+      "page_start": 22,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        22
+      ],
+      "text": "18.1. The words “implementing the REGS (whose documents were furnished by \nthe Connectivity Grantee for meeting compliance of Financial Closure and \nCOD under Regulation 11A(5) of these regulations)” shall be substituted \nwith the words “achieving the CoD” in the main paragraph of Regulation \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:hierarchical_clause:22-22:03061d2cf97deba0",
+      "clause_number": "15.3",
+      "confidence": "medium",
+      "content_sha256": "03061d2cf97deba0f2ec2c51513b20525dbf3a6757517293433f953e375eb78f",
+      "extraction_status": "identified",
+      "heading": "of the Principal Regulations.",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 22,
+      "page_start": 22,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:numbered_clause:22-22:a2498ebd5a9e9dbb",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        22
+      ],
+      "text": "15.3 of the Principal Regulations. \n \n",
+      "unit_type": "hierarchical_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:22-22:5b3c1a5d3d4b7d82",
+      "clause_number": "19",
+      "confidence": "medium",
+      "content_sha256": "5b3c1a5d3d4b7d82d965f19a3ab51657ef8791bd5252af6726e10c19a88e95bc",
+      "extraction_status": "identified",
+      "heading": "New Regulations 15.4 and 15.5",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 22,
+      "page_start": 22,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        22
+      ],
+      "text": "19. New Regulations 15.4 and 15.5 \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:22-22:e20738ea30ec0b5b",
+      "clause_number": "19.1",
+      "confidence": "medium",
+      "content_sha256": "e20738ea30ec0b5b981d37cb19de8fa0c5e77ef18b7a5198da0cd6fa942e358a",
+      "extraction_status": "identified",
+      "heading": "Two new Regulations, namely, Regulation 15.4 and Regulation 15.5 shall",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 22,
+      "page_start": 22,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        22
+      ],
+      "text": "19.1. Two new Regulations, namely, Regulation 15.4 and Regulation 15.5 shall \nbe added after Regulation 15.3 of the Principal Regulations, as under: \n“15.4 The Regulations 15.1 to 15.3 of these regulations shall be subject \nto the permitted change in control under clause (6) of Regulation \n11A of these regulations. \n \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:hierarchical_clause:22-22:4cf5c2b266ab2819",
+      "clause_number": "15.5",
+      "confidence": "medium",
+      "content_sha256": "4cf5c2b266ab2819d5fb93e36d851f40cb37129194578aa992ca88f2abb9b8ac",
+      "extraction_status": "identified",
+      "heading": "If the generating station or ESS which has achieved COD is",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 22,
+      "page_start": 22,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:numbered_clause:22-22:e20738ea30ec0b5b",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        22
+      ],
+      "text": "15.5  If the generating station or ESS which has achieved COD is \ntransferred to or acquired by another entity, the Connectivity for \nsuch generating station or ESS which has achieved COD shall also \nbe transferred to the entity to whom the generating station or ESS \nhas been transferred  to or acquired by . In case Conn -BGs are \nsubsisting, the generating station or ESS may substitute Conn -\nBGs in the name of the entity to whom such generating station or \nESS has been transferred  to or acquired by . The Nodal Agency \nshall carry out consequential changes in the Connectivity \nAgreement to incorporate such transfer.” \n \n",
+      "unit_type": "hierarchical_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:22-22:c9ad3ed2823762bb",
+      "clause_number": "20",
+      "confidence": "medium",
+      "content_sha256": "c9ad3ed2823762bbf306244bf68b07a0945fbca95a4b023b97ff8fbbaaeac9be",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulations 16.2 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 22,
+      "page_start": 22,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        22
+      ],
+      "text": "20. Amendment to Regulations 16.2 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:22-22:5989c60941e3bc6e",
+      "clause_number": "20.1",
+      "confidence": "medium",
+      "content_sha256": "5989c60941e3bc6ed323eee877da2740d16e3bb5b0fc50aec1485b18a156a239",
+      "extraction_status": "identified",
+      "heading": "The words “in five equal parts over five years  corresponding to the",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 22,
+      "page_start": 22,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        22
+      ],
+      "text": "20.1. The words “in five equal parts over five years  corresponding to the  \ngeneration” shall be substituted with the words “within one week after \nexpiry of one year  from the declaration of COD of the corresponding ” in \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:section:22-23:2b2ee6e00d985bea",
+      "clause_number": "Regulation 16",
+      "confidence": "high",
+      "content_sha256": "2b2ee6e00d985beac7fb502bf743675c10638d6a4406dfa5f0ecf4faec8dda19",
+      "extraction_status": "identified",
+      "heading": "2 of the Principal Regulations.",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 23,
+      "page_start": 22,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        22,
+        23
+      ],
+      "text": "Regulation 16.2 of the Principal Regulations. \n \n [भाग III—खण् ड 4] भारत का रािपत्र : असाधारण   23 \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:23-23:2c82f24d41cc74a7",
+      "clause_number": "21",
+      "confidence": "medium",
+      "content_sha256": "2c82f24d41cc74a7eb264e6b98850d7e1cc091bd3535986ed8da6f2a581fa29c",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulation 17.1 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 23,
+      "page_start": 23,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        23
+      ],
+      "text": "21. Amendment to Regulation 17.1 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:23-23:3c8c61f778b4da05",
+      "clause_number": "21.1",
+      "confidence": "medium",
+      "content_sha256": "3c8c61f778b4da058d64a2ca17f64b67709c05c0f9c4a8005949cb2d1d65a249",
+      "extraction_status": "identified",
+      "heading": "Clause (iv) under Regulation 17.1 of the Principal Regulation s shall be",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 23,
+      "page_start": 23,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        23
+      ],
+      "text": "21.1. Clause (iv) under Regulation 17.1 of the Principal Regulation s shall be \ndeleted. \n \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:23-23:96242bbdeb915cf2",
+      "clause_number": "22",
+      "confidence": "medium",
+      "content_sha256": "96242bbdeb915cf233a03d69301bc0727bf04e98da196ff3bf21410ccad71930",
+      "extraction_status": "identified",
+      "heading": "New Regulation 17.5 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 23,
+      "page_start": 23,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        23
+      ],
+      "text": "22. New Regulation 17.5 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:23-23:2c5d03c72f848c0a",
+      "clause_number": "22.1",
+      "confidence": "medium",
+      "content_sha256": "2c5d03c72f848c0a393af70cad33d52ce37231aa5b06a84a28104101487aee00",
+      "extraction_status": "identified",
+      "heading": "A new Regulation, namely, Regulation 17.5 , shall be added after",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 23,
+      "page_start": 23,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        23
+      ],
+      "text": "22.1. A new Regulation, namely, Regulation 17.5 , shall be added after \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:section:23-23:0dc002274a694a60",
+      "clause_number": "Regulation 17",
+      "confidence": "high",
+      "content_sha256": "0dc002274a694a6038c229e4faf726e32f99c1f58871edef5bcaba50c1648beb",
+      "extraction_status": "identified",
+      "heading": "4 of the Principal Regulations, as under:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 23,
+      "page_start": 23,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        23
+      ],
+      "text": "Regulation 17.4 of the Principal Regulations, as under: \n \n “17.5 Dual Connection for drawee entities:  to the ISTS and intra-\nstate transmission system or distribution system  \n \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:subclause:23-23:a846cc002fb79659",
+      "clause_number": "(1)",
+      "confidence": "medium",
+      "content_sha256": "a846cc002fb79659c17ea78a7c115600bd89343561c944b0ceb68ff93ad292a3",
+      "extraction_status": "identified",
+      "heading": "A drawee entity having connectivity to an intra-State transmission",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 23,
+      "page_start": 23,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:section:23-23:0dc002274a694a60",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        23
+      ],
+      "text": "(1) A drawee entity having connectivity to an intra-State transmission \nsystem or distribution system may seek to connect to ISTS directly as \nan applicant under Regulation 17.1(iii), for part qu antum (not less \nthan 50MW) or full quantum of the  drawal capacity for which it is \nalready having Connectivity  to an intra-state transmission system or \ndistribution system along with consent of the concerned STU and \nDistribution Licensee, as applicable, clearly specifying the quantum of \nConnectivity to STU or Distribution system, as the case may be.  Such \nan entity shall continue to pay the applicable charges under the Act \nand regulations framed therein  for both the connections . Such \napplicable charges may include Cross Subsidy Surcharge (CSS), \nadditional surcharge, transmission charges, wheeling charges, \nstandby charges, or any other charges approved by the Appropriate \nCommission. The concerned STU and Distribution Licensee may \nprocess the application for consent in a time-bound manner such that \nopen access is facilitated. \n \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:subclause:23-23:07101d6ac0f736ce",
+      "clause_number": "(2)",
+      "confidence": "medium",
+      "content_sha256": "07101d6ac0f736cece6dafe9ceb914b7373d37dad635e058340e48a7021344d4",
+      "extraction_status": "identified",
+      "heading": "A GNA grantee covered under Regulation 17.1(iii) of these regulations",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 23,
+      "page_start": 23,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:section:23-23:0dc002274a694a60",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        23
+      ],
+      "text": "(2) A GNA grantee covered under Regulation 17.1(iii) of these regulations \nmay get connected to the intra -state tr ansmission system or the \ndistribution system for part quantum or full quantum of GNA granted \nunder Regulation 17.1(iii) of these regulations, in terms of the \nconcerned State Regulations , after obtaining consent of the Nodal \nAgency that such a connection is  technically feasible and subject to \npayment of applicable charges under the Act and regulations framed \ntherein for both the connections . Such entity shall confirm  the \nquantum of Connectivity to STU or the Distribution system, as the \ncase may be, to the nodal agency.  \n \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:subclause:23-23:1b9debed1b21b775",
+      "clause_number": "(3)",
+      "confidence": "medium",
+      "content_sha256": "1b9debed1b21b7755af3610385c6c5b486690776b6fbc2c5e2064a514e907650",
+      "extraction_status": "identified",
+      "heading": "The provisions under clauses (1) and (2) of this Regulation shall not",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 23,
+      "page_start": 23,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:section:23-23:0dc002274a694a60",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        23
+      ],
+      "text": "(3) The provisions under clauses (1) and (2) of this Regulation shall not \nbe applicable to entities having GNA RE unless GNARE is converted to \nGNA.” \n \n \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:23-23:90c586f8b095f52f",
+      "clause_number": "23",
+      "confidence": "medium",
+      "content_sha256": "90c586f8b095f52f642c50beb3d1f5256eafaa01b203e08eb62e2a51e9b560f1",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulation 20.2 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 23,
+      "page_start": 23,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        23
+      ],
+      "text": "23. Amendment to Regulation 20.2 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:23-24:3d32afc19e2812b7",
+      "clause_number": "23.1",
+      "confidence": "medium",
+      "content_sha256": "3d32afc19e2812b7d871695427f64b03d96d803fbf37ebe7b3dc5cba3e07697a",
+      "extraction_status": "identified",
+      "heading": "Regulation 20.2 of the Principal Regulations shall be deleted.",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 24,
+      "page_start": 23,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        23,
+        24
+      ],
+      "text": "23.1. Regulation 20.2 of the Principal Regulations shall be deleted. \n \n \n \n 24  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART III—SEC.4] \n \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:24-24:50b154eb7e8b1a52",
+      "clause_number": "24",
+      "confidence": "medium",
+      "content_sha256": "50b154eb7e8b1a527d08542fa23cbc4407c020083d20e60ebb64b7d49530d6b9",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulation 22.2 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 24,
+      "page_start": 24,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        24
+      ],
+      "text": "24. Amendment to Regulation 22.2 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:24-24:c1c344eeb0bbc028",
+      "clause_number": "24.1",
+      "confidence": "medium",
+      "content_sha256": "c1c344eeb0bbc028a4513d82edeb2ff4ac03fc8d8b2c6246aad92600b1306e30",
+      "extraction_status": "identified",
+      "heading": "The words “Regulation 16” shall be substituted with the words",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 24,
+      "page_start": 24,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        24
+      ],
+      "text": "24.1. The words “Regulation 16” shall be substituted with the words \n“Regulations 16.1 to 16.4” in clause (b -ii) of Regulation 22.2 of the \nPrincipal Regulations. \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:24-24:f69f2ad436492694",
+      "clause_number": "24.2",
+      "confidence": "medium",
+      "content_sha256": "f69f2ad4364926943e8bd488786850327ab2a95ef3569d518df0529cc1539fcc",
+      "extraction_status": "identified",
+      "heading": "Clause (c) of Regulation 22.2 of the Principal Regulations shall be deleted.",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 24,
+      "page_start": 24,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        24
+      ],
+      "text": "24.2. Clause (c) of Regulation 22.2 of the Principal Regulations shall be deleted. \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:24-24:f1926a5c2965c732",
+      "clause_number": "24.3",
+      "confidence": "medium",
+      "content_sha256": "f1926a5c2965c73224f8686867be7fe5c82f943d395c0dd750f97bf85d23a261",
+      "extraction_status": "identified",
+      "heading": "Main paragraph of clause (d) of Regulation 22.2 of the Principal",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 24,
+      "page_start": 24,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        24
+      ],
+      "text": "24.3. Main paragraph of clause (d) of Regulation 22.2 of the Principal \nRegulations shall be substituted as under: \n“(d) Entities covered under Regulation 4.1 and clause (iii) of Regulation \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:hierarchical_clause:24-24:045b9943f6b53a6a",
+      "clause_number": "17.1",
+      "confidence": "medium",
+      "content_sha256": "045b9943f6b53a6add61713260dcc3c0673b35ccd7ce85addbcde3239111e35d",
+      "extraction_status": "identified",
+      "heading": "of these regulations shall furnish one-time GNA charge of Rs. One",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 24,
+      "page_start": 24,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:numbered_clause:24-24:f1926a5c2965c732",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        24
+      ],
+      "text": "17.1 of these regulations shall furnish one-time GNA charge of Rs. One \nlakh per MW for the quantum of GNA within 15 days of the effective date \nof the GNA. In case such charges are not furnished by the entity within \nthe specified timeline, the same shall be recovered by encashment of \nConn-BG1, Conn-BG2 and Conn-BG3 as required. In case no Conn-BGs \nare subsisting, and the entity does not furnish the required charges, \nsuch entity shall n ot be eligible for carrying out any transactions with \nthe Grid till the charges are furnished by the entity. The proceeds of \nsuch one -time GNA charge shall be used for reducing Monthly \nTransmission Charges under the Sharing Regulations:” \n \n",
+      "unit_type": "hierarchical_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:24-24:b1ec9a1fd2b7c978",
+      "clause_number": "25",
+      "confidence": "medium",
+      "content_sha256": "b1ec9a1fd2b7c97884627031c3bfd3014747116968b429e74908dfcdd0f5c0ca",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulation 22.4 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 24,
+      "page_start": 24,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        24
+      ],
+      "text": "25. Amendment to Regulation 22.4 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:24-24:f1fd38a4c75ff945",
+      "clause_number": "25.1",
+      "confidence": "medium",
+      "content_sha256": "f1fd38a4c75ff9452f682bf33b155e534cdb90414c79423ea5fb73819b40ddbc",
+      "extraction_status": "identified",
+      "heading": "A new proviso shall be added after the second proviso to clause (a) of",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 24,
+      "page_start": 24,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        24
+      ],
+      "text": "25.1. A new proviso shall be added after the second proviso to clause (a) of \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:section:24-24:93b436c53ea702d3",
+      "clause_number": "Regulation 22",
+      "confidence": "high",
+      "content_sha256": "93b436c53ea702d3ef73236de1506988588b0b699e6c29d304427dc1877c4d3a",
+      "extraction_status": "identified",
+      "heading": "4 of the Principal Regulations, as under:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 24,
+      "page_start": 24,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        24
+      ],
+      "text": "Regulation 22.4 of the Principal Regulations, as under: \n“Provided also that in case an element of augmentation or terminal \nbay is executed under Regulated Tariff Mechanism  mode, and the \nlicensee implementing such element has approached CTU for \ncompletion certificate under Regulation 27(1)(c) of the Grid Code, for \npurpose of deemed COD, the Nodal Agency shall consider the date of \nissuance of certificate of completion by CTU under the Grid Code for \nsuch element for the purpose of date of effectiveness of the GNA, \nwhich shall be subject to revision as decided while approving such \ndeemed COD by the Commission.” \n \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:24-24:363632b9680d92cd",
+      "clause_number": "26",
+      "confidence": "medium",
+      "content_sha256": "363632b9680d92cd877e6978c436a99dcb7f29a100db336dd2af12c30262f4d3",
+      "extraction_status": "identified",
+      "heading": "New Regulation 23A",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 24,
+      "page_start": 24,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        24
+      ],
+      "text": "26. New Regulation 23A \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:24-24:d495b7dfa69cd827",
+      "clause_number": "26.1",
+      "confidence": "medium",
+      "content_sha256": "d495b7dfa69cd8271742e60f8ba0c69c9e5a7ece43bc9533560a75878d7bf80e",
+      "extraction_status": "identified",
+      "heading": "A new Regulation, namely, Regulation 23A , shall be added after",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 24,
+      "page_start": 24,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        24
+      ],
+      "text": "26.1. A new Regulation, namely, Regulation 23A , shall be added after \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:section:24-24:a61175157ec7032e",
+      "clause_number": "Regulation 23",
+      "confidence": "high",
+      "content_sha256": "a61175157ec7032e8543ebc1e911cf5b7e845f260f087c7f3a0df0c46b94bdea",
+      "extraction_status": "identified",
+      "heading": "3 of the Principal Regulations, as under:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 24,
+      "page_start": 24,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        24
+      ],
+      "text": "Regulation 23.3 of the Principal Regulations, as under: \n“23A  Transfer of GNA  \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:24-25:125c745f11c34024",
+      "clause_number": "(a)",
+      "confidence": "medium",
+      "content_sha256": "125c745f11c34024e967ad9749170564bf1b6246323f863b1663f3e9e325be45",
+      "extraction_status": "identified",
+      "heading": "An entity, may seek transfer of GNA, which has been granted GNA",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 25,
+      "page_start": 24,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:section:24-24:a61175157ec7032e",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        24,
+        25
+      ],
+      "text": "(a) An entity, may seek transfer of GNA, which has been granted GNA \nunder clauses (ii) to (v) of Regulation 17.1 of these re gulations, \nfor drawal at a single point for identified load (specified in the \nGNA grant), where such load is connected to the intrastate \ntransmission system or distribution system or ISTS, and where \nsuch load is itself transferred to or acquired by another  entity. \nThe GNA shall be transferred to such new entity owning the load, \nsubject to the condition that such transfer shall be permitted only \nafter the GNA is effective. [भाग III—खण् ड 4] भारत का रािपत्र : असाधारण   25 \n \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:25-25:b8c0a62f95769090",
+      "clause_number": "(b)",
+      "confidence": "medium",
+      "content_sha256": "b8c0a62f95769090e0c1cc151903573e374bd85335c3d5d32d194e1ed49697ce",
+      "extraction_status": "identified",
+      "heading": "In case STU has been granted GNA under clause (i) of Regulation",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 25,
+      "page_start": 25,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:section:24-24:a61175157ec7032e",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        25
+      ],
+      "text": "(b) In case STU has been granted GNA under clause (i) of Regulation \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:hierarchical_clause:25-25:87ce0b660550e23f",
+      "clause_number": "17.1",
+      "confidence": "medium",
+      "content_sha256": "87ce0b660550e23f539c57d290e8523e1365ebff1c8fd19ef7b77f2f357ba5a1",
+      "extraction_status": "identified",
+      "heading": "of these regulat ions on behalf of an entity, for drawal at a",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 25,
+      "page_start": 25,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:section:24-24:a61175157ec7032e",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        25
+      ],
+      "text": "17.1 of these regulat ions on behalf of an entity, for drawal at a \nsingle point for identified load (specified in the GNA grant), and \nwhere such load is itself transferred to or acquired by another \nentity, such entity, through STU, may seek transfer of GNA to the \nnew entity owning such load, after GNA is effective. \n \n",
+      "unit_type": "hierarchical_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:25-25:7a3d2440bdfb03ca",
+      "clause_number": "(c)",
+      "confidence": "medium",
+      "content_sha256": "7a3d2440bdfb03ca03eee7acb880e092afcb7df970508dc4845b19847e6af054",
+      "extraction_status": "identified",
+      "heading": "An entity, may seek transfer of GNA, which has been granted GNA",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 25,
+      "page_start": 25,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:hierarchical_clause:25-25:87ce0b660550e23f",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        25
+      ],
+      "text": "(c) An entity, may seek transfer of GNA, which has been granted GNA \nunder clause (vi) of Regulation 17.1 of these regulations, and \nwhere such generating station or ESS i s transferred to or \nacquired by another entity. The GNA shall be transferred to such \nnew entity owning the generating station or ESS, subject to the \ncondition that such transfer shall be permitted only after the \ngenerating station or ESS has declared commercial operation and \nthe GNA is effective. \n \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:25-25:d21d52d7a66ca44f",
+      "clause_number": "(d)",
+      "confidence": "medium",
+      "content_sha256": "d21d52d7a66ca44fc6424f2c3009f8c28d0d63b049552fec62d537f4aac4e886",
+      "extraction_status": "identified",
+      "heading": "Such transfer shall be processed after clearing all dues, if any, by",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 25,
+      "page_start": 25,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:hierarchical_clause:25-25:87ce0b660550e23f",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        25
+      ],
+      "text": "(d) Such transfer shall be processed after clearing all dues, if any, by \nthe entity to whom GNA was granted. \n \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:25-25:72ebe3c6ddb6193e",
+      "clause_number": "(e)",
+      "confidence": "medium",
+      "content_sha256": "72ebe3c6ddb6193e89abc4cce003db4cb526f12e437eee44bd96bf1b8ecdefde",
+      "extraction_status": "identified",
+      "heading": "Conn-BGs shall be substituted in the name of the entity to whom",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 25,
+      "page_start": 25,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:hierarchical_clause:25-25:87ce0b660550e23f",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        25
+      ],
+      "text": "(e) Conn-BGs shall be substituted in the name of the entity to whom \nsuch GNA is sought to be transferred.  \n \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:25-25:3d4ef8a06862443b",
+      "clause_number": "(f)",
+      "confidence": "medium",
+      "content_sha256": "3d4ef8a06862443b85be85b9938e118e8f6327d06866282aafef4e6aea300ac5",
+      "extraction_status": "identified",
+      "heading": "The Nodal Agency shall carry out consequential changes in the",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 25,
+      "page_start": 25,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:hierarchical_clause:25-25:87ce0b660550e23f",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        25
+      ],
+      "text": "(f) The Nodal Agency shall carry out consequential changes in the \nGNA Agreement to incorporate such transfer, as applicable.” \n \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:25-25:f7decbe84abd5d02",
+      "clause_number": "27",
+      "confidence": "medium",
+      "content_sha256": "f7decbe84abd5d026ef3fc36fc756d537fac7f089f266786d2c780c528c830c5",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulation 26.1 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 25,
+      "page_start": 25,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        25
+      ],
+      "text": "27. Amendment to Regulation 26.1 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:25-25:37ed8c30c44625f7",
+      "clause_number": "27.1",
+      "confidence": "medium",
+      "content_sha256": "37ed8c30c44625f79ee60747876f22384ec5166f5fbbb454ee11409d9e158559",
+      "extraction_status": "identified",
+      "heading": "Clause (b) of Regulation 26.1 of the Principal Regulation s shall be",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 25,
+      "page_start": 25,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        25
+      ],
+      "text": "27.1. Clause (b) of Regulation 26.1 of the Principal Regulation s shall be \nsubstituted as under: \n“(b) Trading licensee on behalf of (i) buyer(s) covered under clause (a) \nof this Regulation, or (ii) an injecting entity or ESS connected to an \nintra-State transmission system or distribution system for the \npurpose of injection into ISTS, or (iii) an entity covered under clause \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:25-25:f232ea01ee714b6c",
+      "clause_number": "(e)",
+      "confidence": "medium",
+      "content_sha256": "f232ea01ee714b6c37378ed89c5882e4e40daa63b91b86167c95367c888f460e",
+      "extraction_status": "identified",
+      "heading": "of this Regulation.”",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 25,
+      "page_start": 25,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:numbered_clause:25-25:37ed8c30c44625f7",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        25
+      ],
+      "text": "(e) of this Regulation.” \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:25-25:33abb7e35a380f9b",
+      "clause_number": "27.2",
+      "confidence": "medium",
+      "content_sha256": "33abb7e35a380f9bab93bde0b924163c075b154439c8f94359b2ab7afc1b10c0",
+      "extraction_status": "identified",
+      "heading": "The words “, or (iii) an injecting entity or ESS connected to an intra-State",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 25,
+      "page_start": 25,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        25
+      ],
+      "text": "27.2. The words “, or (iii) an injecting entity or ESS connected to an intra-State \ntransmission system or distribution system for the purpose of injection \ninto ISTS, or (iv) an entity covered under clause (e) of this Regulation” \nshall be added at the end of clause (c) of Regulation 26.1 of the Principal  \nRegulations. \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:25-25:1588f527df838a43",
+      "clause_number": "27.3",
+      "confidence": "medium",
+      "content_sha256": "1588f527df838a439647d35336e6fd0668a58d402cce669de868087a7cf7b5ff",
+      "extraction_status": "identified",
+      "heading": "The words “Regulation 5.11” shall be substituted with the words",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 25,
+      "page_start": 25,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        25
+      ],
+      "text": "27.3. The words “Regulation 5.11” shall be substituted with the words \n“Regulation 4.7 or Regulation 5.11” in the main paragraph of clause (e) of \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:section:25-25:7e8cc2ee82024654",
+      "clause_number": "Regulation 26",
+      "confidence": "high",
+      "content_sha256": "7e8cc2ee82024654be04fd5b2a5aca6ee94bce7ef8e59f2f0de0db0b7e126116",
+      "extraction_status": "identified",
+      "heading": "1 of the Principal Regulations.",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 25,
+      "page_start": 25,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        25
+      ],
+      "text": "Regulation 26.1 of the Principal Regulations. \n \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:25-25:856293b10eb9cbd8",
+      "clause_number": "28",
+      "confidence": "medium",
+      "content_sha256": "856293b10eb9cbd8d2e0fa92e3d3d8b62ae9f3202a154b36c6e9f6bc6880d05a",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulation 28.5 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 25,
+      "page_start": 25,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        25
+      ],
+      "text": "28. Amendment to Regulation 28.5 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:25-26:43a45231a9892480",
+      "clause_number": "28.1",
+      "confidence": "medium",
+      "content_sha256": "43a45231a9892480916c9eb6cfdd69d2f3c61c2b77cccb1080712f3ce6fe79a4",
+      "extraction_status": "identified",
+      "heading": "The proviso  to sub -clause (iv) of clause (a) of Regulation 28.5 of the",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 26,
+      "page_start": 25,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        25,
+        26
+      ],
+      "text": "28.1. The proviso  to sub -clause (iv) of clause (a) of Regulation 28.5 of the \nPrincipal Regulations shall be deleted. 26  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART III—SEC.4] \n \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:26-26:6fa0d8f6224caeba",
+      "clause_number": "29",
+      "confidence": "medium",
+      "content_sha256": "6fa0d8f6224caeba9be024f42492e115c82620f115e4454f6e004f98d9e99f28",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulation 37.6 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 26,
+      "page_start": 26,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        26
+      ],
+      "text": "29. Amendment to Regulation 37.6 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:26-26:3eaf6598857233a4",
+      "clause_number": "29.1",
+      "confidence": "medium",
+      "content_sha256": "3eaf6598857233a43d3e1ee284251aa82fd95a94695aac42e3b63a8330f6b622",
+      "extraction_status": "identified",
+      "heading": "The words “ in five equal parts over the next five years starting from th e",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 26,
+      "page_start": 26,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        26
+      ],
+      "text": "29.1. The words “ in five equal parts over the next five years starting from th e \nyear when such GNA becomes effective” shall be substituted with the \nwords “within one week after expiry of one year from the date of \neffectiveness of GNA” in the main paragraph of subclauses (a) and (b) of \nclause (1) and in the main paragraph of clause ( 2) of Regulation 37.6 of \nthe Principal Regulations. \n \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:26-26:04b93966d5339446",
+      "clause_number": "30",
+      "confidence": "medium",
+      "content_sha256": "04b93966d53394468db47a1ca713184558f87898db4cf038e2d701dd7b51c23c",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulation 37.10 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 26,
+      "page_start": 26,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        26
+      ],
+      "text": "30. Amendment to Regulation 37.10 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:26-26:2493b1bfefa40de3",
+      "clause_number": "30.1",
+      "confidence": "medium",
+      "content_sha256": "2493b1bfefa40de34c7e5f9a985a3180cc53808847a870c5f77f767183ed0ba9",
+      "extraction_status": "identified",
+      "heading": "The word “Connection  Agreement” shall be substituted with the word",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 26,
+      "page_start": 26,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        26
+      ],
+      "text": "30.1. The word “Connection  Agreement” shall be substituted with the word \n“Connectivity Agreement” in sub -clauses (i), (ii) and (iii) of clause (b) of \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:section:26-26:1628500aa57a4540",
+      "clause_number": "Regulation 37",
+      "confidence": "high",
+      "content_sha256": "1628500aa57a45409677fefa0ffd3b2598314be50e8fa09dfa2951da21735060",
+      "extraction_status": "identified",
+      "heading": "10 of the Principal Regulations.",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 26,
+      "page_start": 26,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        26
+      ],
+      "text": "Regulation 37.10 of the Principal Regulations. \n \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:26-26:a743883bbeb0bbb4",
+      "clause_number": "31",
+      "confidence": "medium",
+      "content_sha256": "a743883bbeb0bbb4af395eb1b38d7b57efb7ac4bf8e6f2ec64a96751c87d6744",
+      "extraction_status": "identified",
+      "heading": "New Regulation 37.11",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 26,
+      "page_start": 26,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        26
+      ],
+      "text": "31. New Regulation 37.11 \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:26-26:9b3fbd99f0c85ab3",
+      "clause_number": "31.1",
+      "confidence": "medium",
+      "content_sha256": "9b3fbd99f0c85ab318fbf5b5542b64e719daa1d3b4bc24486439dce7ccbefd40",
+      "extraction_status": "identified",
+      "heading": "A new Regulation, namely, Regulation 37.11 , shall be added after",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 26,
+      "page_start": 26,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        26
+      ],
+      "text": "31.1. A new Regulation, namely, Regulation 37.11 , shall be added after \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:section:26-26:211cd93de69201bb",
+      "clause_number": "Regulation 37",
+      "confidence": "high",
+      "content_sha256": "211cd93de69201bb2510ed08162e15be2c4e398221794dd7c9990b464313000c",
+      "extraction_status": "identified",
+      "heading": "10 of the Principal Regulations, as under:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 26,
+      "page_start": 26,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        26
+      ],
+      "text": "Regulation 37.10 of the Principal Regulations, as under: \n“37.11 Transition provisions in respect of the fourth amendmen t \nregulations: \n \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:26-26:e1781ea03a2c722d",
+      "clause_number": "(a)",
+      "confidence": "medium",
+      "content_sha256": "e1781ea03a2c722d49a0536d143b30be60b42e397e72e9205ef02a38d284c3eb",
+      "extraction_status": "identified",
+      "heading": "For cases covered under Regulation 3.10, where such 45days from",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 26,
+      "page_start": 26,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:section:26-26:211cd93de69201bb",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        26
+      ],
+      "text": "(a) For cases covered under Regulation 3.10, where such 45days from \nthe date of intimation of final grant of Connectivity (covered under \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:section:26-26:a1364bcbeec8686b",
+      "clause_number": "Regulation 3",
+      "confidence": "high",
+      "content_sha256": "a1364bcbeec8686b4d0bb5d252689020f20c50fe3446eb653afbbbd2ae72f773",
+      "extraction_status": "identified",
+      "heading": "10(a) or 30 days after lapse of two years from the date",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 26,
+      "page_start": 26,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        26
+      ],
+      "text": "Regulation 3.10(a) or 30 days after lapse of two years from the date \nof intimation of in -principle grant of Connectivity (covered under \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:section:26-26:59f58aad706ea885",
+      "clause_number": "Regulation 3",
+      "confidence": "high",
+      "content_sha256": "59f58aad706ea885f0a896bc407edf8f537d9dc298b1f32468f3b2404d5d3877",
+      "extraction_status": "identified",
+      "heading": "10(c)) , have already elapsed, such entiti es shall be",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 26,
+      "page_start": 26,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        26
+      ],
+      "text": "Regulation 3.10(c)) , have already elapsed, such entiti es shall be \neligible to seek full withdrawal of Connectivity quantum within a \nperiod of 30 days from the  date of effectiveness of the fourth \namendment.  \n \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:26-26:de0372fcd7a6b00c",
+      "clause_number": "(b)",
+      "confidence": "medium",
+      "content_sha256": "de0372fcd7a6b00ce5390d75688606c8c5a01b9d2e0c6d07710a44bc77bb2aeb",
+      "extraction_status": "identified",
+      "heading": "For the cases where one year from the declaration of CoD is over as",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 26,
+      "page_start": 26,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:section:26-26:59f58aad706ea885",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        26
+      ],
+      "text": "(b)  For the cases where one year from the declaration of CoD is over as \non the date of effectiveness of the fourth amendment to these \nregulations, the Nodal Agency, within one month of effectiveness of \nthis Regulation, shall return the subsisting Conn -BG2 and Conn -\nBG3 for the corresponding generation capacity which has been \ndeclared under commercial operation, subject to clearing the dues \nof transmission charges, in terms of the Sharing Regulations, if any. \n \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:26-26:6846c33ccdbfe4a5",
+      "clause_number": "(c)",
+      "confidence": "medium",
+      "content_sha256": "6846c33ccdbfe4a5ada78f63bece84d579b2453f7cae3934c19375bccd7ec8b1",
+      "extraction_status": "identified",
+      "heading": "If the additional GNA has been granted under clause s (1)(a) and",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 26,
+      "page_start": 26,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:section:26-26:59f58aad706ea885",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        26
+      ],
+      "text": "(c) If the additional GNA has been granted under clause s (1)(a) and \n(1)(b) of Regulation 37.6 of these regulations, and one year from the \ndate of effectiveness of the GNA is over as on the date of effectiveness \nof the fourth amendment regulations, the Nodal Agency, within one \nmonth of effectiveness of this Regulation, shall return the subsisting \nConn-BG2 and Conn-BG3, as the case may be, subject to clearing \nthe dues of transmission charges in terms of the Sharing \nRegulations, if any. \n \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:26-27:7db61115fee17e67",
+      "clause_number": "(d)",
+      "confidence": "medium",
+      "content_sha256": "7db61115fee17e67750da49297f21ae47f6ee2cc93da7ebb0b00d32cc88e2102",
+      "extraction_status": "identified",
+      "heading": "For the cases, where the application for grant of Connectivity have",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 27,
+      "page_start": 26,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:section:26-26:59f58aad706ea885",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        26,
+        27
+      ],
+      "text": "(d) For the cases, where the application for grant of Connectivity have \nbeen submitted to the Nodal Agency prior to the effectiveness of the [भाग III—खण् ड 4] भारत का रािपत्र : असाधारण   27 \nfourth amendment regulations and the same are covered under \nclause (a) of Regulation 6.3 of these regulations, such application(s) \nshall be treated in terms of the Detailed Procedure notified under \nclause (c) of Regulation 6.3 of these regulations. \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:27-27:9f90827ea1513f05",
+      "clause_number": "(e)",
+      "confidence": "medium",
+      "content_sha256": "9f90827ea1513f056eec3a1b1c34347e3ca76ac93ed595155980fc1fe4a9eb7f",
+      "extraction_status": "identified",
+      "heading": "For the cases where the entity has been issued in -principle or final",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 27,
+      "page_start": 27,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:section:26-26:59f58aad706ea885",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        27
+      ],
+      "text": "(e)  For the cases where the entity has been issued in -principle or final \ngrant of connectivity  prior to the effectiveness of the fourth \namendment regulations and the same are covered under clause (b) \nof Regulation 6.3 of these regulations , such application(s) shall be \ntreated in terms of Detailed Procedure notified under clause (c) of \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:section:27-27:3b49e595dc98e7fa",
+      "clause_number": "Regulation 6",
+      "confidence": "high",
+      "content_sha256": "3b49e595dc98e7fa76dc76c77945529e7fedc9f9747417e31abc83aef501e519",
+      "extraction_status": "identified",
+      "heading": "3 of these regulations.",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 27,
+      "page_start": 27,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        27
+      ],
+      "text": "Regulation 6.3 of these regulations. \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:27-27:3de4acbb160c4f91",
+      "clause_number": "(f)",
+      "confidence": "medium",
+      "content_sha256": "3de4acbb160c4f915fcd29efa366e3ba716849cb602a9506c581353fe4a728cf",
+      "extraction_status": "identified",
+      "heading": "For the case where the entity is covered under clause (xi)(a) of",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 27,
+      "page_start": 27,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:section:27-27:3b49e595dc98e7fa",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        27
+      ],
+      "text": "(f) For the case where the entity is covered under clause (xi)(a) of \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:section:27-27:0ebca7ba086e81ab",
+      "clause_number": "Regulation 5",
+      "confidence": "high",
+      "content_sha256": "0ebca7ba086e81abd4a07c31a1aeabebb5a565fe6a61f3d5b0f6f4c1ec2a7038",
+      "extraction_status": "identified",
+      "heading": "8 of these regulations and where the last dat e of",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 27,
+      "page_start": 27,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        27
+      ],
+      "text": "Regulation 5.8 of these regulations and where the last dat e of \nfurnishing of Financial Closure Documents under clause (2) of \nRegulation 11A of these regulations falls within two months of the \ndate of effectiveness of the fourth amendment to these regulations \nbut the duration of 6 months prior to the SCOD as per LoA or SCOD \nor extended SCOD as per PPA falls beyond these two months, such \nentity shall be given additional two months beyond the last date as \nper clause (2) of Regulation 11A  of these regulations for furnishing \nof the Financial Closure Documents.” \n \n \n",
+      "unit_type": "section"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:27-27:973e4feacb355404",
+      "clause_number": "32",
+      "confidence": "medium",
+      "content_sha256": "973e4feacb3554041529304238ad23088f5341a3f878bce1f2b2d57ee6aaa03b",
+      "extraction_status": "identified",
+      "heading": "Amendment to Regulation 39.1 of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 27,
+      "page_start": 27,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        27
+      ],
+      "text": "32. Amendment to Regulation 39.1 of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:27-27:499b8b884ff857c8",
+      "clause_number": "32.1",
+      "confidence": "medium",
+      "content_sha256": "499b8b884ff857c8e3c10e39fd51797b18ca716c1203840ae6518625005628ca",
+      "extraction_status": "identified",
+      "heading": "The following new proviso shall be added in Regulation 39.1 of the",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 27,
+      "page_start": 27,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        27
+      ],
+      "text": "32.1. The following new proviso shall be added in Regulation 39.1 of the \nPrincipal Regulation: \n“Provided that the Nodal Agency shall submit the detailed procedure \nin respect of Regulation 24.6 of these regul ations including for \nentities covered in clause (m) of Regulation 5.2 and covering the \naspect of the change in the Installed Capacity and energy source of \nthe project (along with the submission of a reasonable fee in case of \nchange in Installed capacity), for the treatment of Connectivity, \nsolar hour access and non-solar hour access, Conn-BGs, etc in case \nof revocation or relinquishment part quantum of Connectivity, after \nstakeholders’ consultation within 60 days of notification of the \nfourth amendment  regulations for approval of the Commission: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:proviso:27-27:c31cb24a13057142",
+      "clause_number": "Provided that",
+      "confidence": "high",
+      "content_sha256": "c31cb24a1305714298fbd4e50701d34c62e4032fb9a5b0a15caf0043c98d33cc",
+      "extraction_status": "identified",
+      "heading": "the Nodal Agency shall issue the appropriate revision",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 27,
+      "page_start": 27,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:numbered_clause:27-27:499b8b884ff857c8",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        27
+      ],
+      "text": "Provided that the Nodal Agency shall issue the appropriate revision \nin the Detailed Procedure in light of  the fourth amendment \nregulations, within 60 days of notification of these regulations, after \nstakeholders’ consultation and shall submit the same for the \ninformation of the Commission.” \n \n",
+      "unit_type": "proviso"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:27-27:2e8bcb87ba2fce86",
+      "clause_number": "33",
+      "confidence": "medium",
+      "content_sha256": "2e8bcb87ba2fce861860d67476908473c54c8760e00c295415d9ecfdb75d4131",
+      "extraction_status": "identified",
+      "heading": "Amendment to Annexure-IV of the Principal Regulations:",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 27,
+      "page_start": 27,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        27
+      ],
+      "text": "33. Amendment to Annexure-IV of the Principal Regulations: \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_clause:27-28:95ab7373d10147a3",
+      "clause_number": "33.1",
+      "confidence": "medium",
+      "content_sha256": "95ab7373d10147a3d53e78ec6549aea8b3433b15261d01bfe41a79dc562e256a",
+      "extraction_status": "identified",
+      "heading": "A new clause, namely, clause (2A) shall be added after clause (2) in",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 28,
+      "page_start": 27,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        27,
+        28
+      ],
+      "text": "33.1. A new clause, namely, clause (2A) shall be added after clause (2) in \nAnnexure-IV of the Principal Regulations, as under: \n“(2A) Connectivity for an entity covered under Regulation 4.7 of these \nregulations: 28  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART III—SEC.4] \n",
+      "unit_type": "numbered_clause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:28-28:5fcab943442f76ba",
+      "clause_number": "(a)",
+      "confidence": "medium",
+      "content_sha256": "5fcab943442f76ba9f3831a73af7d07af3a2ac01e74d957e2f117b2992b2d3d4",
+      "extraction_status": "identified",
+      "heading": "Such applications shall be processed to grant non-solar hours access",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 28,
+      "page_start": 28,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:numbered_clause:27-28:95ab7373d10147a3",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        28
+      ],
+      "text": "(a) Such applications shall be processed to grant non-solar hours access \nwithin margins, and no augmentation to ISTS shall be carried out for \nprocessing such applications. \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:28-28:20fe931699c08d06",
+      "clause_number": "(b)",
+      "confidence": "medium",
+      "content_sha256": "20fe931699c08d06d663647459d62f4de96423f214d9ca0a9d75f66034b5c235",
+      "extraction_status": "identified",
+      "heading": "Entity covered under Regulation 4.7 of these regulations shall enter",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 28,
+      "page_start": 28,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:numbered_clause:27-28:95ab7373d10147a3",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        28
+      ],
+      "text": "(b) Entity covered under Regulation 4.7 of these regulations shall enter \ninto an agreement with entity covered under Regulation 4.1  of these \nregulations (which has originally been allocated the bay), for sharing \nof the dedicated transmission system including payment of charges \ntowards using the dedicated transmission system in proportion to the \nquantum of Connectivity granted to each of such entities which shall \nbe mutually agreed between the parties. The sharing agreement shall \nbe executed and submitted to the Nodal Agency within 6 months of \nthe final grant of Connectivity. \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:28-28:a4da8ba2f8bd5903",
+      "clause_number": "(c)",
+      "confidence": "medium",
+      "content_sha256": "a4da8ba2f8bd59034f3af0bd52860c3f9939eceb7a63cf10a7c3921bb79c8c9c",
+      "extraction_status": "identified",
+      "heading": "Provisions under sub clauses (b) to (e), (g) to (h) and (k) to (m) of clause",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 28,
+      "page_start": 28,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:numbered_clause:27-28:95ab7373d10147a3",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        28
+      ],
+      "text": "(c) Provisions under sub clauses (b) to (e), (g) to (h) and (k) to (m) of clause \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:subclause:28-28:97796362eef33f80",
+      "clause_number": "(1)",
+      "confidence": "medium",
+      "content_sha256": "97796362eef33f80ce6c7f21656e6dee6f081c2be69024a7825a9c9b16d4dd15",
+      "extraction_status": "identified",
+      "heading": "of this Annexure shall be applicable ipso facto.",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 28,
+      "page_start": 28,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:numbered_clause:27-28:95ab7373d10147a3",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        28
+      ],
+      "text": "(1) of this Annexure shall be applicable ipso facto. \n",
+      "unit_type": "subclause"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:item:28-28:3e03d14a3003c033",
+      "clause_number": "(d)",
+      "confidence": "medium",
+      "content_sha256": "3e03d14a3003c033244fdeacafe203bb479f30256e1bec7bdd916730002b9b04",
+      "extraction_status": "identified",
+      "heading": "Entity covered under Regulation 4.7 of these regulations shall be",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 28,
+      "page_start": 28,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:subclause:28-28:97796362eef33f80",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        28
+      ],
+      "text": "(d) Entity covered under Regulation 4.7 of these regulations shall be \nliable for submission of Conn-BGs and one time GNA charges as per \nthe provisions of Regulation 40 of these regulations.” \n \nHARPREET SINGH PRUTHI, Secy. \n[ADVT.-III/4/Exty./455/2026-27] \n \nNote:  \n",
+      "unit_type": "item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:subitem:28-28:baf7ca6cde523b0c",
+      "clause_number": "(i)",
+      "confidence": "medium",
+      "content_sha256": "baf7ca6cde523b0c487f70f46663435593f41e0156aaa4c30e8873acb0518783",
+      "extraction_status": "identified",
+      "heading": "The Central Electricity Regulatory Commission (Connectivity",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 28,
+      "page_start": 28,
+      "parent_clause_id": "cerc-gna-amendment-2026-4:item:28-28:3e03d14a3003c033",
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        28
+      ],
+      "text": "(i)  The Central Electricity Regulatory Commission (Connectivity \nand General Network Access to the inter-State Transmission \nSystem) Regulations, 2022, were published on 19.07.2022 in \nPart III, Section 4 of the Gazette of India (Extraordinary) No. \n",
+      "unit_type": "subitem"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:numbered_heading:28-28:99609199bb39ef6a",
+      "clause_number": "364",
+      "confidence": "medium",
+      "content_sha256": "99609199bb39ef6a59f47b2f3d556d0cfdc850c24a93f915884f29bede49a0af",
+      "extraction_status": "identified",
+      "heading": null,
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 28,
+      "page_start": 28,
+      "parent_clause_id": null,
+      "parsing_warnings": [],
+      "source_page_numbers": [
+        28
+      ],
+      "text": "364.  \n",
+      "unit_type": "numbered_heading"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:ambiguous_item:28-28:26988ce8a9abb509",
+      "clause_number": "(ii)",
+      "confidence": "low",
+      "content_sha256": "26988ce8a9abb50936f8ff8a2ad78b361f5f1caec8dd04c873214bcc52ede9bb",
+      "extraction_status": "ambiguous",
+      "heading": "The Central Electricity Regulatory Commission (Connectivity",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 28,
+      "page_start": 28,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "Ambiguous Roman/alphabetic item; hierarchy intentionally not assigned."
+      ],
+      "source_page_numbers": [
+        28
+      ],
+      "text": "(ii)  The Central Electricity Regulatory Commission (Connectivity \nand General Network Access to the inter-State Transmission \nSystem) (First Amendment) Regulations, 2023 were published \non 06.04.2023 in Part III, Section 4 of the Gazette of India \n(Extraordinary) No. 229. \n(iii)  The Central Electricity Regulatory Commission (Connectivity \nand General Network Access to the inter-State Transmission \nSystem) (Second Amendment) Regulations, 2023 were \npublished on 01.07.2024 in Part III, Section 4 of the Gazette of \nIndia (Extraordinary) No. 469. \n",
+      "unit_type": "ambiguous_item"
+    },
+    {
+      "candidate_for_english_clause_search": true,
+      "clause_id": "cerc-gna-amendment-2026-4:ambiguous_item:28-28:6d642719d95efbe6",
+      "clause_number": "(iv)",
+      "confidence": "low",
+      "content_sha256": "6d642719d95efbe61483e61cb2ca7c270b1dc3aaabc8eb23a842ae229afaadd6",
+      "extraction_status": "ambiguous",
+      "heading": "The Central Electricity Regulatory Commission (Connectivity",
+      "language": "en",
+      "language_extraction_status": "clean_text_verified",
+      "page_end": 28,
+      "page_start": 28,
+      "parent_clause_id": null,
+      "parsing_warnings": [
+        "Ambiguous Roman/alphabetic item; hierarchy intentionally not assigned."
+      ],
+      "source_page_numbers": [
+        28
+      ],
+      "text": "(iv)  The Central Electricity Regulatory Commission (Connectivity \nand General Network Access to the inter-State Transmission \nSystem) (Third Amendment) Regulations, 2025 were published \non 09.09.2025 in Part III, Section 4 of the Gazette of India \n(Extraordinary) No. 622. \n \n \n \n \nUploaded by Dte. of Printing at Government of India Press, Ring Road, Mayapuri, New Delhi-110064 \nand Published by the Controller of Publications, Delhi-110054. ",
+      "unit_type": "ambiguous_item"
+    }
+  ]
+}
